@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------
+# Blue Kite Story Studio: brand configuration
+# Every command (web app, CLI, daily ideas) reads this file.
+# ---------------------------------------------------------------
+
+brand:
+  name: "The Blue Kite"
+  website: "https://www.thebluekite.com"
+  handle: "@staywiththebluekite"
+  description: >
+    Villa and apartment holiday stays in Goa (and in Delhi, Nainital, Kasauli and Shimla),
+    founded in 2016. Professionally managed homes with private pools, gardens,
+    housekeeping and caretakers, in villages such as Assagao, Siolim, Anjuna and Vagator.
+  # The voice every story is written in.
+  voice: >
+    Calm, warm, unhurried "slow Goa". Short plain sentences, sensory detail, gentle wit.
+    No emoji, no hashtags, no exclamation marks, no hard-sell words like "hurry",
+    "deal", "luxury". Indian English spellings.
+  audience: "couples, families and remote workers planning a Goa stay"
+  colors:
+    teal: "#168d9c"
+    sky: "#6bb3bc"
+    slate: "#222829"
+    white: "#ffffff"
+  logo: "assets/logo_white.png"     # white logo on transparent background
+
+photos:
+  # Built-in library (from the reference studio). Descriptions help Claude pick.
+  starter:
+    - {file: "assets/starter/colonial_veranda.jpg", name: "Colonial villa",
+       desc: "White two-storey Portuguese-colonial villa, sage-green French doors, Juliet balconies, checkered veranda, lawn and palms, sunny."}
+    - {file: "assets/starter/pool_portrait.webp", name: "Pool, red-stone villa",
+       desc: "Tall photo: turquoise private pool framed by palm fronds, modern villa with red stone wall, wicker chairs on patio, open glass doors."}
+    - {file: "assets/starter/arched_living.webp", name: "Arched living room",
+       desc: "Bright living room with arches and barrel-vaulted ceiling, taupe sofas, checkered floor, dining table set beyond the arch."}
+    - {file: "assets/starter/beamed_bedroom.webp", name: "Beamed bedroom",
+       desc: "Airy bedroom with exposed wooden beams, dark wood bed, French doors open to a green balcony, plum armchair, morning light."}
+    - {file: "assets/starter/dining.webp", name: "Dining and kitchen",
+       desc: "Open dining area with dark wood table and bench, black lantern chandelier, patterned grey tiles, modern kitchen behind."}
+  library_dir: "assets/brand"       # photos synced from the website land here
+
+scraper:
+  max_pages: 25
+  min_width: 700
+  min_height: 500
+  max_images: 150
+  include_paths: []                 # e.g. ["/goa", "/properties"] to stay on villa pages
+  exclude_paths: ["/login", "/account", "/checkout", "/owner", "/careers", "/privacy", "/terms"]
+  respect_robots_txt: true
+  user_agent: "BlueKiteStoryStudio/1.0 (+brand photo sync)"
+  describe_with_claude: true        # caption new photos with Claude (needs ANTHROPIC_API_KEY)
+
+story:
+  width: 1080
+  height: 1920
+  output_dir: "output/stories"
+
+ideas:
+  count: 6
+  lookahead_days: 21
+  city: "Assagao"
+  latitude: 15.5937
+  longitude: 73.7651
+  news_feeds:
+    - "https://news.google.com/rss/search?q=Goa&hl=en-IN&gl=IN&ceid=IN:en"
+    - "https://news.google.com/rss/search?q=Goa+(festival+OR+event+OR+tourism+OR+beach)&hl=en-IN&gl=IN&ceid=IN:en"
+  # Headlines with these words never become story ideas.
+  blocked_words: ["death", "dead", "dies", "died", "murder", "rape", "accident", "drown",
+                  "killed", "arrest", "suicide", "crash", "assault", "fraud", "scam", "body",
+                  "police", "court", "fire", "injured", "molest", "drugs", "theft", "election",
+                  "bjp", "congress", "minister", "protest", "strike", "probe", "case"]
+  output_dir: "ideas"
+
+claude:
+  model: "claude-sonnet-5-5"        # override with ANTHROPIC_MODEL
+  max_tokens: 4000

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bluekite-story-studio"
+version = "1.0.0"
+description = "Instagram stories from your brand website photos, plus daily Goa story ideas."
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+  "Pillow>=10.1",
+  "PyYAML>=6.0",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+storymaker = "storymaker.cli:main"
+
+[tool.setuptools]
+packages = ["storymaker"]

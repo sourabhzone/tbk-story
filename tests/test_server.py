@@ -1,0 +1,73 @@
+from fastapi.testclient import TestClient
+
+from storymaker import server, stories
+
+
+def _client(cfg, monkeypatch):
+    monkeypatch.setattr(server, "load_config", lambda: cfg)
+    return TestClient(server.app)
+
+
+def test_page_config_and_photos(cfg, monkeypatch):
+    c = _client(cfg, monkeypatch)
+    assert "Make stories" in c.get("/").text
+    conf = c.get("/api/config").json()
+    assert conf["name"] == "The Blue Kite" and conf["prefix"] == "tbk" and conf["claude"] is False
+    assert conf["logo"] == "/files/assets/logo_white.png"
+    photos = c.get("/api/photos").json()["photos"]
+    assert len(photos) == 5
+    assert c.get(photos[0]["src"]).status_code == 200
+
+
+def test_stories_without_api_key_explains(cfg, monkeypatch):
+    r = _client(cfg, monkeypatch).post("/api/stories", json={"request": "Christmas at the villa", "use_goa": False})
+    assert r.status_code == 503 and r.json()["detail"]["code"] == "no_api_key"
+
+
+def test_stories_and_revise(cfg, monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    seen = {}
+
+    def fake(prompt, cfg, images=None, **kw):
+        seen.setdefault("prompts", []).append(prompt)
+        seen["images"] = len(images or [])
+        if "Change it as asked" in prompt:
+            return {"photo": "lib2", "layout": "panel", "bg": "white", "kicker": "Shorter", "headline": "Lunch, slowly"}
+        return {"stories": [
+            {"photo": "lib1", "layout": "bleed", "kicker": "Slow Goa", "headline": "The pool keeps its own time"},
+            {"photo": "nope", "layout": "weird", "bg": "pink", "kicker": "Home", "headline": "Long lunch"},
+            {"photo": "up1", "layout": "panel", "bg": "slate", "kicker": "Yours", "headline": "From the team"}]}
+
+    monkeypatch.setattr(stories.claude, "ask_json", fake)
+    c = _client(cfg, monkeypatch)
+    tiny = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAP"
+    r = c.post("/api/stories", json={"request": "Three Christmas stories", "count": 3, "look": "mix",
+                                     "use_goa": False, "photo_ids": ["lib1", "lib2"],
+                                     "uploads": [{"id": "up1", "name": "Upload 1", "b64": tiny}]})
+    assert r.status_code == 200, r.text
+    s = r.json()["stories"]
+    assert [x["photo"] for x in s] == ["lib1", "lib1", "up1"]       # unknown photo falls back to first allowed
+    assert s[1]["layout"] == "panel" and s[1]["bg"] == "teal"       # bad values cleaned
+    assert 'id "lib1"' in seen["prompts"][0] and 'id "lib0"' not in seen["prompts"][0]
+    assert "Make exactly 3 stories" in seen["prompts"][0]
+
+    r = c.post("/api/revise", json={"story": s[1], "change": "shorter"})
+    assert r.json()["story"]["headline"] == "Lunch, slowly"
+
+
+def test_ideas_endpoint_caches(cfg, monkeypatch):
+    calls = []
+    monkeypatch.setattr(server.ideas, "weather", lambda c: calls.append(1) or None)
+    c = _client(cfg, monkeypatch)
+    a = c.get("/api/ideas").json()
+    b = c.get("/api/ideas").json()
+    assert a["ideas"] and a == b and len(calls) == 1
+    c.get("/api/ideas?refresh=1")
+    assert len(calls) == 2
+
+
+def test_password(cfg, monkeypatch):
+    monkeypatch.setenv("STUDIO_PASSWORD", "kite")
+    c = _client(cfg, monkeypatch)
+    assert c.get("/api/config").status_code == 401
+    assert c.get("/api/config", auth=("team", "kite")).status_code == 200

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story studio</title>
+<style>
+/* Same look as The Blue Kite story studio: teal band with the request, photo tray,
+   finished 9:16 stories in a snapping row like proofs on a table. Plus "Today in Goa". */
+@font-face{font-family:Inter;font-weight:400;src:url(/files/assets/fonts/Inter-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Inter;font-weight:500;src:url(/files/assets/fonts/Inter-Medium.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Inter;font-weight:700;src:url(/files/assets/fonts/Inter-Bold.ttf) format("truetype");font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f7,#121718);--card:light-dark(#fff,#1b2224);--ink:light-dark(#222829,#e8eeee);--mute:light-dark(#5b6668,#9fb0b2);--line:light-dark(#dbe4e5,#2c3638);--teal:#168d9c;--teal2:light-dark(#0f6f7b,#6bb3bc);--sky:#6bb3bc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--teal);color:#fff;padding-bottom:clamp(28px,4vw,48px)}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.brand img{height:26px}
+.brand span{opacity:.8;font-size:15px}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 10px;font-weight:700;text-wrap:balance}
+.lede{margin:0 0 22px;max-width:62ch;color:#e3f3f5}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:stretch}
+textarea,input[type=text],select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%}
+header textarea{border:0;min-height:96px;resize:vertical;color:#222829;background:#fff}
+button{font:inherit;font-size:16px;font-weight:500;min-height:44px;border-radius:999px;border:0;padding:0 22px;cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible,label.ph:focus-within{outline:3px solid var(--sky);outline-offset:2px}
+.go{background:#222829;color:#fff;align-self:end;min-height:52px;padding:0 28px}
+.go[disabled],button[disabled]{opacity:.6;cursor:progress}
+.opts{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:14px;font-size:15px;align-items:center}
+.opts select{width:auto;padding:8px 12px;background:#fff;color:#222829;border:0}
+.opts label.ck{display:flex;gap:8px;align-items:center;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:rgba(255,255,255,.16);color:#fff;font-size:14px;min-height:36px;padding:0 14px}
+.chip:hover{background:rgba(255,255,255,.28)}
+h2{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:15px}
+/* Today in Goa */
+.goa{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:20px}
+.signals{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;font-size:15px}
+.signals h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal2);margin:14px 0 6px}
+.signals h3:first-child{margin-top:0}
+.signals ul{margin:0;padding-left:18px}
+.wx{font-size:28px;font-weight:700;line-height:1.1}
+.ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.idea{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.idea b{font-size:17px}
+.idea .why{color:var(--mute);font-size:14px}
+.idea .meta{font-size:13px;color:var(--teal2);font-weight:500}
+.idea button{margin-top:auto;align-self:flex-start}
+.tray{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px}
+label.ph{position:relative;display:block;aspect-ratio:3/4;border-radius:14px;overflow:hidden;cursor:pointer;background:var(--card);border:2px solid transparent}
+label.ph img{width:100%;height:100%;object-fit:cover;display:block}
+label.ph input{position:absolute;opacity:0}
+label.ph .tick{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.35);border:2px solid #fff;display:grid;place-items:center;color:#fff;font-size:15px}
+label.ph:has(input:checked){border-color:var(--teal)}
+label.ph:has(input:checked) .tick{background:var(--teal)}
+label.ph:has(input:checked) .tick::after{content:"✓"}
+label.ph .tag{position:absolute;left:8px;bottom:8px;right:8px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:2px 8px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:fit-content;max-width:calc(100% - 16px)}
+.up{display:grid;place-items:center;text-align:center;aspect-ratio:3/4;border:2px dashed var(--line);border-radius:14px;color:var(--teal2);cursor:pointer;padding:10px;font-weight:500;background:var(--card)}
+.up.drag{border-color:var(--teal)}
+.up input{display:none}
+.status{min-height:24px;color:var(--mute);margin:0 0 12px}
+.status.err{color:#b3261e}
+.row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.story{flex:0 0 min(340px,86vw);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.story canvas{width:100%;aspect-ratio:9/16;border-radius:10px;display:block;background:#ddd}
+.story .acts{display:flex;gap:8px;flex-wrap:wrap}
+.pri{background:var(--teal);color:#fff}
+.sec{background:transparent;color:var(--teal2);border:1px solid var(--line)}
+details summary{cursor:pointer;color:var(--teal2);font-weight:500;padding:6px 0}
+.f{display:grid;gap:6px;margin-top:6px;font-size:14px;color:var(--mute)}
+.f textarea{min-height:64px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rev{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.rev button{padding:0 14px}
+.empty{border:2px dashed var(--line);border-radius:18px;padding:40px 20px;text-align:center;color:var(--mute)}
+.bar{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.nav{display:flex;gap:8px;flex-wrap:wrap}
+.nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:0 16px}
+.nav button.pri{background:var(--teal);color:#fff;border:0}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:760px){.goa{grid-template-columns:1fr}}
+@media(max-width:600px){.ask{grid-template-columns:1fr}.go{width:100%}}
+@media(prefers-reduced-motion:no-preference){.story,.idea{animation:in .4s ease both}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="brand"><img id="logo" src="" alt=""><span>Story studio</span></div>
+    <h1>Ask for a story. Get it finished, ready to post.</h1>
+    <p class="lede" id="lede">Say what the story is for. Claude writes it in the brand voice and lays it out at 1080 × 1920 with the photos you pick below, or your own.</p>
+    <form class="ask" id="ask">
+      <textarea id="req" aria-label="What story do you need?" placeholder="e.g. Three stories for New Year's Eve: a quiet countdown at the villa, long dinners, and a sunrise swim on 1 January."></textarea>
+      <button class="go" id="go" type="submit">Make stories</button>
+    </form>
+    <div class="opts">
+      <label>How many <select id="count"><option value="0">Claude decides</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>Look <select id="look"><option value="mix">Mix of looks</option><option value="teal">Teal panel</option><option value="white">White panel</option><option value="slate">Slate panel</option><option value="bleed">Full-bleed photo</option></select></label>
+      <label class="ck"><input type="checkbox" id="useGoa" checked> Use what's happening in Goa today</label>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <div class="bar">
+      <div><h2>Today in Goa</h2><p class="sub" style="margin:0" id="goaSub">Fresh story ideas every morning, from the weather, the Goa calendar and local news.</p></div>
+      <div class="nav"><button type="button" id="refreshIdeas">Refresh ideas</button></div>
+    </div>
+    <div class="goa">
+      <aside class="signals" id="signals"><p class="sub" style="margin:0">Loading today's Goa…</p></aside>
+      <div class="ideas" id="ideas"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="bar">
+      <div><h2>Photos</h2><p class="sub" style="margin:0">Tick the photos Claude may use. None ticked means it can choose from all of them. Uploads stay in this browser and are only sent to Claude as small previews.</p></div>
+      <div class="nav"><button type="button" id="sync">Sync from website</button></div>
+    </div>
+    <div class="tray" id="tray" style="margin-top:12px"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="bar">
+      <div><h2>Stories</h2><p class="sub" style="margin:0">Edit any line, or ask Claude for a change. Then download.</p></div>
+      <div class="nav"><button type="button" id="prev" aria-label="Previous story">←</button><button type="button" id="next" aria-label="Next story">→</button><button type="button" class="pri" id="all" hidden>Download all (.zip)</button></div>
+    </div>
+    <p class="status" id="status" role="status"></p>
+    <div class="row" id="row"><div class="empty" style="flex:1">Your stories appear here, one after another, like proofs on a table.</div></div>
+    <p class="note" id="note">Claude only uses facts you give it: check dates, prices and offers before posting.</p>
+  </div>
+</section>
+
+<script>
+{
+const W=1080,H=1920;
+let TEAL='#168d9c',SKY='#6bb3bc',SLATE='#222829',WHITE='#ffffff',LOGO='';
+const $=id=>document.getElementById(id);
+const imgCache=new Map();
+const loadImg=src=>{if(!imgCache.has(src))imgCache.set(src,new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=src}));return imgCache.get(src)};
+let photos=[],stories=[],busy=false,ideasData=null;
+
+async function api(path,body){
+  const r=await fetch(path,body===undefined?{}:{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
+  let data=null;try{data=await r.json()}catch(e){}
+  if(!r.ok){const err=new Error((data&&data.detail&&data.detail.message)||(data&&data.detail)||r.statusText);err.code=data&&data.detail&&data.detail.code;throw err}
+  return data;
+}
+
+// ---------- photo tray ----------
+function tray(){
+  const t=$('tray');const checked=new Set([...document.querySelectorAll('#tray input:checked')].map(c=>c.dataset.id));t.textContent='';
+  for(const p of photos){
+    const l=document.createElement('label');l.className='ph';l.title=p.desc||p.name;
+    const cb=document.createElement('input');cb.type='checkbox';cb.dataset.id=p.id;cb.checked=checked.has(p.id);cb.setAttribute('aria-label',p.name);
+    const im=document.createElement('img');im.src=p.src;im.alt=p.name;im.loading='lazy';
+    const tk=document.createElement('span');tk.className='tick';
+    const tg=document.createElement('span');tg.className='tag';tg.textContent=p.upload?'Your upload':p.name;
+    l.append(cb,im,tk,tg);t.append(l);
+  }
+  const u=document.createElement('label');u.className='up';u.innerHTML='<span>+ Upload photos<br><small>or drop them here</small></span>';
+  const fi=document.createElement('input');fi.type='file';fi.accept='image/*';fi.multiple=true;fi.onchange=()=>addFiles(fi.files);u.append(fi);
+  u.ondragover=e=>{e.preventDefault();u.classList.add('drag')};u.ondragleave=()=>u.classList.remove('drag');
+  u.ondrop=e=>{e.preventDefault();u.classList.remove('drag');addFiles(e.dataTransfer.files)};
+  t.append(u);
+}
+let upN=0;
+async function thumb(src){const im=await loadImg(src);const cv=document.createElement('canvas');const r=Math.min(1,512/Math.max(im.width,im.height));cv.width=Math.round(im.width*r);cv.height=Math.round(im.height*r);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);return cv.toDataURL('image/jpeg',.8)}
+async function addFiles(fl){
+  const ids=[];
+  for(const f of fl){if(!f.type.startsWith('image/'))continue;upN++;const id='up'+upN;ids.push(id);
+    const src=URL.createObjectURL(f);photos.push({id,src,name:'Upload '+upN,desc:'Photo uploaded by the team ('+f.name.replace(/[<>]/g,'')+').',upload:true,b64:await thumb(src).catch(()=>'')});}
+  tray();
+  for(const id of ids){const cb=document.querySelector(`input[data-id="${id}"]`);if(cb)cb.checked=true}
+}
+const chosen=()=>{const ids=[...document.querySelectorAll('#tray input:checked')].map(c=>c.dataset.id);return ids.length?photos.filter(p=>ids.includes(p.id)):photos.slice()};
+const uploadsFor=list=>list.filter(p=>p.upload).map(p=>({id:p.id,name:p.name,desc:p.desc,b64:p.b64}));
+
+// ---------- rendering (same layouts as storymaker/renderer.py) ----------
+function wrap(c,text,maxw){const out=[];for(const para of String(text||'').split('\n')){let cur='';for(const w of para.split(/\s+/).filter(Boolean)){const t=(cur+' '+w).trim();if(c.measureText(t).width<=maxw)cur=t;else{if(cur)out.push(cur);cur=w}}out.push(cur)}return out}
+function lines(c,ls,x,y,lh){for(const l of ls){c.fillText(l,x,y);y+=lh}return y}
+function cover(c,im,x,y,w,h){const r=Math.max(w/im.width,h/im.height),sw=w/r,sh=h/r;c.drawImage(im,(im.width-sw)/2,(im.height-sh)/2,sw,sh,x,y,w,h)}
+function pill(c,x,y,text,bg,fg){c.font='500 '+(c._pf||30)+'px Inter';const tw=c.measureText(text).width;c.fillStyle=bg;c.beginPath();c.roundRect(x,y,tw+48,64,32);c.fill();c.fillStyle=fg;c.textBaseline='middle';c.fillText(text,x+24,y+33);c.textBaseline='top';return y+64}
+let logoSlate=null;
+async function logo(dark){if(!LOGO)return null;const im=await loadImg(LOGO).catch(()=>null);if(!im||!dark)return im;if(logoSlate)return logoSlate;
+  const cv=document.createElement('canvas');cv.width=im.width;cv.height=im.height;const x=cv.getContext('2d');x.drawImage(im,0,0);
+  const d=x.getImageData(0,0,cv.width,cv.height),p=d.data;const s=SLATE.match(/\w\w/g).map(h=>parseInt(h,16));
+  for(let i=0;i<p.length;i+=4)if(p[i+3]&&p[i]>200&&p[i+1]>200&&p[i+2]>200){p[i]=s[0];p[i+1]=s[1];p[i+2]=s[2]}
+  x.putImageData(d,0,0);return logoSlate=cv}
+const fnt=(w,s)=>`${w} ${s}px Inter`;
+const fontsReady=Promise.all(['400','500','700'].map(w=>document.fonts?document.fonts.load(w+' 40px Inter'):0)).catch(()=>0);
+async function render(cv,s){
+  await fontsReady;
+  const c=cv.getContext('2d');cv.width=W;cv.height=H;c.textBaseline='top';
+  const p=photos.find(q=>q.id===s.photo)||photos[0];const im=await loadImg(p.src);
+  if(s.layout==='bleed'){
+    cover(c,im,0,0,W,H);
+    let g=c.createLinearGradient(0,0,0,300);g.addColorStop(0,'rgba(34,40,41,.51)');g.addColorStop(1,'rgba(34,40,41,0)');c.fillStyle=g;c.fillRect(0,0,W,300);
+    g=c.createLinearGradient(0,H*.38,0,H*.78);g.addColorStop(0,'rgba(34,40,41,0)');g.addColorStop(1,'rgba(34,40,41,.84)');c.fillStyle=g;c.fillRect(0,H*.38,W,H*.62);
+    const lg=await logo(false);if(lg)c.drawImage(lg,(W-lg.width)/2,150);
+    c.font=fnt(700,84);const hl=wrap(c,s.headline,W-160);c.font=fnt(400,40);const bl=s.body?wrap(c,s.body,W-160):[];
+    let y=H-330-(64+40+hl.length*98+(bl.length?30+bl.length*54:0));
+    c._pf=30;y=pill(c,80,y,String(s.kicker||'').toUpperCase(),TEAL,WHITE)+40;
+    c.fillStyle=WHITE;c.font=fnt(700,84);y=lines(c,hl,80,y,98);
+    if(bl.length){c.fillStyle='#ebf0f0';c.font=fnt(400,40);lines(c,bl,80,y+30,54)}
+    if(s.footer){c.fillStyle=SKY;c.font=fnt(500,34);c.fillText(s.footer,80,H-300)}
+  }else{
+    const bgn=['teal','white','slate'].includes(s.bg)?s.bg:'teal';
+    const [bg,fg,sub]={teal:[TEAL,WHITE,'#dcf0f2'],white:[WHITE,SLATE,'#505a5c'],slate:[SLATE,WHITE,'#c8d2d4']}[bgn];
+    c.fillStyle=bg;c.fillRect(0,0,W,H);
+    const lg=await logo(bgn==='white');if(lg)c.drawImage(lg,(W-lg.width)/2,150);
+    c.save();c.beginPath();c.roundRect(60,300,960,760,36);c.clip();cover(c,im,60,300,960,760);c.restore();
+    const [kb,kf]=bgn==='teal'?[WHITE,TEAL]:[TEAL,WHITE];
+    c._pf=28;let y=pill(c,60,1110,String(s.kicker||'').toUpperCase(),kb,kf)+36;
+    c.fillStyle=fg;c.font=fnt(700,76);y=lines(c,wrap(c,s.headline,W-120),60,y,88);
+    if(s.body){c.fillStyle=sub;c.font=fnt(400,38);y=lines(c,wrap(c,s.body,W-120),60,y+24,52)}
+    if(s.footer){c.fillStyle=bgn==='teal'?WHITE:sub;c.font=fnt(500,34);c.fillText(s.footer,60,H-300)}
+  }
+}
+
+// ---------- asking Claude (through the local server) ----------
+function setStatus(t,err){const s=$('status');s.textContent=t;s.classList.toggle('err',!!err)}
+function errText(e){const m={no_api_key:'Claude is not set up yet: add ANTHROPIC_API_KEY to the server (see README).',bad_api_key:'The Claude API key was rejected. Check ANTHROPIC_API_KEY.',rate_limited:'Claude is busy or the usage limit is reached. Wait a few minutes and try again.',empty_stories:'Claude answered, but not in the story format. Press Make stories again.',no_photos:'There are no photos yet. Sync from the website or upload some.'}[e&&e.code];
+  return m||('Something went wrong asking Claude. Press Make stories again.'+(e&&e.message?' ('+String(e.message).slice(0,160)+')':''))}
+
+$('ask').addEventListener('submit',async e=>{
+  e.preventDefault();if(busy)return;const req=$('req').value.trim();
+  if(!req){setStatus('Type what the story is for first.',true);$('req').focus();return}
+  const list=chosen();
+  busy=true;$('go').disabled=true;$('go').textContent='Making…';setStatus('Claude is writing and picking photos…');
+  try{
+    const r=await api('/api/stories',{request:req,count:+$('count').value,look:$('look').value,use_goa:$('useGoa').checked,
+      photo_ids:list.filter(p=>!p.upload).map(p=>p.id),uploads:uploadsFor(list)});
+    stories=r.stories.map((s,i)=>({...s,key:Date.now()+'-'+i}));await draw();
+    setStatus(`${stories.length} ${stories.length===1?'story':'stories'} ready. Check the details, then download.`);
+  }catch(err){console.error(err);setStatus(errText(err),true)}
+  finally{busy=false;$('go').disabled=false;$('go').textContent='Make stories'}
+});
+
+// ---------- story cards ----------
+const slug=s=>(s.headline||'story').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'story';
+let prefix='story';
+async function draw(){
+  const row=$('row');row.textContent='';$('all').hidden=!stories.length;
+  if(!stories.length){row.innerHTML='<div class="empty" style="flex:1">Your stories appear here.</div>';return}
+  for(const [i,s] of stories.entries()){
+    const card=document.createElement('article');card.className='story';
+    const cv=document.createElement('canvas');cv.setAttribute('role','img');cv.setAttribute('aria-label','Story '+(i+1)+': '+s.headline);
+    const acts=document.createElement('div');acts.className='acts';
+    const dl=document.createElement('button');dl.className='pri';dl.type='button';dl.textContent='Download PNG';
+    dl.onclick=()=>savePng(cv,`${prefix}-${i+1}-${slug(s)}.png`);
+    const rm=document.createElement('button');rm.className='sec';rm.type='button';rm.textContent='Remove';
+    rm.onclick=()=>{stories.splice(i,1);draw()};
+    acts.append(dl,rm);
+    const rev=document.createElement('form');rev.className='rev';
+    const ri=document.createElement('input');ri.type='text';ri.placeholder='Ask for a change, e.g. warmer, shorter';ri.setAttribute('aria-label','Change for story '+(i+1));
+    const rb=document.createElement('button');rb.className='sec';rb.textContent='Revise';rev.append(ri,rb);
+    rev.onsubmit=async e=>{e.preventDefault();const t=ri.value.trim();if(!t)return;rb.disabled=true;rb.textContent='…';
+      try{const {key,...cur}=s;const r=await api('/api/revise',{story:cur,change:t,uploads:uploadsFor(photos)});
+        Object.assign(s,r.story);await render(cv,s);fill();ri.value='';setStatus('Story '+(i+1)+' revised.')}
+      catch(err){setStatus(errText(err),true)}finally{rb.disabled=false;rb.textContent='Revise'}};
+    const det=document.createElement('details');det.innerHTML='<summary>Edit text and look</summary>';
+    const mk=(lab,key,multi)=>{const l=document.createElement('label');l.className='f';l.textContent=lab;const el=document.createElement(multi?'textarea':'input');if(!multi)el.type='text';el.dataset.k=key;el.oninput=()=>{s[key]=el.value;render(cv,s)};l.append(el);return l};
+    const sel=(lab,key,opts)=>{const l=document.createElement('label');l.className='f';l.textContent=lab;const el=document.createElement('select');el.dataset.k=key;for(const [v,t] of opts){const o=document.createElement('option');o.value=v;o.textContent=t;el.append(o)}el.onchange=()=>{s[key]=el.value;render(cv,s)};l.append(el);return l};
+    const two=document.createElement('div');two.className='two';
+    two.append(sel('Layout','layout',[['panel','Panel'],['bleed','Full-bleed']]),sel('Colour','bg',[['teal','Teal'],['white','White'],['slate','Slate']]));
+    det.append(mk('Kicker','kicker'),mk('Headline','headline',true),mk('Body','body',true),mk('Footer','footer'),two,sel('Photo','photo',photos.map(p=>[p.id,p.name])));
+    const fill=()=>det.querySelectorAll('[data-k]').forEach(el=>el.value=s[el.dataset.k]||'');fill();
+    card.append(cv,acts,rev,det);row.append(card);
+    await render(cv,s);
+  }
+}
+function saveBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+async function savePng(cv,name){saveBlob(await new Promise(ok=>cv.toBlob(ok,'image/png')),name);setStatus('Saved '+name)}
+$('all').onclick=async()=>{
+  if(!window.JSZip){setStatus('Zip tool did not load. Download stories one by one.',true);return}
+  const z=new JSZip();const cvs=[...document.querySelectorAll('#row canvas')];
+  for(const [i,cv] of cvs.entries())z.file(`${prefix}-${i+1}-${slug(stories[i])}.png`,await new Promise(ok=>cv.toBlob(ok,'image/png')));
+  const d=new Date();const ds=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  saveBlob(await z.generateAsync({type:'blob'}),`${prefix}-stories-${ds}.zip`);setStatus('Saved all stories as a zip.');
+};
+const scrollBy=dir=>{const r=$('row');r.scrollBy({left:dir*(r.firstElementChild?r.firstElementChild.offsetWidth+20:300),behavior:'smooth'})};
+$('prev').onclick=()=>scrollBy(-1);$('next').onclick=()=>scrollBy(1);
+$('row').tabIndex=0;$('row').addEventListener('keydown',e=>{if(e.key==='ArrowRight')scrollBy(1);if(e.key==='ArrowLeft')scrollBy(-1)});
+
+// ---------- Today in Goa ----------
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function useIdea(t){$('req').value=t;$('req').focus();window.scrollTo({top:0,behavior:'smooth'})}
+function showIdeas(d){
+  ideasData=d;const sg=d.signals||{};const w=sg.weather&&sg.weather.days&&sg.weather.days[0];
+  let h='';
+  if(w)h+=`<h3>Weather · ${esc(sg.weather.place)}</h3><div class="wx">${esc(w.max_c)}°C</div><div>${esc(w.sky)}, ${esc(w.rain_chance)}% rain · sunset ${esc(w.sunset)}</div>`;
+  if(sg.season)h+=`<h3>Season</h3><div>${esc(sg.season)}</div>`;
+  if(sg.events&&sg.events.length)h+=`<h3>Coming up</h3><ul>${sg.events.slice(0,6).map(e=>`<li>${esc(e.name)} <span style="color:var(--mute)">· ${esc(e.when)}</span></li>`).join('')}</ul>`;
+  if(sg.news&&sg.news.length)h+=`<h3>In the news</h3><ul>${sg.news.slice(0,4).map(n=>`<li><a href="${esc(n.link)}" target="_blank" rel="noopener" style="color:inherit">${esc(n.title)}</a></li>`).join('')}</ul>`;
+  $('signals').innerHTML=h||'<p class="sub" style="margin:0">No signals today.</p>';
+  $('goaSub').textContent=`Ideas for ${sg.weekday||''} ${d.date||''} · ${d.source==='claude'?'written by Claude':'built-in suggestions (add an API key for Claude ideas)'}`;
+  const box=$('ideas');box.textContent='';$('chips').textContent='';
+  for(const i of d.ideas||[]){
+    const el=document.createElement('article');el.className='idea';
+    el.innerHTML=`<b>${esc(i.title)}</b><div class="why">${esc(i.why_now)}</div><div class="meta">${esc(i.format)}${i.sticker?' · '+esc(i.sticker):''}${i.post_time?' · post '+esc(i.post_time):''}</div><div>${esc(i.request)}</div>`;
+    const b=document.createElement('button');b.type='button';b.className='pri';b.textContent='Use this idea';b.onclick=()=>useIdea(i.request);el.append(b);box.append(el);
+    const c=document.createElement('button');c.type='button';c.className='chip';c.textContent=i.title;c.onclick=()=>useIdea(i.request);$('chips').append(c);
+  }
+}
+async function loadIdeas(refresh){
+  $('refreshIdeas').disabled=true;if(refresh)$('ideas').innerHTML='<p class="sub">Checking Goa…</p>';
+  try{showIdeas(await api('/api/ideas'+(refresh?'?refresh=1':'')))}catch(e){$('signals').innerHTML='<p class="sub" style="margin:0">Could not load today\'s ideas.</p>'}
+  finally{$('refreshIdeas').disabled=false}
+}
+$('refreshIdeas').onclick=()=>loadIdeas(true);
+
+// ---------- sync photos ----------
+$('sync').onclick=async()=>{
+  const b=$('sync');b.disabled=true;b.textContent='Syncing…';setStatus('Fetching photos from the website. This can take a minute…');
+  try{const r=await api('/api/sync',{});photos=[...(await api('/api/photos')).photos,...photos.filter(p=>p.upload)];tray();
+    setStatus(`Synced ${r.found} photos from the website${r.described?`, ${r.described} described by Claude`:''}.`)}
+  catch(e){setStatus('Sync failed: '+e.message,true)}finally{b.disabled=false;b.textContent='Sync from website'}
+};
+
+// ---------- start ----------
+(async()=>{
+  try{const c=await api('/api/config');
+    ({teal:TEAL,sky:SKY,slate:SLATE,white:WHITE}=Object.assign({teal:TEAL,sky:SKY,slate:SLATE,white:WHITE},c.colors));
+    document.documentElement.style.setProperty('--teal',TEAL);document.documentElement.style.setProperty('--sky',SKY);
+    LOGO=c.logo||'';if(LOGO){$('logo').src=LOGO;$('logo').alt=c.name}else $('logo').remove();
+    document.title=c.name+' story studio';prefix=c.prefix||'story';
+    $('note').textContent=`Photos in the tray come from the ${c.name} website. Claude only uses facts you give it: check dates, prices and offers before posting.`;
+    if(!c.claude)setStatus('Add ANTHROPIC_API_KEY on the server to let Claude write stories (see README).',true);
+  }catch(e){setStatus('Could not reach the studio server.',true)}
+  try{photos=(await api('/api/photos')).photos}catch(e){photos=[]}
+  tray();loadIdeas(false);
+})();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</body>
+</html>

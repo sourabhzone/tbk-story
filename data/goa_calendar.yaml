@@ -1,0 +1,48 @@
+# Goa events calendar used by the daily idea engine.
+#
+# Fixed-date events use  date: "MM-DD"  (optionally end: "MM-DD").
+# Movable events (Carnival, Shigmo, Ganesh Chaturthi, Diwali...) change every
+# year — add them under `dated` with full dates for the current year.
+# Dates marked "approx" are typical windows; check and correct each year.
+
+fixed:
+  - {name: "New Year's Day", date: "01-01", tags: [party, beach, celebration]}
+  - {name: "Republic Day", date: "01-26", tags: [national, pride]}
+  - {name: "Goa Statehood Day", date: "05-30", tags: [goa, pride, heritage]}
+  - {name: "Monsoon arrives in Goa (approx)", date: "06-05", tags: [monsoon, nature, season]}
+  - {name: "Sao Joao feast", date: "06-24", tags: [festival, monsoon, wells, culture]}
+  - {name: "Feast of Sts Peter & Paul / Sangodd", date: "06-29", tags: [festival, river, culture]}
+  - {name: "Independence Day", date: "08-15", tags: [national, pride]}
+  - {name: "Bonderam (Divar, 4th Saturday of August — approx)", date: "08-23", tags: [festival, flags, culture]}
+  - {name: "Tourist season opens (approx)", date: "10-01", tags: [season, beach, travel]}
+  - {name: "Goa Konkani Day / Konkani Bhasha Manyata Dis", date: "08-20", tags: [language, culture, goa]}
+  - {name: "Feast of St Francis Xavier (Old Goa)", date: "12-03", tags: [feast, heritage, old-goa]}
+  - {name: "Goa Liberation Day", date: "12-19", tags: [goa, pride, history]}
+  - {name: "Christmas season", date: "12-20", end: "12-31", tags: [christmas, stars, cribs, sweets, kuswar]}
+  - {name: "Christmas Day", date: "12-25", tags: [christmas, family, kuswar]}
+  - {name: "New Year's Eve", date: "12-31", tags: [party, beach, fireworks]}
+  - {name: "International Film Festival of India, Panaji (approx)", date: "11-20", end: "11-28", tags: [film, panaji, culture]}
+  - {name: "Serendipity Arts Festival, Panaji (approx)", date: "12-12", end: "12-21", tags: [art, music, panaji]}
+  - {name: "Peak beach & music festival season (approx)", date: "12-26", end: "12-30", tags: [music, party, beach]}
+
+# Movable / year-specific events. Update these every year.
+dated:
+  - {name: "Goa Carnival", date: "2027-02-06", end: "2027-02-09", tags: [carnival, parade, music, king-momo]}
+  - {name: "Shigmo", date: "2027-03-22", end: "2027-04-05", tags: [festival, floats, folk, colour]}
+  - {name: "Ganesh Chaturthi (Chovoth)", date: "2026-09-14", end: "2026-09-18", tags: [festival, family, sweets]}
+  - {name: "Diwali / Narkasur night", date: "2026-11-07", end: "2026-11-08", tags: [festival, lights, narkasur]}
+
+# Season context by month (1-12) — used when nothing else is happening.
+seasons:
+  1: "Peak tourist season: sunny, dry, beaches full, cool evenings."
+  2: "Carnival month: warm days, parades, still peak season."
+  3: "Shigmo and early summer: getting hotter, mangoes and cashew feni season begins."
+  4: "Summer: hot days, cashew feni, raw mangoes, quieter beaches."
+  5: "Pre-monsoon: hottest month, mango season, shacks start closing."
+  6: "Monsoon arrives: green hills, waterfalls, Sao Joao, beaches quiet."
+  7: "Deep monsoon: waterfalls, spice farms, cosy cafes, rainy drives."
+  8: "Monsoon: lush green, Bonderam, Independence Day, fewer tourists."
+  9: "Late monsoon: Ganesh Chaturthi, rains easing, everything green."
+  10: "Season opens: shacks return, weather clears, travel bookings rise."
+  11: "Season in swing: IFFI, Diwali, pleasant weather, flea markets reopen."
+  12: "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds."
