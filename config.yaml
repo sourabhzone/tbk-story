@@ -40,7 +40,11 @@ photos:
   library_dir: "assets/brand"       # photos synced from the website land here
 
 scraper:
-  max_pages: 25
+  # Villa pages are listed in the sitemap; each sync visits max_pages of them, a different set each day.
+  sitemap: "/sitemap.xml"
+  page_pattern: "^/goa/[^/]+/villas/"
+  follow_links: false
+  max_pages: 10
   min_width: 700
   min_height: 500
   max_images: 150

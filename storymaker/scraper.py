@@ -49,7 +49,11 @@ class ImageRecord:
 
 def _best_from_srcset(srcset: str) -> str | None:
     best, best_w = None, -1.0
-    for part in srcset.split(","):
+    # URLs may contain commas (e.g. Cloudflare's /cdn-cgi/image/width=630,fit=cover/...), so split only
+    # on commas that follow a width/density descriptor.
+    parts = re.split(r"(?<=\d[wx]),\s*|(?<=\d\.\d[wx]),\s*", srcset.strip()) if re.search(r"\d[wx]\s*,", srcset) \
+        else [srcset]
+    for part in parts:
         bits = part.strip().split()
         if not bits:
             continue
@@ -66,6 +70,10 @@ def _best_from_srcset(srcset: str) -> str | None:
 
 
 def _upscale_cdn(url: str) -> str:
+    """Ask common CDNs (Cloudflare, Shopify, WordPress, imgix) for the full-size image."""
+    m = re.search(r".+?/(https?):/{1,2}(.+)$", url)                                       # an image URL wrapped
+    if m and "/cdn-cgi/" in url or (m and "fit=" in url):                               # in a resizing URL
+        url = f"{m.group(1)}://{m.group(2)}"
     """Ask common CDNs (Shopify, WordPress, Cloudinary, imgix) for a big version."""
     url = re.sub(r"_(\d{2,4}x\d{0,4}|\d{0,4}x\d{2,4})(?=\.(jpe?g|png|webp)(\?|$))", "", url)  # Shopify _400x
     url = re.sub(r"-\d{2,4}x\d{2,4}(?=\.(jpe?g|png|webp)(\?|$))", "", url)                  # WordPress -300x200
@@ -91,6 +99,7 @@ class BrandScraper:
             raise ValueError("Set brand.website in config.yaml (or BRAND_WEBSITE env var).")
         self.host = urlparse(self.base).netloc.lower().removeprefix("www.")
         self.out = Path(out_dir)
+        self.page_titles: dict[str, str] = {}
         self.out.mkdir(parents=True, exist_ok=True)
         self.session = requests.Session()
         self.session.headers["User-Agent"] = self.sc["user_agent"]
@@ -134,6 +143,9 @@ class BrandScraper:
         soup = BeautifulSoup(html, "html.parser")
         found: list[tuple[str, str, str]] = []
         title = soup.title.get_text(strip=True) if soup.title else ""
+        m = re.search(r"\bat\s+(.+?)\s+in\s+([A-Z][\w ]+?)(?:,|\s+By\b|$)", title)
+        self.page_titles[page_url] = (f"{m.group(1)}, {m.group(2)}" if m
+                                      else re.split(r"\s+[|–]\s+", title)[0].strip())[:60]
 
         def add(u: str | None, alt: str = "", kind: str = "image"):
             if not u or u.startswith("data:"):
@@ -143,9 +155,8 @@ class BrandScraper:
                 return
             found.append((u, alt or title, kind))
 
-        for prop in ("og:image", "og:image:secure_url", "twitter:image"):
-            for m in soup.find_all("meta", attrs={"property": prop}) + soup.find_all("meta", attrs={"name": prop}):
-                add(m.get("content"), title, "og")
+        og = [m.get("content") for prop in ("og:image", "og:image:secure_url", "twitter:image")
+              for m in soup.find_all("meta", attrs={"property": prop}) + soup.find_all("meta", attrs={"name": prop})]
 
         for img in soup.find_all("img"):
             alt = img.get("alt", "")
@@ -190,6 +201,11 @@ class BrandScraper:
                             add(u["url"], name, "product")
                     stack.extend(v for v in node.values() if isinstance(v, (dict, list)))
 
+        labelled = {_upscale_cdn(u) for u, _, _ in found}
+        for u in og:  # the page's share image, unless it is already in the list with a label
+            if u and _upscale_cdn(urljoin(page_url, u)) not in labelled:
+                add(u, title, "og")
+
         links = []
         for a in soup.find_all("a", href=True):
             u, _ = urldefrag(urljoin(page_url, a["href"]))
@@ -230,8 +246,11 @@ class BrandScraper:
         except ValueError:
             rel = str(path)
         page_bit = urlparse(page).path.strip("/").split("/")[-1].replace("-", " ").title()
-        name = (alt or page_bit or fname)[:40]
-        desc = f"Photo from the brand website ({page_bit or 'home page'}). {alt}".strip()
+        place = self.page_titles.get(page) or page_bit or "home page"
+        room = alt if alt and alt != place and len(alt) < 60 else ""
+        name = (f"{place}: {room}" if room else place or fname)[:40]
+        desc = (f"{room} at {place}" if room else f"Photo from {place}") + \
+            f", from the brand website page {urlparse(page).path or '/'}. ({w}x{h}, {'tall' if h > w else 'wide'})"
         return ImageRecord(url=url, path=rel, width=w, height=h, page=page, alt=alt,
                            kind=kind, keywords=_keywords(alt, fname, urlparse(page).path),
                            name=name, desc=desc)
@@ -243,12 +262,19 @@ class BrandScraper:
         if start != self.base and not self._allowed(start):
             raise ValueError(f"{start} is not a page on {self.host} that the crawler may open.")
         limit = max_pages or self.sc["max_pages"]
-        queue, seen_pages, seen_imgs = deque([start]), set(), set()
+        follow = True
+        seeds = [start]
+        if start == self.base and self.sc.get("sitemap") and max_pages is None:
+            found = self.sitemap_pages()
+            if found:
+                seeds, follow = found[:limit], self.sc.get("follow_links", False)
+                log.info("sitemap: %d matching pages, crawling %d", len(found), len(seeds))
+        queue, seen_pages, seen_imgs = deque(seeds), set(), set()
         records: list[ImageRecord] = []
         digests: set[str] = set()
         while queue and len(seen_pages) < limit and len(records) < self.sc["max_images"]:
             page = queue.popleft()
-            if page in seen_pages or (page not in (self.base, start) and not self._allowed(page)):
+            if page in seen_pages or (page not in seeds and not self._allowed(page)):
                 continue
             seen_pages.add(page)
             r = self._fetch(page)
@@ -257,17 +283,33 @@ class BrandScraper:
             log.info("page %s", page)
             imgs, links = self.extract(r.text, page)
             for u, alt, kind in imgs:
-                if u in seen_imgs or len(records) >= self.sc["max_images"]:
+                key = _upscale_cdn(u)
+                if key in seen_imgs or len(records) >= self.sc["max_images"]:
                     continue
-                seen_imgs.add(u)
+                seen_imgs.add(key)
                 rec = self._download(u, alt, kind, page)
                 if rec and Path(rec.path).name not in digests:
                     digests.add(Path(rec.path).name)
                     records.append(rec)
                 time.sleep(0.1)  # be polite
-            queue.extend(l for l in links if l not in seen_pages)
+            if follow:
+                queue.extend(l for l in links if l not in seen_pages)
         self.save_manifest(records)
         return records
+
+    def sitemap_pages(self) -> list[str]:
+        """Pages from the sitemap that match scraper.page_pattern, in a different order each day."""
+        import datetime as _dt
+        import random
+        r = self._fetch(urljoin(self.base + "/", self.sc.get("sitemap") if isinstance(self.sc.get("sitemap"), str)
+                                else "/sitemap.xml"))
+        if r is None:
+            return []
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", r.text)
+        pat = re.compile(self.sc.get("page_pattern") or ".")
+        pages = [u for u in dict.fromkeys(locs) if pat.search(urlparse(u).path) and self._allowed(u)]
+        random.Random(_dt.date.today().toordinal()).shuffle(pages)  # rotate villas day by day
+        return pages
 
     def save_manifest(self, records: list[ImageRecord]) -> Path:
         mf = self.out / "manifest.json"

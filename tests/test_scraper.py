@@ -44,3 +44,27 @@ def test_crawl_respects_excludes(cfg, site_url):
     assert not s._allowed("https://other.example/x")
     assert not s._allowed(site_url + "/private/page")       # robots.txt
     assert s._allowed(site_url + "/goa/villas/la-selva")
+
+
+def test_srcset_with_commas_in_urls():
+    s = ("https://cdn.x.com/cdn-cgi/image/format=auto,width=630,fit=cover/https://cdn.x.com/a.webp 630w, "
+         "https://cdn.x.com/cdn-cgi/image/format=auto,width=1200,fit=cover/https://cdn.x.com/a.webp 1200w")
+    best = _best_from_srcset(s)
+    assert "width=1200" in best
+    assert _upscale_cdn(best) == "https://cdn.x.com/a.webp"
+    assert _upscale_cdn("https://site.com/goa/villas/fit=cover/https:/cdn.x.com/b.webp") == "https://cdn.x.com/b.webp"
+
+
+def test_sitemap_mode_visits_only_matching_pages(cfg, site_url, tmp_path):
+    sm = Path(__file__).parent / "fixtures" / "site" / "sitemap.xml"
+    original = sm.read_text()
+    sm.write_text(original.replace("SITE", site_url))
+    try:
+        cfg["brand"]["website"] = site_url
+        cfg["scraper"].update(sitemap="/sitemap.xml", page_pattern="^/goa/villas/", follow_links=False, max_pages=5)
+        recs = BrandScraper(cfg, resolve(cfg["photos"]["library_dir"])).run()
+    finally:
+        sm.write_text(original)
+    assert [Path(r.url).name for r in recs] == ["garden.jpg"]          # only the villa page, not the home page
+    assert recs[0].name.startswith("La Selva 09, Assagao")
+    assert "La Selva 09, Assagao" in recs[0].desc
