@@ -78,4 +78,4 @@ claude:
 
 openai:
   model: "gpt-4o-mini"              # override with OPENAI_MODEL, e.g. gpt-4o for better writing
-  max_tokens: 4000
+  max_tokens: 1500

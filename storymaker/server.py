@@ -152,7 +152,8 @@ def get_ideas(refresh: int = 0):
             if saved:
                 _ideas_cache.update(date=today, data=saved)
                 return saved
-        res = ideas.generate(cfg)
+        # Page loads use the built-in ideas; "Refresh ideas" asks the AI. Keeps the AI's limits for stories.
+        res = ideas.generate(cfg, use_claude=bool(refresh))
         ideas.save(res, cfg)
         _ideas_cache.update(date=today, data=res)
         return res

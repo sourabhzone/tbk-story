@@ -137,3 +137,36 @@ def test_openai_no_quota_message(cfg, monkeypatch):
     monkeypatch.setattr(claude.requests, "post", lambda *a, **k: R())
     r = _client(cfg, monkeypatch).post("/api/stories", json={"request": "x", "use_goa": False})
     assert r.json()["detail"]["code"] == "no_credit"
+
+
+def test_rate_limit_waits_once_then_explains(cfg, monkeypatch):
+    from storymaker import claude
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-proj-test")
+    calls, sleeps = [], []
+
+    class R:
+        status_code = 429
+        text = '{"error":{"code":"rate_limit_exceeded"}}'
+        headers = {"retry-after": "3"}
+        def json(self):
+            return {"error": {"message": "Rate limit reached for gpt-4o-mini: Limit 3, Used 3, Requested 1.",
+                              "code": "rate_limit_exceeded"}}
+
+    monkeypatch.setattr(claude.requests, "post", lambda *a, **k: calls.append(1) or R())
+    monkeypatch.setattr(claude.time, "sleep", sleeps.append)
+    r = _client(cfg, monkeypatch).post("/api/stories", json={"request": "x", "use_goa": False})
+    d = r.json()["detail"]
+    assert r.status_code == 429 and d["code"] == "rate_limited" and "Limit 3" in d["message"]
+    assert len(calls) == 2 and sleeps == [3.0]          # one polite wait, then a clear error
+
+
+def test_page_load_ideas_do_not_call_ai(cfg, monkeypatch):
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-proj-test")
+    monkeypatch.setattr(server.ideas, "weather", lambda c: None)
+    called = []
+    monkeypatch.setattr(server.ideas, "with_claude", lambda *a: called.append(1) or [])
+    c = _client(cfg, monkeypatch)
+    assert c.get("/api/ideas").json()["source"] == "templates" and not called
+    c.get("/api/ideas?refresh=1")
+    assert called

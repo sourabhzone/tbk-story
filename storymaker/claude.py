@@ -102,8 +102,18 @@ def _post(url: str, headers: dict, body: dict, retries: int, who: str) -> reques
                 raise ClaudeError(f"Could not reach {who}: {e}", "network") from e
             time.sleep(2 * (attempt + 1))
             continue
-        quota = r.status_code == 429 and "insufficient_quota" in r.text
-        if r.status_code in (429, 500, 502, 503, 529) and attempt < retries and not quota:
+        if r.status_code == 429:
+            if "insufficient_quota" in r.text or attempt >= 1:
+                return r  # out of credit, or still limited after one polite wait
+            try:
+                wait = float(r.headers.get("retry-after") or r.headers.get("x-ratelimit-reset-requests", "20s").rstrip("s"))
+            except ValueError:
+                wait = 20.0
+            if wait > 25:
+                return r
+            time.sleep(max(wait, 2.0))
+            continue
+        if r.status_code in (500, 502, 503, 529) and attempt < retries:
             time.sleep(3 * (attempt + 1))
             continue
         return r

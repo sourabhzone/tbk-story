@@ -23,7 +23,7 @@ DEFAULTS: dict[str, Any] = {
     "ideas": {"count": 6, "lookahead_days": 21, "city": "Panaji", "latitude": 15.4909,
               "longitude": 73.8278, "news_feeds": [], "blocked_words": [], "output_dir": "ideas"},
     "claude": {"model": "claude-sonnet-5-5", "max_tokens": 4000},
-    "openai": {"model": "gpt-4o-mini", "max_tokens": 4000},
+    "openai": {"model": "gpt-4o-mini", "max_tokens": 1500},
     "calendar": "data/goa_calendar.yaml",
 }
 
