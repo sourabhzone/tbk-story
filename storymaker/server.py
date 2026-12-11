@@ -101,7 +101,7 @@ def get_config():
     name = cfg["brand"]["name"]
     prefix = "".join(w[0] for w in re.findall(r"[A-Za-z]+", name)).lower() or "story"
     return {"name": name, "handle": cfg["brand"].get("handle"), "colors": cfg["brand"]["colors"],
-            "logo": rel, "prefix": prefix, "claude": claude.available(), "website": cfg["brand"]["website"]}
+            "logo": rel, "prefix": prefix, "claude": claude.available(), "ai": claude.provider_name(), "website": cfg["brand"]["website"]}
 
 
 @app.get("/api/photos")

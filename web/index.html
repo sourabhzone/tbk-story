@@ -93,13 +93,13 @@ details summary{cursor:pointer;color:var(--teal2);font-weight:500;padding:6px 0}
   <div class="wrap">
     <div class="brand"><img id="logo" src="" alt=""><span>Story studio</span></div>
     <h1>Ask for a story. Get it finished, ready to post.</h1>
-    <p class="lede" id="lede">Say what the story is for. Claude writes it in the brand voice and lays it out at 1080 × 1920 with the photos you pick below, or your own.</p>
+    <p class="lede" id="lede">Say what the story is for. <span data-ai>Claude</span> writes it in the brand voice and lays it out at 1080 × 1920 with the photos you pick below, or your own.</p>
     <form class="ask" id="ask">
       <textarea id="req" aria-label="What story do you need?" placeholder="e.g. Three stories for New Year's Eve: a quiet countdown at the villa, long dinners, and a sunrise swim on 1 January."></textarea>
       <button class="go" id="go" type="submit">Make stories</button>
     </form>
     <div class="opts">
-      <label>How many <select id="count"><option value="0">Claude decides</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>How many <select id="count"><option value="0">AI decides</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
       <label>Look <select id="look"><option value="mix">Mix of looks</option><option value="teal">Teal panel</option><option value="white">White panel</option><option value="slate">Slate panel</option><option value="bleed">Full-bleed photo</option></select></label>
       <label class="ck"><input type="checkbox" id="useGoa" checked> Use what's happening in Goa today</label>
     </div>
@@ -123,7 +123,7 @@ details summary{cursor:pointer;color:var(--teal2);font-weight:500;padding:6px 0}
 <section class="band" style="padding-top:0">
   <div class="wrap">
     <div class="bar">
-      <div><h2>Photos</h2><p class="sub" style="margin:0">Tick the photos Claude may use. None ticked means it can choose from all of them. Uploads stay in this browser and are only sent to Claude as small previews.</p></div>
+      <div><h2>Photos</h2><p class="sub" style="margin:0">Tick the photos the AI may use. None ticked means it can choose from all of them. Uploads stay in this browser and are only sent to the AI as small previews.</p></div>
       <div class="nav"><button type="button" id="sync">Sync whole website</button></div>
     </div>
     <form class="fetch" id="fetchForm">
@@ -137,12 +137,12 @@ details summary{cursor:pointer;color:var(--teal2);font-weight:500;padding:6px 0}
 <section class="band" style="padding-top:0">
   <div class="wrap">
     <div class="bar">
-      <div><h2>Stories</h2><p class="sub" style="margin:0">Edit any line, or ask Claude for a change. Then download.</p></div>
+      <div><h2>Stories</h2><p class="sub" style="margin:0">Edit any line, or ask the AI for a change. Then download.</p></div>
       <div class="nav"><button type="button" id="prev" aria-label="Previous story">←</button><button type="button" id="next" aria-label="Next story">→</button><button type="button" class="pri" id="all" hidden>Download all (.zip)</button></div>
     </div>
     <p class="status" id="status" role="status"></p>
     <div class="row" id="row"><div class="empty" style="flex:1">Your stories appear here, one after another, like proofs on a table.</div></div>
-    <p class="note" id="note">Claude only uses facts you give it: check dates, prices and offers before posting.</p>
+    <p class="note" id="note">The AI only uses facts you give it: check dates, prices and offers before posting.</p>
   </div>
 </section>
 
@@ -153,7 +153,7 @@ let TEAL='#168d9c',SKY='#6bb3bc',SLATE='#222829',WHITE='#ffffff',LOGO='';
 const $=id=>document.getElementById(id);
 const imgCache=new Map();
 const loadImg=src=>{if(!imgCache.has(src))imgCache.set(src,new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=src}));return imgCache.get(src)};
-let photos=[],stories=[],busy=false,ideasData=null;
+let photos=[],stories=[],busy=false,ideasData=null,AI='Claude';
 
 async function api(path,body){
   const r=await fetch(path,body===undefined?{}:{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
@@ -235,14 +235,14 @@ async function render(cv,s){
 
 // ---------- asking Claude (through the local server) ----------
 function setStatus(t,err){const s=$('status');s.textContent=t;s.classList.toggle('err',!!err)}
-function errText(e){const why=e&&e.message?' '+String(e.message).slice(0,300):'';const m={no_api_key:'Claude is not set up yet: add ANTHROPIC_API_KEY to the server (see README).',bad_api_key:'The Claude API key was rejected. In Render → Environment, paste a fresh key from console.anthropic.com (no spaces or quotes), save, and wait for the redeploy.'+why,no_credit:'The Anthropic account has no credit left. Add credit at console.anthropic.com → Billing, then try again.',bad_model:'The Claude model name was not accepted.'+why,rate_limited:'Claude is busy or the usage limit is reached. Wait a few minutes and try again.',empty_stories:'Claude answered, but not in the story format. Press Make stories again.',no_photos:'There are no photos yet. Sync from the website or upload some.'}[e&&e.code];
-  return m||('Something went wrong asking Claude. Press Make stories again.'+(e&&e.message?' ('+String(e.message).slice(0,160)+')':''))}
+function errText(e){const why=e&&e.message?' '+String(e.message).slice(0,300):'';const m={no_api_key:'No AI key is set up yet: add OPENAI_API_KEY (ChatGPT) or ANTHROPIC_API_KEY (Claude) in Render → Environment.',bad_api_key:`The ${AI} API key was rejected. In Render → Environment, paste a fresh key (no spaces or quotes), save, and wait for the redeploy.`+why,no_credit:`The ${AI} API account has no credit left. Add credit on ${AI==='ChatGPT'?'platform.openai.com → Billing':'console.anthropic.com → Billing'}, then try again.`,bad_model:'The AI model name was not accepted.'+why,rate_limited:`${AI} is busy or the usage limit is reached. Wait a few minutes and try again.`,empty_stories:`${AI} answered, but not in the story format. Press Make stories again.`,no_photos:'There are no photos yet. Sync from the website or upload some.'}[e&&e.code];
+  return m||(`Something went wrong asking ${AI}.`+' Press Make stories again.'+(e&&e.message?' ('+String(e.message).slice(0,160)+')':''))}
 
 $('ask').addEventListener('submit',async e=>{
   e.preventDefault();if(busy)return;const req=$('req').value.trim();
   if(!req){setStatus('Type what the story is for first.',true);$('req').focus();return}
   const list=chosen();
-  busy=true;$('go').disabled=true;$('go').textContent='Making…';setStatus('Claude is writing and picking photos…');
+  busy=true;$('go').disabled=true;$('go').textContent='Making…';setStatus(`${AI} is writing and picking photos…`);
   try{
     const r=await api('/api/stories',{request:req,count:+$('count').value,look:$('look').value,use_goa:$('useGoa').checked,
       photo_ids:list.filter(p=>!p.upload).map(p=>p.id),uploads:uploadsFor(list)});
@@ -309,7 +309,7 @@ function showIdeas(d){
   if(sg.events&&sg.events.length)h+=`<h3>Coming up</h3><ul>${sg.events.slice(0,6).map(e=>`<li>${esc(e.name)} <span style="color:var(--mute)">· ${esc(e.when)}</span></li>`).join('')}</ul>`;
   if(sg.news&&sg.news.length)h+=`<h3>In the news</h3><ul>${sg.news.slice(0,4).map(n=>`<li><a href="${esc(n.link)}" target="_blank" rel="noopener" style="color:inherit">${esc(n.title)}</a></li>`).join('')}</ul>`;
   $('signals').innerHTML=h||'<p class="sub" style="margin:0">No signals today.</p>';
-  $('goaSub').textContent=`Ideas for ${sg.weekday||''} ${d.date||''} · ${d.source==='claude'?'written by Claude':'built-in suggestions (add an API key for Claude ideas)'}`;
+  $('goaSub').textContent=`Ideas for ${sg.weekday||''} ${d.date||''} · ${d.source==='claude'?`written by ${AI}`:'built-in suggestions (add an API key for AI-written ideas)'}`;
   const box=$('ideas');box.textContent='';$('chips').textContent='';
   for(const i of d.ideas||[]){
     const el=document.createElement('article');el.className='idea';
@@ -333,7 +333,7 @@ async function reloadPhotos(tick){
 $('sync').onclick=async()=>{
   const b=$('sync');b.disabled=true;b.textContent='Syncing…';setStatus('Fetching photos from the whole website. This can take a few minutes…');
   try{const r=await api('/api/sync',{});await reloadPhotos();
-    setStatus(`Synced ${r.found} photos from the website${r.described?`, ${r.described} described by Claude`:''}.`)}
+    setStatus(`Synced ${r.found} photos from the website${r.described?`, ${r.described} described by ${AI}`:''}.`)}
   catch(e){setStatus('Sync failed: '+e.message,true)}finally{b.disabled=false;b.textContent='Sync whole website'}
 };
 $('fetchForm').addEventListener('submit',async e=>{
@@ -356,8 +356,9 @@ $('fetchForm').addEventListener('submit',async e=>{
     document.documentElement.style.setProperty('--teal',TEAL);document.documentElement.style.setProperty('--sky',SKY);
     LOGO=c.logo||'';if(LOGO){$('logo').src=LOGO;$('logo').alt=c.name}else $('logo').remove();
     document.title=c.name+' story studio';prefix=c.prefix||'story';
-    $('note').textContent=`Photos in the tray come from the ${c.name} website. Claude only uses facts you give it: check dates, prices and offers before posting.`;
-    if(!c.claude)setStatus('Add ANTHROPIC_API_KEY on the server to let Claude write stories (see README).',true);
+    $('note').textContent=`Photos in the tray come from the ${c.name} website. The AI only uses facts you give it: check dates, prices and offers before posting.`;
+    AI=c.ai||'Claude';document.querySelectorAll('[data-ai]').forEach(el=>el.textContent=AI);
+    if(!c.claude)setStatus('Add OPENAI_API_KEY (ChatGPT) or ANTHROPIC_API_KEY (Claude) on the server to write stories (see README).',true);
   }catch(e){setStatus('Could not reach the studio server.',true)}
   try{photos=(await api('/api/photos')).photos}catch(e){photos=[]}
   tray();loadIdeas(false);

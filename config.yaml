@@ -71,6 +71,11 @@ ideas:
                   "bjp", "congress", "minister", "protest", "strike", "probe", "case"]
   output_dir: "ideas"
 
+# The app uses whichever API key you set: ANTHROPIC_API_KEY (Claude) or OPENAI_API_KEY (ChatGPT).
 claude:
   model: "claude-sonnet-5-5"        # override with ANTHROPIC_MODEL
+  max_tokens: 4000
+
+openai:
+  model: "gpt-4o-mini"              # override with OPENAI_MODEL, e.g. gpt-4o for better writing
   max_tokens: 4000

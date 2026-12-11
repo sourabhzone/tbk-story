@@ -19,8 +19,10 @@ It has the same look and flow as The Blue Kite story studio: a teal request band
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sourabhzone/tbk-story)
 
 1. Click the button and sign in to Render (a free account works).
-2. Render asks for two values:
-   - `ANTHROPIC_API_KEY`: your Claude API key from https://console.anthropic.com
+2. Render asks for these values:
+   - **one AI key** (the app uses whichever you fill in):
+     - `OPENAI_API_KEY`: a ChatGPT API key from https://platform.openai.com/api-keys, or
+     - `ANTHROPIC_API_KEY`: a Claude API key from https://console.anthropic.com
    - `STUDIO_PASSWORD`: the password your team will type to open the studio
 3. Click **Apply**. After about 3 minutes you get a link like `https://tbk-story-studio.onrender.com`.
    Open it, type any user name and the password, and you're in.
@@ -40,7 +42,7 @@ storymaker sync                                          # pull photos from the 
 storymaker serve                                         # open http://localhost:8000
 ```
 
-Get an API key at https://console.anthropic.com. Without a key, the studio still opens, shows today's Goa ideas (from built-in templates) and lets you lay out stories from the command line. Only the writing needs Claude.
+Use either AI: set `OPENAI_API_KEY` (ChatGPT, default model `gpt-4o-mini`) or `ANTHROPIC_API_KEY` (Claude). Both are pay-as-you-go APIs, billed separately from ChatGPT Plus or Claude Pro subscriptions, so the account needs a little credit. Without a key, the studio still opens, shows today's Goa ideas (from built-in templates) and lets you lay out stories from the command line. Only the writing needs Claude.
 
 ## The web studio
 

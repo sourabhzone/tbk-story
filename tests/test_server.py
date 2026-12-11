@@ -92,3 +92,48 @@ def test_auto_sync_on_start(cfg, monkeypatch, site_url):
     server._auto_sync()
     assert server._sync_state["last"]["found"] == 4
     assert sum(p["source"] == "website" for p in server.library.photos(cfg)) == 3
+
+
+def test_openai_key_is_used_when_set(cfg, monkeypatch):
+    from storymaker import claude
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("OPENAI_API_KEY", ' "sk-proj-test" ')
+    sent = {}
+
+    class R:
+        status_code = 200
+        text = ""
+        def json(self):
+            return {"choices": [{"message": {"content": '{"stories":[{"photo":"lib0","layout":"panel",'
+                                                         '"bg":"teal","kicker":"Slow Goa","headline":"Hello"}]}'}}]}
+
+    def fake_post(url, headers=None, json=None, timeout=None):
+        sent.update(url=url, headers=headers, body=json)
+        return R()
+
+    monkeypatch.setattr(claude.requests, "post", fake_post)
+    c = _client(cfg, monkeypatch)
+    assert c.get("/api/config").json()["ai"] == "ChatGPT"
+    r = c.post("/api/stories", json={"request": "One story", "use_goa": False, "photo_ids": ["lib0"]})
+    assert r.status_code == 200 and r.json()["stories"][0]["headline"] == "Hello"
+    assert sent["url"].endswith("/chat/completions")
+    assert sent["headers"]["Authorization"] == "Bearer sk-proj-test"           # trimmed
+    assert sent["body"]["model"] == "gpt-4o-mini" and sent["body"]["response_format"]["type"] == "json_object"
+    parts = sent["body"]["messages"][-1]["content"]
+    assert parts[0]["type"] == "image_url" and parts[0]["image_url"]["url"].startswith("data:image/jpeg;base64,")
+
+
+def test_openai_no_quota_message(cfg, monkeypatch):
+    from storymaker import claude
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-proj-test")
+
+    class R:
+        status_code = 429
+        text = '{"error":{"code":"insufficient_quota"}}'
+        def json(self):
+            return {"error": {"message": "You exceeded your current quota", "code": "insufficient_quota"}}
+
+    monkeypatch.setattr(claude.requests, "post", lambda *a, **k: R())
+    r = _client(cfg, monkeypatch).post("/api/stories", json={"request": "x", "use_goa": False})
+    assert r.json()["detail"]["code"] == "no_credit"

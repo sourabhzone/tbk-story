@@ -10,7 +10,9 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: "3.12.7"
-      - key: ANTHROPIC_API_KEY      # Render asks you for this when you deploy
+      - key: OPENAI_API_KEY         # ChatGPT key (platform.openai.com). Fill this OR the Claude key.
+        sync: false
+      - key: ANTHROPIC_API_KEY      # Claude key (console.anthropic.com). Leave empty if you use OpenAI.
         sync: false
       - key: STUDIO_PASSWORD        # the password your team types to open the studio
         sync: false
