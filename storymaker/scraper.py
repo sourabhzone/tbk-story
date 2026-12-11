@@ -144,8 +144,8 @@ class BrandScraper:
         found: list[tuple[str, str, str]] = []
         title = soup.title.get_text(strip=True) if soup.title else ""
         m = re.search(r"\bat\s+(.+?)\s+in\s+([A-Z][\w ]+?)(?:,|\s+By\b|$)", title)
-        self.page_titles[page_url] = (f"{m.group(1)}, {m.group(2)}" if m
-                                      else re.split(r"\s+[|–]\s+", title)[0].strip())[:60]
+        name = (f"{m.group(1)}, {m.group(2)}" if m else re.split(r"\s+[|–]\s+", title)[0].strip())
+        self.page_titles[page_url] = re.sub(r"\s+by\s+the\s+blue\s+kite\b", "", name, flags=re.I)[:60]
 
         def add(u: str | None, alt: str = "", kind: str = "image"):
             if not u or u.startswith("data:"):
@@ -236,8 +236,9 @@ class BrandScraper:
         ext = "png" if (im.mode in ("RGBA", "LA", "P") or kind == "logo") else "jpg"
         path = self.out / f"{kind}-{digest}.{ext}"
         if not path.exists():
+            im.thumbnail((1600, 1600), Image.LANCZOS)  # big enough for 1080x1920 stories, small on disk
             if ext == "jpg":
-                im.convert("RGB").save(path, "JPEG", quality=92)
+                im.convert("RGB").save(path, "JPEG", quality=85)
             else:
                 im.convert("RGBA").save(path, "PNG")
         fname = Path(urlparse(url).path).stem
@@ -248,7 +249,7 @@ class BrandScraper:
         page_bit = urlparse(page).path.strip("/").split("/")[-1].replace("-", " ").title()
         place = self.page_titles.get(page) or page_bit or "home page"
         room = alt if alt and alt != place and len(alt) < 60 else ""
-        name = (f"{place}: {room}" if room else place or fname)[:40]
+        name = (f"{place}: {room}" if room else place or fname)[:60]
         desc = (f"{room} at {place}" if room else f"Photo from {place}") + \
             f", from the brand website page {urlparse(page).path or '/'}. ({w}x{h}, {'tall' if h > w else 'wide'})"
         return ImageRecord(url=url, path=rel, width=w, height=h, page=page, alt=alt,
