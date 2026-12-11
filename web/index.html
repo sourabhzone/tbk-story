@@ -235,7 +235,7 @@ async function render(cv,s){
 
 // ---------- asking Claude (through the local server) ----------
 function setStatus(t,err){const s=$('status');s.textContent=t;s.classList.toggle('err',!!err)}
-function errText(e){const m={no_api_key:'Claude is not set up yet: add ANTHROPIC_API_KEY to the server (see README).',bad_api_key:'The Claude API key was rejected. Check ANTHROPIC_API_KEY.',rate_limited:'Claude is busy or the usage limit is reached. Wait a few minutes and try again.',empty_stories:'Claude answered, but not in the story format. Press Make stories again.',no_photos:'There are no photos yet. Sync from the website or upload some.'}[e&&e.code];
+function errText(e){const why=e&&e.message?' '+String(e.message).slice(0,300):'';const m={no_api_key:'Claude is not set up yet: add ANTHROPIC_API_KEY to the server (see README).',bad_api_key:'The Claude API key was rejected. In Render → Environment, paste a fresh key from console.anthropic.com (no spaces or quotes), save, and wait for the redeploy.'+why,no_credit:'The Anthropic account has no credit left. Add credit at console.anthropic.com → Billing, then try again.',bad_model:'The Claude model name was not accepted.'+why,rate_limited:'Claude is busy or the usage limit is reached. Wait a few minutes and try again.',empty_stories:'Claude answered, but not in the story format. Press Make stories again.',no_photos:'There are no photos yet. Sync from the website or upload some.'}[e&&e.code];
   return m||('Something went wrong asking Claude. Press Make stories again.'+(e&&e.message?' ('+String(e.message).slice(0,160)+')':''))}
 
 $('ask').addEventListener('submit',async e=>{

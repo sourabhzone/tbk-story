@@ -21,8 +21,13 @@ class ClaudeError(RuntimeError):
         self.code = code
 
 
+def api_key() -> str:
+    """The key with stray spaces, line breaks and quotes from copy-paste removed."""
+    return os.environ.get("ANTHROPIC_API_KEY", "").strip().strip("'\"").strip()
+
+
 def available() -> bool:
-    return bool(os.environ.get("ANTHROPIC_API_KEY"))
+    return bool(api_key())
 
 
 def image_block_from_path(path: str | Path, max_side: int = 768) -> dict:
@@ -59,7 +64,7 @@ def parse_loose(text: str):
 
 def ask(prompt: str, cfg: dict, images: list[dict] | None = None, system: str | None = None,
         max_tokens: int | None = None, retries: int = 2) -> str:
-    key = os.environ.get("ANTHROPIC_API_KEY")
+    key = api_key()
     if not key:
         raise ClaudeError("Set ANTHROPIC_API_KEY to let Claude write stories.", "no_api_key")
     content = list(images or []) + [{"type": "text", "text": prompt}]
@@ -80,8 +85,20 @@ def ask(prompt: str, cfg: dict, images: list[dict] | None = None, system: str | 
             time.sleep(3 * (attempt + 1))
             continue
         if r.status_code >= 400:
-            code = {401: "bad_api_key", 429: "rate_limited"}.get(r.status_code, "api_error")
-            raise ClaudeError(f"Claude API error {r.status_code}: {r.text[:300]}", code)
+            try:
+                reason = r.json().get("error", {}).get("message", "")
+            except ValueError:
+                reason = r.text[:300]
+            code = {401: "bad_api_key", 403: "bad_api_key", 429: "rate_limited"}.get(r.status_code, "api_error")
+            if "credit balance" in reason.lower():
+                code = "no_credit"
+            elif r.status_code == 404 and "model" in reason.lower():
+                code = "bad_model"
+            hint = ""
+            if code == "bad_api_key":
+                hint = (f" The key in use starts with '{key[:10]}…' and is {len(key)} characters long; "
+                        "a normal key starts with 'sk-ant-api03-'.")
+            raise ClaudeError(f"Anthropic said ({r.status_code}): {reason}{hint}", code)
         data = r.json()
         return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
     raise ClaudeError("Claude did not answer.", "api_error")
