@@ -80,6 +80,8 @@ details summary{cursor:pointer;color:var(--teal2);font-weight:500;padding:6px 0}
 .nav{display:flex;gap:8px;flex-wrap:wrap}
 .nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:0 16px}
 .nav button.pri{background:var(--teal);color:#fff;border:0}
+.fetch{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:14px}
+@media(max-width:600px){.fetch{grid-template-columns:1fr}}
 .note{font-size:13px;color:var(--mute);margin-top:18px}
 @media(max-width:760px){.goa{grid-template-columns:1fr}}
 @media(max-width:600px){.ask{grid-template-columns:1fr}.go{width:100%}}
@@ -122,8 +124,12 @@ details summary{cursor:pointer;color:var(--teal2);font-weight:500;padding:6px 0}
   <div class="wrap">
     <div class="bar">
       <div><h2>Photos</h2><p class="sub" style="margin:0">Tick the photos Claude may use. None ticked means it can choose from all of them. Uploads stay in this browser and are only sent to Claude as small previews.</p></div>
-      <div class="nav"><button type="button" id="sync">Sync from website</button></div>
+      <div class="nav"><button type="button" id="sync">Sync whole website</button></div>
     </div>
+    <form class="fetch" id="fetchForm">
+      <input type="text" id="pageUrl" aria-label="Page on the brand website" placeholder="Paste a page from the brand website, e.g. a villa page, to fetch its photos">
+      <button type="submit" class="pri" id="fetchBtn">Fetch photos</button>
+    </form>
     <div class="tray" id="tray" style="margin-top:12px"></div>
   </div>
 </section>
@@ -319,13 +325,29 @@ async function loadIdeas(refresh){
 }
 $('refreshIdeas').onclick=()=>loadIdeas(true);
 
-// ---------- sync photos ----------
+// ---------- photos from the brand website ----------
+async function reloadPhotos(tick){
+  photos=[...(await api('/api/photos')).photos,...photos.filter(p=>p.upload)];tray();
+  if(tick&&tick.length){document.querySelectorAll('#tray input').forEach(cb=>cb.checked=tick.includes(cb.dataset.id))}
+}
 $('sync').onclick=async()=>{
-  const b=$('sync');b.disabled=true;b.textContent='Syncing…';setStatus('Fetching photos from the website. This can take a minute…');
-  try{const r=await api('/api/sync',{});photos=[...(await api('/api/photos')).photos,...photos.filter(p=>p.upload)];tray();
+  const b=$('sync');b.disabled=true;b.textContent='Syncing…';setStatus('Fetching photos from the whole website. This can take a few minutes…');
+  try{const r=await api('/api/sync',{});await reloadPhotos();
     setStatus(`Synced ${r.found} photos from the website${r.described?`, ${r.described} described by Claude`:''}.`)}
-  catch(e){setStatus('Sync failed: '+e.message,true)}finally{b.disabled=false;b.textContent='Sync from website'}
+  catch(e){setStatus('Sync failed: '+e.message,true)}finally{b.disabled=false;b.textContent='Sync whole website'}
 };
+$('fetchForm').addEventListener('submit',async e=>{
+  e.preventDefault();const url=$('pageUrl').value.trim();if(!url){$('pageUrl').focus();return}
+  const b=$('fetchBtn');b.disabled=true;b.textContent='Fetching…';setStatus('Fetching photos from that page…');
+  try{const r=await api('/api/fetch-page',{url});await reloadPhotos(r.ids);$('pageUrl').value='';
+    setStatus(`Added ${r.ids.length} photos from that page and ticked them. Now ask for your stories.`)}
+  catch(e){setStatus(e.message||'Could not fetch that page.',true)}finally{b.disabled=false;b.textContent='Fetch photos'}
+});
+// The server fetches the website photos on its first start: refresh the tray when that finishes.
+(async function watchSync(){
+  try{const s=await api('/api/sync');if(s.running){setTimeout(watchSync,5000);$('sync').textContent='Syncing…';$('sync').disabled=true;return}
+    $('sync').textContent='Sync whole website';$('sync').disabled=false;if(s.last)await reloadPhotos()}catch(e){}
+})();
 
 // ---------- start ----------
 (async()=>{

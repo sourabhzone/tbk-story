@@ -237,13 +237,18 @@ class BrandScraper:
                            name=name, desc=desc)
 
     # ---------------------------------------------------------------- crawl
-    def run(self) -> list[ImageRecord]:
-        queue, seen_pages, seen_imgs = deque([self.base]), set(), set()
+    def run(self, start: str | None = None, max_pages: int | None = None) -> list[ImageRecord]:
+        """Crawl from `start` (default: the home page). max_pages=1 fetches just that page."""
+        start = (start or self.base).split("#")[0].rstrip("/") or self.base
+        if start != self.base and not self._allowed(start):
+            raise ValueError(f"{start} is not a page on {self.host} that the crawler may open.")
+        limit = max_pages or self.sc["max_pages"]
+        queue, seen_pages, seen_imgs = deque([start]), set(), set()
         records: list[ImageRecord] = []
         digests: set[str] = set()
-        while queue and len(seen_pages) < self.sc["max_pages"] and len(records) < self.sc["max_images"]:
+        while queue and len(seen_pages) < limit and len(records) < self.sc["max_images"]:
             page = queue.popleft()
-            if page in seen_pages or (page != self.base and not self._allowed(page)):
+            if page in seen_pages or (page not in (self.base, start) and not self._allowed(page)):
                 continue
             seen_pages.add(page)
             r = self._fetch(page)

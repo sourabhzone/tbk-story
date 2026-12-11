@@ -14,7 +14,22 @@ It has the same look and flow as The Blue Kite story studio: a teal request band
         GitHub Actions: daily ideas 07:00 IST · weekly photo sync · stories on request
 ```
 
-## Quick start
+## Put it online (a web app your team opens by link)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sourabhzone/tbk-story)
+
+1. Click the button and sign in to Render (a free account works).
+2. Render asks for two values:
+   - `ANTHROPIC_API_KEY`: your Claude API key from https://console.anthropic.com
+   - `STUDIO_PASSWORD`: the password your team will type to open the studio
+3. Click **Apply**. After about 3 minutes you get a link like `https://tbk-story-studio.onrender.com`.
+   Open it, type any user name and the password, and you're in.
+
+When the app starts, it fetches photos from thebluekite.com by itself. To use a particular villa, paste its page link into **Fetch photos**: the app pulls that page's photos and ticks them for the next stories.
+
+On Render's free plan the app sleeps after 15 minutes without visitors, so the first visit after a break takes about a minute to wake up. Choose the Starter plan if you want it always awake.
+
+## Run it on your computer
 
 ```bash
 git clone <this repo> && cd bluekite-story-studio
@@ -33,10 +48,10 @@ Get an API key at https://console.anthropic.com. Without a key, the studio still
 |---|---|
 | **Request** | Type what the story is for, choose how many and the look (teal, white or slate panel, full-bleed, or a mix). Tick *Use what's happening in Goa today* to give Claude the day's weather, events and headlines. |
 | **Today in Goa** | Weather in Assagao, upcoming Goa events, the season, safe local headlines, and 6 ideas. *Use this idea* fills in the request. The ideas also appear as chips under the request box. |
-| **Photos** | The 5 starter villa photos plus everything synced from the website. Tick the ones Claude may use, or upload your own. Uploads stay in the browser; Claude only sees a small preview. **Sync from website** refreshes the library. |
+| **Photos** | The 5 starter villa photos plus everything fetched from the website. **Fetch photos** takes a page link (for example one villa) and adds its photos, already ticked. **Sync whole website** crawls up to 25 pages. You can also upload your own: uploads stay in the browser, and Claude only sees a small preview. |
 | **Stories** | Each story is drawn in the browser. You can edit any line, change the layout, colour or photo, ask Claude for a change ("warmer", "shorter"), download a PNG, or download everything as a zip. |
 
-To host it for the team, run it with Docker (`docker build -t studio . && docker run -p 8000:8000 -e ANTHROPIC_API_KEY=... -e STUDIO_PASSWORD=... studio`) on any small server or a service such as Render, Railway or Fly.io. **Set `STUDIO_PASSWORD`** so only your team can use it.
+Other hosts: run it with Docker (`docker build -t studio . && docker run -p 8000:8000 -e ANTHROPIC_API_KEY=... -e STUDIO_PASSWORD=... studio`) on any small server or a service such as Render, Railway or Fly.io. **Set `STUDIO_PASSWORD`** so only your team can use it.
 
 ## Command line
 

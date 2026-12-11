@@ -71,3 +71,24 @@ def test_password(cfg, monkeypatch):
     c = _client(cfg, monkeypatch)
     assert c.get("/api/config").status_code == 401
     assert c.get("/api/config", auth=("team", "kite")).status_code == 200
+
+
+def test_fetch_one_page_from_brand_site(cfg, monkeypatch, site_url):
+    cfg["brand"]["website"] = site_url
+    c = _client(cfg, monkeypatch)
+    r = c.post("/api/fetch-page", json={"url": site_url + "/goa/villas/la-selva/"})
+    assert r.status_code == 200, r.text
+    assert r.json()["found"] == 1 and len(r.json()["ids"]) == 1      # just that page: the garden photo
+    ids = [p["id"] for p in c.get("/api/photos").json()["photos"]]
+    assert r.json()["ids"][0] in ids
+    bad = c.post("/api/fetch-page", json={"url": "https://other.example/villa"})
+    assert bad.status_code == 400
+
+
+def test_auto_sync_on_start(cfg, monkeypatch, site_url):
+    cfg["brand"]["website"] = site_url
+    monkeypatch.setenv("AUTO_SYNC", "1")
+    monkeypatch.setattr(server, "load_config", lambda: cfg)
+    server._auto_sync()
+    assert server._sync_state["last"]["found"] == 4
+    assert sum(p["source"] == "website" for p in server.library.photos(cfg)) == 3

@@ -10,6 +10,7 @@ import logging
 import os
 import re
 import threading
+from contextlib import asynccontextmanager
 
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
@@ -33,7 +34,13 @@ def auth(creds: HTTPBasicCredentials | None = Depends(security)):
         raise HTTPException(401, "Password required", headers={"WWW-Authenticate": "Basic"})
 
 
-app = FastAPI(title="Story Studio", dependencies=[Depends(auth)])
+@asynccontextmanager
+async def lifespan(_app):
+    threading.Thread(target=_auto_sync, daemon=True).start()  # defined below
+    yield
+
+
+app = FastAPI(title="Story Studio", dependencies=[Depends(auth)], lifespan=lifespan)
 app.mount("/files/assets", StaticFiles(directory=ROOT / "assets"), name="assets")
 
 _ideas_cache: dict = {}
@@ -152,21 +159,83 @@ def get_ideas(refresh: int = 0):
 
 
 _sync_lock = threading.Lock()
+_sync_state: dict = {"running": False, "last": None, "error": None}
+
+
+def _do_sync(cfg: dict, start: str | None = None, max_pages: int | None = None) -> dict:
+    recs = BrandScraper(cfg, resolve(cfg["photos"]["library_dir"])).run(start=start, max_pages=max_pages)
+    described = library.describe_new(cfg) if cfg["scraper"].get("describe_with_claude") else 0
+    return {"found": len(recs), "described": described, "ids": ["web-" + r.path.rsplit("-", 1)[-1].split(".")[0]
+                                                                for r in recs if r.kind != "logo"]}
+
+
+class FetchPage(BaseModel):
+    url: str = Field(min_length=8, max_length=500)
 
 
 @app.post("/api/sync")
 def sync_photos():
+    """Crawl the whole brand website for photos."""
     if not _sync_lock.acquire(blocking=False):
-        raise HTTPException(409, "A sync is already running.")
+        raise HTTPException(409, "A photo sync is already running. Try again in a minute.")
+    _sync_state["running"] = True
     try:
-        cfg = load_config()
-        recs = BrandScraper(cfg, resolve(cfg["photos"]["library_dir"])).run()
-        described = library.describe_new(cfg) if cfg["scraper"].get("describe_with_claude") else 0
-        return {"found": len(recs), "described": described}
+        return _do_sync(load_config())
+    except ValueError as e:
+        raise HTTPException(400, str(e)) from e
+    finally:
+        _sync_state["running"] = False
+        _sync_lock.release()
+
+
+@app.post("/api/fetch-page")
+def fetch_page(req: FetchPage):
+    """Fetch the photos on one page of the brand website, e.g. a single villa."""
+    cfg = load_config()
+    url = req.url.strip()
+    if not url.startswith(("http://", "https://")):
+        url = "https://" + url
+    if not _sync_lock.acquire(timeout=60):
+        raise HTTPException(409, "A photo sync is running. Try again in a minute.")
+    try:
+        res = _do_sync(cfg, start=url, max_pages=1)
     except ValueError as e:
         raise HTTPException(400, str(e)) from e
     finally:
         _sync_lock.release()
+    if not res["found"]:
+        raise HTTPException(404, "No usable photos found on that page. It may load its photos with JavaScript; "
+                                 "upload them instead.")
+    return res
+
+
+@app.get("/api/sync")
+def sync_status():
+    return _sync_state
+
+
+def _auto_sync():
+    """On start-up, fetch the website photos once if the library has none (e.g. a fresh server)."""
+    cfg = load_config()
+    if not cfg["brand"].get("website") or os.environ.get("AUTO_SYNC", "1") == "0":
+        return
+    if any(p["source"] == "website" for p in library.photos(cfg)):
+        return
+    if not _sync_lock.acquire(blocking=False):
+        return
+    _sync_state["running"] = True
+    try:
+        _sync_state["last"] = _do_sync(cfg)
+        _sync_state["error"] = None
+    except Exception as e:  # noqa: BLE001 - never crash the app over a sync
+        log.warning("auto sync failed: %s", e)
+        _sync_state["error"] = str(e)
+    finally:
+        _sync_state["running"] = False
+        _sync_lock.release()
+
+
+
 
 
 @app.exception_handler(Exception)

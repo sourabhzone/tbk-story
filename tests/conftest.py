@@ -37,3 +37,8 @@ def cfg(tmp_path, monkeypatch):
     monkeypatch.setenv("NO_PROXY", "127.0.0.1,localhost")
     yield c
     shutil.rmtree(tmp_path, ignore_errors=True)
+
+
+@pytest.fixture(autouse=True)
+def _no_auto_sync(monkeypatch):
+    monkeypatch.setenv("AUTO_SYNC", "0")

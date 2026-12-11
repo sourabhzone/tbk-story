@@ -1,0 +1,16 @@
+# One-click deploy to Render: https://render.com/deploy?repo=https://github.com/sourabhzone/tbk-story
+services:
+  - type: web
+    name: tbk-story-studio
+    runtime: python
+    plan: free
+    buildCommand: pip install -e .
+    startCommand: storymaker serve --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/sync
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: ANTHROPIC_API_KEY      # Render asks you for this when you deploy
+        sync: false
+      - key: STUDIO_PASSWORD        # the password your team types to open the studio
+        sync: false
