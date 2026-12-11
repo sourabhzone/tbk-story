@@ -1,0 +1,54 @@
+name: Daily Goa story ideas
+
+on:
+  schedule:
+    - cron: "30 1 * * *"     # 07:00 IST every day
+  workflow_dispatch:
+    inputs:
+      drafts:
+        description: "Also draft finished stories for the top N ideas (needs ANTHROPIC_API_KEY)"
+        default: "2"
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  ideas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e .
+
+      - name: Generate today's ideas
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: storymaker -v ideas --quiet --render "${{ github.event.inputs.drafts || '2' }}"
+
+      - name: Save ideas to the repo
+        run: |
+          git config user.name "story-studio-bot"
+          git config user.email "story-studio-bot@users.noreply.github.com"
+          git add ideas/
+          git commit -m "Story ideas for $(TZ=Asia/Kolkata date +%F)" || echo "No changes"
+          git push
+
+      - name: Upload draft stories
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: draft-stories
+          path: output/stories/
+          if-no-files-found: ignore
+
+      - name: Post ideas as an issue (you get a notification)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DAY=$(TZ=Asia/Kolkata date +%F)
+          cp "ideas/$DAY.md" /tmp/issue.md
+          printf '\n---\nDraft stories (if any): %s\n' "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >> /tmp/issue.md
+          gh label create story-ideas --color 168d9c --force >/dev/null 2>&1 || true
+          gh issue create --title "Story ideas · $DAY" --body-file /tmp/issue.md --label story-ideas

@@ -1,0 +1,33 @@
+name: Make stories on request
+
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: "What story do you need?"
+        required: true
+        default: "Three calm stories for Christmas week at the villa"
+      count:
+        description: "How many (0 = Claude decides)"
+        default: "0"
+      look:
+        description: "mix | teal | white | slate | bleed"
+        default: "mix"
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e .
+      - name: Write and lay out the stories
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REQUEST: ${{ github.event.inputs.request }}
+        run: storymaker make "$REQUEST" --count "${{ github.event.inputs.count }}" --look "${{ github.event.inputs.look }}" --out output/stories/request
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stories
+          path: output/stories/request/
