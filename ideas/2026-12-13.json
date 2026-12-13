@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-13",
+  "source": "templates",
+  "signals": {
+    "date": "2026-12-13",
+    "weekday": "Sunday",
+    "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+    "events": [
+      {
+        "name": "Serendipity Arts Festival, Panaji",
+        "approx": true,
+        "start": "2026-12-12",
+        "end": "2026-12-21",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "art",
+          "music",
+          "panaji"
+        ]
+      },
+      {
+        "name": "Goa Liberation Day",
+        "approx": false,
+        "start": "2026-12-19",
+        "end": "2026-12-19",
+        "days_away": 6,
+        "when": "in 6 days",
+        "tags": [
+          "goa",
+          "pride",
+          "history"
+        ]
+      },
+      {
+        "name": "Christmas season",
+        "approx": false,
+        "start": "2026-12-20",
+        "end": "2026-12-31",
+        "days_away": 7,
+        "when": "in 7 days",
+        "tags": [
+          "christmas",
+          "stars",
+          "cribs",
+          "sweets",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Christmas Day",
+        "approx": false,
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "days_away": 12,
+        "when": "in 12 days",
+        "tags": [
+          "christmas",
+          "family",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Peak beach & music festival season",
+        "approx": true,
+        "start": "2026-12-26",
+        "end": "2026-12-30",
+        "days_away": 13,
+        "when": "in 13 days",
+        "tags": [
+          "music",
+          "party",
+          "beach"
+        ]
+      },
+      {
+        "name": "New Year's Eve",
+        "approx": false,
+        "start": "2026-12-31",
+        "end": "2026-12-31",
+        "days_away": 18,
+        "when": "in 18 days",
+        "tags": [
+          "party",
+          "beach",
+          "fireworks"
+        ]
+      },
+      {
+        "name": "New Year's Day",
+        "approx": false,
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "days_away": 19,
+        "when": "in 19 days",
+        "tags": [
+          "party",
+          "beach",
+          "celebration"
+        ]
+      }
+    ],
+    "weather": {
+      "place": "Assagao",
+      "days": [
+        {
+          "date": "2026-12-13",
+          "sky": "partly cloudy",
+          "max_c": 33,
+          "min_c": 19,
+          "rain_chance": 0,
+          "sunrise": "06:52",
+          "sunset": "18:05"
+        },
+        {
+          "date": "2026-12-14",
+          "sky": "fog",
+          "max_c": 32,
+          "min_c": 19,
+          "rain_chance": 0,
+          "sunrise": "06:52",
+          "sunset": "18:05"
+        },
+        {
+          "date": "2026-12-15",
+          "sky": "fog",
+          "max_c": 32,
+          "min_c": 18,
+          "rain_chance": 0,
+          "sunrise": "06:53",
+          "sunset": "18:06"
+        }
+      ]
+    },
+    "news": [
+      {
+        "title": "New and Old Mandovi bridges to remain closed for traffic in phases on Sunday",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0NXVE1FeDBBNFpMcTJxN3hVR2l6UlFRc01GTlpwZXVJX0dIR1BlWldWTHpfaVptandMcWhwbUVEc1lNVTJCckphV0t0SmMyWC1IbkRUSlpGTzlNc0d2TWdnTVIwdC1QbFhrRF9MZnJTZkVYdlNQaTZZbkxvakphUUtpUUVIc3Y1STE5ZVA3SUNCcEltZkJQbDJ1d19YU2FVcmpvRDhXV0h6YkdCXzExRzEzdlZmeHZ5ejh1U3h3?oc=5",
+        "date": "Fri, 11 Dec 2026 10:22:36 GMT"
+      },
+      {
+        "title": "Goa records nearly 97 lakh tourist arrivals till November 2026, registers 1.19% growth",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeUJQcm1XUnpjYk9VajJ1Q0V6V0hYZDJhTWtHNzRlRFRESElsckhCSUNtTjFfdkFGOTZFcF9KNFhTYV9WRXNGNGExYU5zNFBqNE5PaVZkSUFkd3BHbTFYaXdDV3J5a3hsOVNiTTV0cEhWRTFDRUEzUUhMSjAtRHZtamtXZndSbjNTVHcxZURyUnZFcUdBbG1XOVV3amN0U2NIRGtXNWw0NEd1cDNXSmJtNnlpMk5JM1BYcnJZZzQzSkpqM1NBZFRtUWtsWDNhalVFSHlZcGkzQkxNc1JmSmFtc09B?oc=5",
+        "date": "Sun, 13 Dec 2026 06:48:00 GMT"
+      },
+      {
+        "title": "Goa Tourist Arrivals Soar 1.19% in Jan-Nov Period",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1RMdzFwdEQ5ektpUEszQnF2ZGFQVXpuZFoxV01DU0JyQjhqMlJkMFNOb3JWTnRTSDNnc2pFckoxUXlXWFlHclRyc01SNDlfUlZfQjZlT1dwWm12UFh5eVRoWUp5RUp3ZFo1UkVwTXRwTFVDaWV3bU1UbUtEbHdaeTN1U0RGZVo3OEd4OHFFZ2xnZEhRV1c5VnQ3UW1odjJzY1HSAacBQVVfeXFMTklic0loTnZpR3NQRmtFWVlOTE9BeXZsRzB5WWlRLUlMeFZrWFZHRkFxU0M4MU9DWlFXRnZlTS0tYU5rSUpoVGx6UE9CZXhSZU53VVFDMnFEYWVONGYxa2pPQlpBYjB2V05wdzBrcW1PTnJrdFQxYVJzU1FLVmVQZmxhanpMVGlLOS12WUNqNzRKelVsb28ydFN5aXRDLUpfQjhBVDV1SUE?oc=5",
+        "date": "Sun, 13 Dec 2026 11:38:47 GMT"
+      },
+      {
+        "title": "Goa logs 96.98 lakh tourist arrivals till Nov 2026",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjkzbUx4OHFGODNzWDFVZ2pNdWNVMGY0Z05RT0JkR2Rvdlh4TUJpdVUxQV92ZzhIeGR6SlFtUlNMU1JJSzZBTGpuWXpZZEtrUEZEMmF3SWMxNi1BdlRQbFd6M080aWRWMG4tWEQ0eV82bkN0YnlkdzJ6cmdKaHNjeDlrb0MwUGZ6MkpySTloWFZpZ2lQNWU3Zw?oc=5",
+        "date": "Sun, 13 Dec 2026 10:38:08 GMT"
+      },
+      {
+        "title": "Sardesai questions safety in Goa, says DGP advised private security",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFZPMlFrc2ZINDY2S3V6a0hfOXVTVXFfU1ZoUDdhQ3ZRNkJkN0hEek5QLWIwaUhTOHdLWDQySXBlUDN1VFlQalJ0QWhlYm1yeE15TXlOcXRLRktZU0JVQndDTDJ4VkxXZXlSaEE2T3RpVUwzUGt6Yk4zZkRmZEFFOFpJdVZFQ3JwQXBvWTJDendBVnFhNGUzVDZrZFdFMWNRWW9WNFVDQm9PR1otMWFFdw?oc=5",
+        "date": "Fri, 11 Dec 2026 10:21:30 GMT"
+      },
+      {
+        "title": "CGC vs KKG, 59th Match, Group A, Indian Softball Cricket League 2026 - Commentary",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUprWnBUZUloeXRiOWQxX3BBWndDbnZBV1VDbnEwTnk4N0lLVVdUa3U3dEZ0Wkhmc0pMYVYzdjFKOGZxdmZwZVRNQjRjYjQ3RUxfelpKaDVFU2VzdjctTEF1dDBWc0N3RlZpdzBxYlctVEFhRlY3V2RmaTZSV1B0b0tXTjE4ZVJOSklKd2ZDeVBydWpXMndEZ2xhcFU0Q2VVRUZHNHVFb0ZjUlZiOGs4NVN4Uk9rdw?oc=5",
+        "date": "Thu, 10 Dec 2026 10:59:15 GMT"
+      },
+      {
+        "title": "Bengaluru-Goa Vande Bharat Is Slowest, But Its Scenic Route Makes The Journey Special",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUoxaV9qaktVOEdsdjB5dG5TZzktSWoyUERFbHJPZzhSWnlSY0NhQ0xxa0k4OXNpMGlaNWV1R1EyalMwVnFGdTVIdzBuMkQ0aGo5OVg0UkwxUzVwSWVRa1BWcy1pZi1ac1VDM09YSUJaYzJYb0N1b2RfQnltTE5OeW5TenVYMDVFNExMZzFKUFFzclI1MDhkZGN4dFpyX3QzS1JuNHdvWlM2Y25xYjJQMnp4Tm5Xc0VmWkU1Snln0gHGAUFVX3lxTE5qUG5VWFEzZjdhcVpGMmp1eFVlbHU0MVg0UG9TSDBtdGFNOWN5WmlzN0czdEVRYURMM1VPeWNVNDlaWGk2NFFBS01keFdGbWdxUVhqVE8xQkhYaWZZbXZCci1sQkhQVjZmZDVRcUtxcEFnd0pSLW1rVTNIYW9uejhaWHl3WW1UVVNmUm5ZS2dLcGtqM3VYdVplOFh2OTN5VldFNUNtc3REQ2xxZlVwczEzaUozdTlGdHJ2clN6bEJrR3Q0bzdjQQ?oc=5",
+        "date": "Sun, 13 Dec 2026 06:38:42 GMT"
+      },
+      {
+        "title": "Ridhira Retreats Unveils Restored 1863 Indo-Portuguese Villa in Goa",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GTlM4Q3cySnA2b2hwLWVtM2pFR21Sb0JYS1lOeUZlSFFrazRURkpiU2ZzX09Nc2NoYzRVekotdldaUG9mRm9jR3NEQjBtYmlrNEdwQWo2alZCTjNhMVJOb3Nid21nLVJoNGVTNWpyRHBJTDRkOXNF?oc=5",
+        "date": "Sat, 12 Dec 2026 16:40:42 GMT"
+      },
+      {
+        "title": "Pondicherry Under-23s vs Goa Under-23s at Pune, Men's U23 State A Trophy Elite T20, 11 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWx3UDJYclRYcjVVMG1zd09UNGVZQVJtQ2dkOG5PcnNqWU5mcFE4X0hoYkRGRzZva01DbnlnZ0ZJcDVwZlZoSVNpcGZFNGpqLWdNUGtyT3ZwT2dpd2FzWFhkb3IyUlZMUEx3S1U1SmdzREFib0lyQ09NOVdfSGdmdG4zengxd1FzTmRmV2RyaXNXemZrQmtQS2hORkRDUml0VnpHR2NqME5qX1RuZjNtaF91MDQtV2l5?oc=5",
+        "date": "Thu, 10 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "title": "Goa carrying forward Parrikar’s vision of development: CM Sawant on late leader’s birth anniversary",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmQwMEQtRGo4MXRnaWExSThoUUw5NUFRdkw0NnE0WllCanpnVVM3blZhLWFSVHpMeWVDUnVoNlo0M1lzMmJ6YTlXQ0FjUk1lTGF2YTRfYk9feWR2bm1zbWVmNmJ3MnJITlVUSGRqTEVGZEVwUDBPU0dZUm5JT2JhVTFkZlY5NnhIX1N3VzlISnZ2V2RzREtaNElrRDUxemNzYWZsLVNURFQ5OGNGbFJ6OXJ4YXRvcVJKbHFValhUUkxQWTFXeVpoSU1uTdIB0AFBVV95cUxPRTJPTHZOYjlENnRNUU9ZWkwtS2ZnVjVZVlp1akt2VS1NQUZoWmp5SGNoeU1jMWZOZDRIV3E1WXZFU1dVLURUX1BOQzV1V2xqZGZWVzVGWmNUOXJLaUUteng5SFhuYVAxNVJhd0EyVFUxMWJhVkg3ckxfb1J6QUd3cmlkUTlYU1h6SHZkaUU3NC1JSUJXSng1Y3Q2NURubExKZWVwQTFkSkdTWUVCN3RJcjhKZnpBajRXdnUwZEN5bFdZRmF2MS16VF92ZFAzVVNP?oc=5",
+        "date": "Sun, 13 Dec 2026 04:46:26 GMT"
+      },
+      {
+        "title": "Railways to run special trains between Mangaluru and Goa",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcE9hS0hDZHR6MmRHVlJ3VUtsTmRlUFgyVGpTNWRZM3I4dFotVnF4UUd3alhFQ3E5Q3E3dnBNZFpfQ2RiLUZHRHpLZk5YMUdmemJJN3YyaktpSlJWQ2g0OUVxVGl1OWplMHIyVUFaeVJZU1BpdXRvcUthVXg3M212NVIwbXE1Z1owZ2xoVjBJVkNpZnVDTU5oYzdnNS1neWlDeTAwQnYzX2J6SVctODlTa25nSDM1WFBDNGk0ci1ZVmrSAccBQVVfeXFMT21qRWhiLU9MdF8tZDJuR2ZPdFFsTVhzRnVVNGNuRHU4REQ3WndLLVV5V2dnNnRjS292RFdDTVBZVUVIUG1lQVRLVEdmc0lESG5OeVM2dkRZc0hRcS1CQWdaaDBiZVZnZFhzTDFhbUhCTkhHSEFkcElQbHdiblhObDc5SHMwaUxSbVBFNGtsMm9uQVUxWjJ6dTg4U285ck95ci11MGkxMEdOY2ZLckRhQ1FPbU9sN3NqLW45SUQ1NGd4bHdqeXBRTQ?oc=5",
+        "date": "Fri, 11 Dec 2026 13:42:49 GMT"
+      },
+      {
+        "title": "2027 assembly polls: Mann promises to replicate AAP’s Punjab model in Goa | Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUdlaUd3TjJINEFldHpwNWMzOWlrNFBvSkVVbUdaOFdFSmJNaFRsSm51VkRFRGZxSEozR2I1dzFXU3JITGx2Vlp2aUVhdEVnQklhNGtYVmJ2RU43R3BWQ2dwb3AxZW9HLXB0TW5MUUVuRFB2aUlIMEtYVzlNQ3k0cU1Td2dUd2MwdzZqNy1yYWF4OGxMRFFXVzlYZWRaLXJmTllBNkU1NVdqMXptZERDUldSUVN4enNFa0hEN05JazV4ajNUSUVhbWJsMDUzVFJaY3hkUTB0eTZrLXUybjRVWNIB5gFBVV95cUxQeC1oWEFRNXJHcnk0bjdzcWgyYWNyOTU5ZXpSQkRNWlVBSDFWOEwtWVphcGNNZHR3dGdZYTJrYjFEbUVwSUZOODhwTGgzcFY1ejA3N25WWVBJUnpWbkU4SW82S2cwQlRrNUtvaGVmSTFQc1J2NUJUZy1kMFp4R0VxSFVnVmdvcXl4YTV5RlBwNXJ5OTRuRTlPd0g0ajI5TF9wWlpQcDFTRTZxMHhUQnpZMWsyMXhFQ3l5SEcxRnVJYWxUeEpDZjV0U0pPZjZvNld0WS1nbkctdks3TnlxTThDdlF6U0hIdw?oc=5",
+        "date": "Sat, 12 Dec 2026 02:07:20 GMT"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Serendipity Arts Festival, Panaji",
+      "why_now": "Serendipity Arts Festival, Panaji is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Serendipity Arts Festival, Panaji: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Countdown: Goa Liberation Day",
+      "why_now": "Goa Liberation Day is in 6 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to Goa Liberation Day (in 6 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Countdown: Christmas season",
+      "why_now": "Christmas season is in 7 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to Christmas season (in 7 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Today's light",
+      "why_now": "partly cloudy, 33°C, sunset 18:05.",
+      "format": "single story",
+      "sticker": "",
+      "post_time": "5:30 pm",
+      "request": "One story about today's weather in Goa (partly cloudy, sunset at 18:05): golden-hour by the pool, use a full-bleed photo."
+    },
+    {
+      "title": "This or that",
+      "why_now": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+      "format": "poll",
+      "sticker": "Poll",
+      "request": "Two stories asking followers to choose: pool morning or beach morning? Keep it playful.",
+      "post_time": "1:00 pm"
+    },
+    {
+      "title": "Slow Goa, everyday",
+      "why_now": "It's Sunday.",
+      "format": "single story",
+      "sticker": "Question box",
+      "request": "A Sunday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "post_time": "10:00 am"
+    }
+  ]
+}
