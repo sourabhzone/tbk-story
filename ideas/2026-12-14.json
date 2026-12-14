@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-14",
+  "source": "templates",
+  "signals": {
+    "date": "2026-12-14",
+    "weekday": "Monday",
+    "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+    "events": [
+      {
+        "name": "Serendipity Arts Festival, Panaji",
+        "approx": true,
+        "start": "2026-12-12",
+        "end": "2026-12-21",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "art",
+          "music",
+          "panaji"
+        ]
+      },
+      {
+        "name": "Goa Liberation Day",
+        "approx": false,
+        "start": "2026-12-19",
+        "end": "2026-12-19",
+        "days_away": 5,
+        "when": "in 5 days",
+        "tags": [
+          "goa",
+          "pride",
+          "history"
+        ]
+      },
+      {
+        "name": "Christmas season",
+        "approx": false,
+        "start": "2026-12-20",
+        "end": "2026-12-31",
+        "days_away": 6,
+        "when": "in 6 days",
+        "tags": [
+          "christmas",
+          "stars",
+          "cribs",
+          "sweets",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Christmas Day",
+        "approx": false,
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "days_away": 11,
+        "when": "in 11 days",
+        "tags": [
+          "christmas",
+          "family",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Peak beach & music festival season",
+        "approx": true,
+        "start": "2026-12-26",
+        "end": "2026-12-30",
+        "days_away": 12,
+        "when": "in 12 days",
+        "tags": [
+          "music",
+          "party",
+          "beach"
+        ]
+      },
+      {
+        "name": "New Year's Eve",
+        "approx": false,
+        "start": "2026-12-31",
+        "end": "2026-12-31",
+        "days_away": 17,
+        "when": "in 17 days",
+        "tags": [
+          "party",
+          "beach",
+          "fireworks"
+        ]
+      },
+      {
+        "name": "New Year's Day",
+        "approx": false,
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "days_away": 18,
+        "when": "in 18 days",
+        "tags": [
+          "party",
+          "beach",
+          "celebration"
+        ]
+      }
+    ],
+    "weather": {
+      "place": "Assagao",
+      "days": [
+        {
+          "date": "2026-12-14",
+          "sky": "overcast",
+          "max_c": 32,
+          "min_c": 19,
+          "rain_chance": 0,
+          "sunrise": "06:52",
+          "sunset": "18:05"
+        },
+        {
+          "date": "2026-12-15",
+          "sky": "fog",
+          "max_c": 32,
+          "min_c": 18,
+          "rain_chance": 0,
+          "sunrise": "06:53",
+          "sunset": "18:06"
+        },
+        {
+          "date": "2026-12-16",
+          "sky": "overcast",
+          "max_c": 32,
+          "min_c": 21,
+          "rain_chance": 0,
+          "sunrise": "06:53",
+          "sunset": "18:06"
+        }
+      ]
+    },
+    "news": [
+      {
+        "title": "Is Goa Losing Its Holiday Charm? Entrepreneur's Post Sparks Debate",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXBuY2RFbXNWa3Y5ZUNHRjhESFl0c3hhdlcwTFVSZkVlNVFUYmw5R3B3VTRXRjNpZ1Q3TGprdWc1R2tPb0g2VGNQUW9ndU5TNU5NVUdIcHNOYnFxM2ZOSWxXdW02ZWdSYzFXY1ZRMGJmWmlLd09OdFpPeXhwc1Jkd1JoS3FRRXJyMkRGQXFJWGJuRmlTdGFwN2M3UFV4UWwwcndlQ9IBrAFBVV95cUxQbmFCb0gzMGhSXzkyNm5qQkMzZ1RrTDVXeDNlS2VVYmRxODVWb0VUcDdSYkluMjNFNFVoVDZseUNhTUpESkFSM2t6Ty1iRmg2Tmp3aEF6Ny1iOXk2V3RMdGRIck5jT3hWdG5xdU1aQ3ZMT2swRnJ0TE5mTjJYWmxqSkhiTDA5MzJXNkpleHUwSk1zZXpmcGxjTFBDdzdKb24tbnBqalpsek0tbWNo?oc=5",
+        "date": "Mon, 14 Dec 2026 05:46:40 GMT"
+      },
+      {
+        "title": "Pune founder's post on Goa prices sparks debate | Trending",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnlJWldLNVRzWEljOUVJWWpkZHA3ZnYtTDN5MGd1a0RtR2IzZ3BXVU1ULW56QTl6ZEdQS194WDN4V3J0dUdrU1MyZDZFVEZ1d0hwR0o4VnpxdXRlUEZleV9XNG1FRVJvLWZ1c2RjdnBqSVhyb1VoU210VDBZNDVGVjFQMXlJWVhmRWRJTE9PZkFxVVlEd3dPenljYnpmaDdybEdYUG5POGxKSkNhaUF2Rk95elV1VW5CSlYwVkRGbm5rZGs4ekItRlEyMTdoaGotS1d6RThuN1RrU0hwdTdZMVhheTFLRWtTdWRjbHNHN19yWkpEMW9fQmtB0gH_AUFVX3lxTE0wYkk5NkhnSVdvWGc5NzdNLXlBWUZUVkk4V0tsaWhvS0FpYk5uQjl1blYwU0pqcl9sQUR5WDdxTWVUV3F3R0l2dVlTVFVoR1lNMENBYTBvTVRDdWpLbU5GaVNoUzV1SGJkVGJXYmdSWGRteUxPNG9HN0o3c2VmY3BkY0VlMzQxcVo2SUhsSWRGbTNrRTh1WmFfX1BmMGtMTE0yZXA0YzdJcEFyc2hSSDdxLVdkU3RGbUM4dlN0YmI5VUhYM3dYajZDZUNWOS15Wk1URFJ4WE02djBfVzg2Qi01Ql90QUFlUEo2MjcyVjZxVklNV0wxbU9vT000Zm16VQ?oc=5",
+        "date": "Mon, 14 Dec 2026 01:29:48 GMT"
+      },
+      {
+        "title": "Goa is not what it used to be: Pune entrepreneur flags expensive food & taxi, Rs 2,500 breakfasts, Rs 1,00",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRGdyUFdOUjk2WUxMcDdrdjVEOHdZVHl3S0lIN2RNNlZjRm9CWVo0WlVSNHVoWERmSGpzeEtoeW9sY1djWU00ODlXR1hwV0pjRWpyNkZjYzViVVdoa3RSVFNnWmJ3LTNqdnFfZEJIblVhbjIxQWVTbmdHaHVJd2gxb2N2UnVWcXZNemJWd0JtVzVHN0s0RDNVZTd2bGNxWHBGMHh5TlN2X1BkZFZHSm53bjBob0tOM3AyX3Jtc1F6VkhDSHp2ek90YVJjbVg4TTV0Wk84czNEOHN0SmFhcWFjM0FIMkpqTFZPQnB0X3EyUldNc0MwRU42dUoyTEpEU0lLVHNSRURVNVBsY3ZqLXZ2UTMwdE53ZnRB0gGeAkFVX3lxTFBKV09OUDNPMmN1VWh4ZWxnNGMxR21UOVVjWUFnRmNuUjFpQ1FXUWdpbjRYWVdST1I4Z0ZCeEZnMzBwd3lzMjhsenhUYnRXQkZOSC1acDdmS1B2LXV0T3VCOGkweDdGQkdrNGJqTnRzb3VKYjE3OHN0UjU3V1E1b09FZGlzaExMZHc3cXdzWlMtRzE2OXctVm1sX3IxWnlzemNrdDhDZ2duVk92Sld3MEhZdlpLOHNjZ3NKMGdxTzF2ckFjbTFSanAwRWR6cnlzUFJZRHZLQjZuNVNfSGN4STlsNnpkazZ2eXV6UjJhSmsyYm5QUmtLbUJab1ZtM0s1QzFLcG5fakFKejdHNGhZNV9kaWoweHZvQWk1R3Z4Vnc?oc=5",
+        "date": "Mon, 14 Dec 2026 04:09:11 GMT"
+      },
+      {
+        "title": "Goa’s future belongs to its youth, time we heard from them: Rahul on his student outreach programme",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbjY1aVhNU0lTUzEtNnF4clhUMkxwaVlGMDJ2OGxZZEdKakg2cnRLb3dGM2tIN2ZXOUUzcU9kOGF2MUoxaUVHS2NMcmpjSjd4UGRsVVRQR1BhZ1dMV0NDODhqanlvTk5teFJqR2oyTThaU212WldOZFVPdllFcG9YczBCbTctbEl0QTRiMkhQNEU3bW9KcFhFM3hOYlZsQXY3a1Q1clBGRDk1WjUzMkVrcHotbUQxbWpSajZUaTJjZXFsSGQ5OVduaF93c2QxNUNwVlJsTWtRT0RmT1JNNl9PbjhKMndJejFYc0NNTEpna3M?oc=5",
+        "date": "Mon, 14 Dec 2026 11:57:19 GMT"
+      },
+      {
+        "title": "Rahul Gandhi to attend 'Chhatron Ki Goonj' in Goa on Dec 19",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUhUVkJsSkI0NHJIc0ZMY0VGTnR4cDJHU3l1czRFTkdDQ3ZCbXptWnU0eVRrNVQwd0ZWazdDOUxwWkVCSDVtcnU4MDVEb2tiWm9XQklqUjBJRTZzZEZTNDJYVGlac3BpZno2YzlGbG5ucWhEX2tkQnpyM2VFbWFoUThRbjZEVFk4VHk2eUJRSExkbVpjQ01qd1lBUTktNTJWNWF0Uw?oc=5",
+        "date": "Mon, 14 Dec 2026 09:12:34 GMT"
+      },
+      {
+        "title": "Rahul Gandhi to address ‘Chhatron Ki Goonj’ in Goa on December 19",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDh0R2F4RVFxUFYyaDVicXZWaFRaZGFrN0s5WEZMMHVJX3oydHVSS0JsYVRydkdvSmRUNlpUZHFOcUVVUHNTSzVXUUVDSXB0amdfc0RsaEtWZ3BBdGxHZjlwNldVTW13RVBDeDZ0Ylc1eFRkU3NYVFhNYlkyVVJ2QzZtX2VfaDFNVjljc2NTaGpQMHEwN240M2xCcmhlUm9rYUhzUklRVmtVaGNFenBacGIybml5c3V3ck5OWlh3cEpJQ0pvel9GTdIBzgFBVV95cUxQMEVweFUxTUtyeGtCZkFuM2stQ09zWHlCN0cwX2VQRUpFNUpfNUpiN2tPbGtGSmtqNDFSM2NiUUtvdVF0RGFtSTAwSkZveHkzQW1DYTRnLUJ5bnZnYlFtZmp1ZEhUV002b0pIM1QyV2xiZWtCdmZiU3QyUDZoeHR3eTlZVXZSb3kwNWVtbzM2b04tZVFodFB1NklDQl9YSko2YUtvR2dTNi1FNFlWcjVHbzY1Q2RRUDJjU1dFWEhwcGVqTjFld1pKMURWTnZuZw?oc=5",
+        "date": "Mon, 14 Dec 2026 00:16:00 GMT"
+      },
+      {
+        "title": "FC Goa Fight Back Twice To Hold Churchill Brothers In Thrilling Goa Derby",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1ZMbDFyR1VJWlZSTkFyUmJuNUFHTkx3ZDNwdS1LQ3VqYmQ0LWNZdW1mRjFGREJZQ1BtUEhRenc5cWs4RzR5WU9xNWdUa3FGbUpKeGl0LWx2V3JfeDlzM2xLVW5zRktLTUdkelVfRXlyZUpTeFZOQk5KdDJGYkxfbTNvQ0lNZmE0NzNsdkFLcTBmRjdqQV9DYnBBV1kxV2xlMlZ1TEhKdjZSN3ZUUmVEcEdn?oc=5",
+        "date": "Sun, 13 Dec 2026 20:19:54 GMT"
+      },
+      {
+        "title": "Goa derby in ISL double-header day: Indian Sports LIVE, December 13",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmN6cnNVakI3YmxfUUpidjZFVkRsNGlOWTJiLURob3RqT3l0VHFKal9yTWFWYTh3NGxpYnhPMXdqZTFXeHRfelZoV09jcWpLdUc4c01uVlFuX1Jhb254aFJveldwaUM5aE9SSVptX01UU1FETk5fclh3cVJpX3RwS0M1NUpHV0xVSFh0Mmo1anptZXRhT2VCRlBkMkFqYm0wTlR5UzFqUVYwVDQ?oc=5",
+        "date": "Sun, 13 Dec 2026 03:59:09 GMT"
+      },
+      {
+        "title": "FC Goa And Churchill Brothers Share Points In Intense Derby",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWWJIRDAwc2FpeUxaSzlPNVFCbEhqMndMV1c4bzJXM3JPMUlvNExsM1lxaE5WRkNTU2dpNzllWGtQYVVmaWNtd0VCV2NGLXdFSlUwTFhxQUhTRHlCQ0Vac3R2QTI3SWVELTBFWFZjWklfY1Y1bjhTWlBVYVFSNmlJY0dkVHdQNURlRVFrTVJxSWVwV1RfVjZNQnpSWXhNN1JsbEh0elduVGh0cWhyZ3RWdNIBswFBVV95cUxQQmVLNUt4ZEVQSWtsRzg2a0I0SGJwN2pvMVNFV1p2REJlcHlDNTU0d2ZvS0NZY3RkQTJDMjV2MU14MjBPVEQwek9oX1hNSGtSSEE5cEdleGdVRVBOZUhHS3VjRHhKZ1JDOWY4ekJqTmNfX3lQQkt0b3ZUQ0w3MUl1TXlnVjVLR2VoaXlLbFVpakl2aW1jTnFwcUo0d3pTZVVETmN4eXBKZl80TWMwdFBPMF96UQ?oc=5",
+        "date": "Sun, 13 Dec 2026 17:36:01 GMT"
+      },
+      {
+        "title": "Goa records nearly 97 lakh tourist arrivals till November 2026, registers 1.19% growth",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeUJQcm1XUnpjYk9VajJ1Q0V6V0hYZDJhTWtHNzRlRFRESElsckhCSUNtTjFfdkFGOTZFcF9KNFhTYV9WRXNGNGExYU5zNFBqNE5PaVZkSUFkd3BHbTFYaXdDV3J5a3hsOVNiTTV0cEhWRTFDRUEzUUhMSjAtRHZtamtXZndSbjNTVHcxZURyUnZFcUdBbG1XOVV3amN0U2NIRGtXNWw0NEd1cDNXSmJtNnlpMk5JM1BYcnJZZzQzSkpqM1NBZFRtUWtsWDNhalVFSHlZcGkzQkxNc1JmSmFtc09B?oc=5",
+        "date": "Sun, 13 Dec 2026 06:48:00 GMT"
+      },
+      {
+        "title": "Goa records 96.98 lakh tourist arrivals in Jan-Nov period; registers 1.19 pc growth",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWm1TTmZFelpUM0NYWUtRUW5ISENDQUd5dUhpYTJPcXdVcm9xX0FEUDEzUEdOd0MtWkZibXlXQUZhTVE2U0pVZDRQMld5Q1pUczlGVklYMzRQXzBPWVVOd3RNeHRnMXIyOWwyNTgyQUtuT1F6M1hRa3RrWm9EX0lEVFlQaHAyZjQwMjMxTFlEY0s0bjNnTHZnbWFOVk9wTGNNczY0c1RlYzRpTkdRVVFnNkN3ZnTSAbgBQVVfeXFMTnZNaFZmZmwwYW9TUFhQeHdsYmZVNmlOeU1obDNJTl9aZVRDY2pGYTdPMlJtWkMtVHhTaThiaDJYWWZZZGNjVU9Pa2x3NVhnVjFZWVhNQ0NjUjAxcWVFSUo5UXFRRVA1dzBDcEFfTjNWeFFRcXBHZXZ3WkFicFhxeG53NXBWNHZGbEp0OXMyZWRXTE9RYl9KaFE5dE5mczljLVlHbFJHX2R2cF91UlRTcDlZbUM5dENmZg?oc=5",
+        "date": "Sun, 13 Dec 2026 22:36:31 GMT"
+      },
+      {
+        "title": "Foreign Tourist Arrivals in Goa Decline 18.3%; Domestic Visitors Cross 93 Lakh",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTDYyMWNUSjN3N1VIeV9LazlIT3p4MmZuN1RSNThtNWxEbUlmcTJNWUdUcHJLX3BhSG9oby1oMHBHLW9iVDhiNWoycURrYjhnNXR1X2NQbjVYRU92TXl0MFFzVEVmRlh5S1pRSVZ3U1ROOGZiMUdjYWQzTE9JN21yRXlWZGtFMzJ6NnZNMVlxVTlqN21sLVlIdlZIcm5ULUNBS0NVS3dmcXB4WEVrSEJrU1pjOA?oc=5",
+        "date": "Mon, 14 Dec 2026 07:30:47 GMT"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Serendipity Arts Festival, Panaji",
+      "why_now": "Serendipity Arts Festival, Panaji is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Serendipity Arts Festival, Panaji: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Countdown: Goa Liberation Day",
+      "why_now": "Goa Liberation Day is in 5 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to Goa Liberation Day (in 5 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Countdown: Christmas season",
+      "why_now": "Christmas season is in 6 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to Christmas season (in 6 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Today's light",
+      "why_now": "overcast, 32°C, sunset 18:05.",
+      "format": "single story",
+      "sticker": "",
+      "post_time": "5:30 pm",
+      "request": "One story about today's weather in Goa (overcast, sunset at 18:05): golden-hour by the pool, use a full-bleed photo."
+    },
+    {
+      "title": "This or that",
+      "why_now": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+      "format": "poll",
+      "sticker": "Poll",
+      "request": "Two stories asking followers to choose: pool morning or beach morning? Keep it playful.",
+      "post_time": "1:00 pm"
+    },
+    {
+      "title": "Slow Goa, everyday",
+      "why_now": "It's Monday.",
+      "format": "single story",
+      "sticker": "Question box",
+      "request": "A Monday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "post_time": "10:00 am"
+    }
+  ]
+}
