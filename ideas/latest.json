@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "templates",
   "signals": {
-    "date": "2026-12-16",
-    "weekday": "Wednesday",
+    "date": "2026-12-17",
+    "weekday": "Thursday",
     "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
     "events": [
       {
@@ -24,8 +24,8 @@
         "approx": false,
         "start": "2026-12-19",
         "end": "2026-12-19",
-        "days_away": 3,
-        "when": "in 3 days",
+        "days_away": 2,
+        "when": "in 2 days",
         "tags": [
           "goa",
           "pride",
@@ -37,8 +37,8 @@
         "approx": false,
         "start": "2026-12-20",
         "end": "2026-12-31",
-        "days_away": 4,
-        "when": "in 4 days",
+        "days_away": 3,
+        "when": "in 3 days",
         "tags": [
           "christmas",
           "stars",
@@ -52,8 +52,8 @@
         "approx": false,
         "start": "2026-12-25",
         "end": "2026-12-25",
-        "days_away": 9,
-        "when": "in 9 days",
+        "days_away": 8,
+        "when": "in 8 days",
         "tags": [
           "christmas",
           "family",
@@ -65,8 +65,8 @@
         "approx": true,
         "start": "2026-12-26",
         "end": "2026-12-30",
-        "days_away": 10,
-        "when": "in 10 days",
+        "days_away": 9,
+        "when": "in 9 days",
         "tags": [
           "music",
           "party",
@@ -78,8 +78,8 @@
         "approx": false,
         "start": "2026-12-31",
         "end": "2026-12-31",
-        "days_away": 15,
-        "when": "in 15 days",
+        "days_away": 14,
+        "when": "in 14 days",
         "tags": [
           "party",
           "beach",
@@ -91,8 +91,8 @@
         "approx": false,
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "days_away": 16,
-        "when": "in 16 days",
+        "days_away": 15,
+        "when": "in 15 days",
         "tags": [
           "party",
           "beach",
@@ -104,19 +104,10 @@
       "place": "Assagao",
       "days": [
         {
-          "date": "2026-12-16",
-          "sky": "overcast",
-          "max_c": 35,
-          "min_c": 22,
-          "rain_chance": 0,
-          "sunrise": "06:53",
-          "sunset": "18:06"
-        },
-        {
           "date": "2026-12-17",
-          "sky": "fog",
+          "sky": "overcast",
           "max_c": 33,
-          "min_c": 21,
+          "min_c": 22,
           "rain_chance": 0,
           "sunrise": "06:54",
           "sunset": "18:06"
@@ -129,34 +120,68 @@
           "rain_chance": 0,
           "sunrise": "06:54",
           "sunset": "18:07"
+        },
+        {
+          "date": "2026-12-19",
+          "sky": "overcast",
+          "max_c": 33,
+          "min_c": 21,
+          "rain_chance": 0,
+          "sunrise": "06:55",
+          "sunset": "18:07"
         }
       ]
     },
     "news": [
+      {
+        "title": "Pune founder's post on Goa prices sparks debate | Trending",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnlJWldLNVRzWEljOUVJWWpkZHA3ZnYtTDN5MGd1a0RtR2IzZ3BXVU1ULW56QTl6ZEdQS194WDN4V3J0dUdrU1MyZDZFVEZ1d0hwR0o4VnpxdXRlUEZleV9XNG1FRVJvLWZ1c2RjdnBqSVhyb1VoU210VDBZNDVGVjFQMXlJWVhmRWRJTE9PZkFxVVlEd3dPenljYnpmaDdybEdYUG5POGxKSkNhaUF2Rk95elV1VW5CSlYwVkRGbm5rZGs4ekItRlEyMTdoaGotS1d6RThuN1RrU0hwdTdZMVhheTFLRWtTdWRjbHNHN19yWkpEMW9fQmtB0gH_AUFVX3lxTE0wYkk5NkhnSVdvWGc5NzdNLXlBWUZUVkk4V0tsaWhvS0FpYk5uQjl1blYwU0pqcl9sQUR5WDdxTWVUV3F3R0l2dVlTVFVoR1lNMENBYTBvTVRDdWpLbU5GaVNoUzV1SGJkVGJXYmdSWGRteUxPNG9HN0o3c2VmY3BkY0VlMzQxcVo2SUhsSWRGbTNrRTh1WmFfX1BmMGtMTE0yZXA0YzdJcEFyc2hSSDdxLVdkU3RGbUM4dlN0YmI5VUhYM3dYajZDZUNWOS15Wk1URFJ4WE02djBfVzg2Qi01Ql90QUFlUEo2MjcyVjZxVklNV0wxbU9vT000Zm16VQ?oc=5",
+        "date": "Mon, 14 Dec 2026 01:29:48 GMT"
+      },
+      {
+        "title": "Ludic opens first physical store in Goa, sells 65,000 pairs of sliders after launching the category",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUTVTT0pQNFAtMDhwblFzdmpyNUJoSjJaYnljczZoTnRQZkQwQjc0T0FZNjBOMGx0a2ZmeWlIZGVRNWZzSjZIMEh5Unl1aG5ySk5Kc3dPU3phRFF4Zk9ubkhsbEJ1aGw4VkplZzZUM0VfX2lwazg2YmM2cUFTamxEam5Za3dJSEJuZ2lvcWl0RWRPU2pYM3p2ZjZGajNPVGc3cDg5d0FBNUdFTml5UDRVcWZBMmkwX1VHbnpOa05FS2ZoN3c3Q1dTb200bGxiSGVKMWJuZnF0b00wcFFhWDNzT04tQ1RHZDVWWjRRMnRVRFU2cV9NVU5YV3VGZzItc0lwMlN0Z3FMMl8zUTBsMWfSAZMCQVVfeXFMT25rN1JFLTNpek1yUGtoVkZDbUpsdnlSXzFVMnQ5ejhxUGprVHVGZ3BMODBDMERoU0hEaEJycWo5OHIycUpVdmdHdWFwSEc2NkJoM0ItUEtPM2M0MDNUSzM0U0o0UVNXNHBrb0daa2h2UkViVWpxX3FVMXZXVDFwcm1OSDhJRHh5YlNxS21uQmJPbmdiZmtab1BPS2I1S0dHTGY2LUZwZDk2MHFnOF90MGloTlFYUG1uY1FVbWYwbE9uTTZZWXA4VFBveW4zd0JVbENCNV95cWdSWUtNdnNjWkRBbnlxblRRTTIzblktRG5ETVQ3NFBqSVlNVGE5ejlTWkh0c29UdVdIM29vOUp3WEJiR3M?oc=5",
+        "date": "Thu, 17 Dec 2026 06:40:00 GMT"
+      },
       {
         "title": "TATA IPL Auction 2027 in Goa...Loading!",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RT3JLWkpjN0sxbDMwRGJFejJsNlZta1hpQU96cW41ZDdsendCNzdKTXlXemlGZGZhLUxmLXo3eGJvcExpSFY0aVdtUkdLQVJvbm9xRE56bzdfX0pnS0pEc01sWEMzMG5SMXFHb0J5cHRId09GV1U3T3hKUGFTMHc?oc=5",
         "date": "Tue, 15 Dec 2026 04:30:00 GMT"
       },
       {
-        "title": "IPL 2027 mini-auction begins in Goa as 10 franchises gear up for bidding",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1LRTZ6cWt2czZlMGQwalg5VXFPdjQzMWRwbXZldVp1RjdDOEEwQ3JEeFdobk4tV2lJS1BFNUxzNVZTU2E5YV81eXQ0MnRYSUdqdGF6bU9Ed0l3dWFGSEVQaEVWT09PeUlwV0xPVFR4WnJNWFhkVUxNWVF4QVhyX21SVjdNZ1hCT2hROTk5NFFHYTMyRkptdTJBN3JBdU1vazM0Q3VxRkNoMnBzeDV1VjUyU010Z0o1eTRqX0tVcTEtZnNUTlFTOGNDY9IB2AFBVV95cUxPcWEyNzJRTVQwamlMaDdIN0xyN3FoekIzY3N6ZUtHRVozbnN4QkEtTmFLZkhtNmdpRk91Y0QzeHpSQTlqYzJ5OTJkT0VjUEJYamJybjhNR0hzb1RVeVliMHl5cWp6T2wzRF9JZXVFdGJudXRjWkZtYmFBdV9Xdy02MU9NNzBLX3REeUtQSHFKNFAzMUNiMUJTYXRpRk9wN2RkRGNTRTByMTQtT2QySzZBdUJTMkdkbFdkaVZEeGFaUGV3QnZTUlVWT256TEtMOXc3N0E2RTBYU2U?oc=5",
-        "date": "Wed, 16 Dec 2026 05:50:36 GMT"
+        "title": "IPL Auction 2027 LIVE: Aaryavir Sehwag Goes Unsold, Pathirana Sets ₹28 Cr Record; Check Full Sold, Unsold List & Final Squads",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ1VsN0N1RVBWT1lqSDVQZTFtRGZtWXlLSXgzT1o4V3piUVRHOVhYMU0tM3Q5YkZweDVsYVR4NlJ1bXZuUHU4eWhpVUlSREtEU0g5SUlsUThOMGFyeF81Nl9oNVZOZnpYOWd1WjkxaWkyUFRuT2cyWkRGNU12OG9MSk5xQ3hJRGYzQms4V0piUW1WWGNVd3lfRTYyQjVYRzFEU2E3RTU4aFZaUU9hdVR3U3ZyV2t5SkJvQnJHb1pHaFJlTVc5eXRLek1KRGlBbGVqbFJfMkpBOVdVYzRxSy1xRVloRGcwOFp4cmV5Sk1jUV9IYUprWnc?oc=5",
+        "date": "Thu, 17 Dec 2026 02:00:00 GMT"
       },
       {
-        "title": "IPL 2027 player auction: Overseas withdrawals likely to dominate BCCI-franchise meeting in Goa",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcEQ1a0p3UFhvWGVYVXhMa2xLMk8zV3N3ZHZZTGM2TE0yTW56SS1qRF9ocFc4Qmc3anZCLXVXZVdxZHRuNlRfTDJIX3R1eDNxUUJCV3RUallNelk1NFhHRm41eFo3a3NpTHc3c0pudUdCZVdxNG1TRERQd0hZcmVjdmZscHJrZWRISEJrcWNrWVR1dE1Lbm5maHVNdElheGxvMWh2MzZUYUhPa1F6ZGpCU3pFMC14aDZNaGhCSTlDT1lLRVV3M1pUZXJsd3hVcFBINnNSdmtPeGFzVUhzeFFBcDVtNEM?oc=5",
-        "date": "Tue, 15 Dec 2026 05:05:46 GMT"
+        "title": "IPL 2027 Auction: List of players sold, unsold and full squads",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkxLZlBkVTd3QU1aOGNOZEhOZFd0YzNsaWV2WmpwTEFpbUE2ZEIzZFFFM1ktMFJzRXJFOV9MOF8takZ5ZlRURDBBZ2NzV1ZuZ3A4cFNEaDlnSXNnTDNyXzFtbk9UU1Y2Ukg1QWk1eTlLWldPUHViTWFCN0dqNTJVWFhpeHZJVFFSLVR2NWViUmNVaHY3OUxzU3JNZFRPdDRqUnhJRFlDRXc5Rzl0ZHU2cVgtYWM2c3NGYk9RVXVDMVY1ZEplazhXazhKYjNMUzRqS2lfcG1GeVZscXPSAeABQVVfeXFMTlJwSURqVERBNG52R3hrTmJPVDJTVXBCVlhaU0Y3V29nbUVmWWVXWkI5VzJtMzJGSE0xV09CX1VvcUptcGVWNEkyXzJ0Q1hyUHlGWlJ1eG95Tm1iVk8wLTEzZ0wyOXVYVzFZSVJfWGJtUE1LYnptaGVHd2w4Rk5JWWxqa2x5RGhidi1RZ3FfVXR0RzNPbmRLX252Q3ExNzY5VGI4NnBWbFB0Z0NfRU0zTERDMTZ0YldwUDg4ODRZSU4zNUx6TGFIY3VKdDRFcEFYM1BxLXVHbm16TDVER1FNV1k?oc=5",
+        "date": "Wed, 16 Dec 2026 06:02:28 GMT"
       },
       {
-        "title": "Goa vs Delhi, Match 12, 14 Dec 2026 – Commentary | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzUzNXJMTl9NM09UYkxHbDhWeUtHaHdDWWc4MlJ5SE81cThDVTgzTjYzRnBvRi11N0ozUlVWckJTVHRCNms0Q2IzZzhURGRHeEFiZDFpM3hPNEIxck1oeGVDWnFpSEtLbm9VRzMwaTFxX1FzSkJqaDBVOHdZMHY5Nkd0Sy1NUUhtb3RTZDdvVTRIUQ?oc=5",
-        "date": "Sun, 13 Dec 2026 14:00:00 GMT"
+        "title": "Rahul Gandhi’s Goa visit should start effort for ‘second liberation’, Gen Z must lead it: GFP leader",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTR1bWJmLUJBS0laWktua2RjMlFVVzkxeHhiTWx4NnNnNGxqUGkwdjJKcm1kN0V0RkZBQ1FWSGg2N2Q4Rjg5SEVzbTFCbGFBQlgtTVlTLUJpVkEwSDRuWmhmM25yMGhmN1VuR3NlQzVuZGZwenBTT0txMUlDakJjbFhodEJmdG5OX0FSTkY5SlpYY3R3SWtHZm00Z1U3VDFkNTZVSlI5dlpOWlVMVXJVeVY2bGcxcWpuMDBiWktKRkVkN2otcTFUczlR0gHPAUFVX3lxTE4zZWlrVnE3SVByTGlJVmhFVEQyNjFpLUlRLURkTXZMelBGVjNDUHhzUXBJRUpzcXpKYnlsSTdNdmFROUVTU2hPQkJTMmd0dEg4TTFNS1hrTEo4VFBIaUkySWVRNV81WVBxTlpWSXJCVFhIUGZNU2ctdXdSblNoUl95WFhUVUFmRXNqQUh5WWw5aVd0MU1iOTQ4NU1UOUpTM1U5eTlTZWRncDhyLTM5eFVGUU95eDk1RmlBdUpwRk5UaVhTTV9lRGpqbVo5QjBqVQ?oc=5",
+        "date": "Thu, 17 Dec 2026 03:46:28 GMT"
+      },
+      {
+        "title": "Rahul's Goa visit should mark start of 'second liberation' movement: GFP",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1luX1g3ak50bDJCTEpoaXREUWk5dzNQY1pYczFaUkl3TmdhbGt3SEw2NGRrSzJJNy1sRFFydzZlOVdzSjRzVzZtUmhhY0VfbThkUXRFS1ZvN2xFeG5qSXkxZFdFanVLSDNYUHFUVHRPQlRnWlVFcm1fSUoxblFsTlNSTEgwcHZfSFM2dEVEdGN4SjBpQ21mTzZ6V2RvdnhIdGpvRmtoYl9oZ2R3TDFoMU5pNNIBwAFBVV95cUxONmZyM29GWUJPMUNBcURiV3ZmeFVkSWN5bHlBa1VXSDJLWnJQYmZ6dmxnS0NLaElyUmh1d2p6UjZ5ODk5UDlwbWdpNFRYejNfTEZSSFRCQzRwd0JINVdlUllwWmVydkpHS0NkU25vbkpNMEIyY0FnaTZpMDlOTE9QajBibWgwSTlVWEdUMUZxWVlVbHU4UTdTMHVsTlFlR3BHWGdUNlA4Z0p1NGYxNDRuV29UYmkzemYxNDhmaEVYVFE?oc=5",
+        "date": "Thu, 17 Dec 2026 05:18:39 GMT"
+      },
+      {
+        "title": "Goa’s future belongs to its youth, time we heard from them: Rahul on his student outreach programme",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbjY1aVhNU0lTUzEtNnF4clhUMkxwaVlGMDJ2OGxZZEdKakg2cnRLb3dGM2tIN2ZXOUUzcU9kOGF2MUoxaUVHS2NMcmpjSjd4UGRsVVRQR1BhZ1dMV0NDODhqanlvTk5teFJqR2oyTThaU212WldOZFVPdllFcG9YczBCbTctbEl0QTRiMkhQNEU3bW9KcFhFM3hOYlZsQXY3a1Q1clBGRDk1WjUzMkVrcHotbUQxbWpSajZUaTJjZXFsSGQ5OVduaF93c2QxNUNwVlJsTWtRT0RmT1JNNl9PbjhKMndJejFYc0NNTEpna3PSAfcBQVVfeXFMTnA0LURSeEJCOTN4S01pTmQ0REJ2bnBIbG1xVElPYmZ6NXhkWXBBdE9uRUZZUXRGQjMtbDBBWXNwVjQwUEQ0MnBjYlg2aHNneW5yY29GUnhhenpWZ0owUm43WGJZcl9yaWxkd0hTMUdnLVAtRmF6SUlyOFBjRGZuSjRRVjVnbkh2di1sVkZ6Y1NhTklkcmNZQkZZSkU4c19hc3lLZGtzT3d0VVhYaVZTMGgwODFhbDdUSUo2aWFUWWQ4Tjc4MjhhbmlBWUtQUW9BV0lwX19FUlNJSkVlekM5QW5aQnhpRW1wakdQWjctN1RKR0M4bGhSWQ?oc=5",
+        "date": "Mon, 14 Dec 2026 11:57:19 GMT"
       },
       {
         "title": "GOA vs CG, Group C, Vijay Hazare Trophy Elite 2026-27 - Commentary",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR25mVlNTVUU0TGlodUM1NmxBaWZhRU9VUjVMbUVVRi12ZTl5LUNrTllBYXM2VzNmT0Y0Q0x2YXJ5ak50SnpwVlpxNk4yMDlrUVRmQ3N4UkJFQldFbG5STGVTWlNtRUxLNzdIdThUX0ZqRGRDcmRPVFZpWk8zSVdlX21oS1J1Sm5qWDM4WndGaWZUOVRQc2pCemFSS0hLUG9oUkRZ?oc=5",
-        "date": "Wed, 16 Dec 2026 06:20:42 GMT"
+        "date": "Wed, 16 Dec 2026 09:20:57 GMT"
+      },
+      {
+        "title": "Goa vs Delhi, Match 12, 14 Dec 2026 – Stats | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLWYwbzduXzN0blR1R1NPbGNHZVZybmNoSVBlMC03TTRTWVhzQ2NqVnZKZkxGcGVvUlkzTkY2WGZpVnNva0pPc0FPUVNTaS1nc2VyMEU4QVk4c1FqWm04cHZpaWlReUUwaGRnV0pRbUQ0XzY2bktEZUVOd3ZUOVVHUGcyRjJDRmNKZ044?oc=5",
+        "date": "Sun, 13 Dec 2026 14:00:00 GMT"
       },
       {
         "title": "Vijay Hazare Trophy: Rishabh Pant fails to show up as Goa upsets Delhi",
@@ -164,34 +189,9 @@
         "date": "Mon, 14 Dec 2026 13:49:58 GMT"
       },
       {
-        "title": "Pune founder's post on Goa prices sparks debate | Trending",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnlJWldLNVRzWEljOUVJWWpkZHA3ZnYtTDN5MGd1a0RtR2IzZ3BXVU1ULW56QTl6ZEdQS194WDN4V3J0dUdrU1MyZDZFVEZ1d0hwR0o4VnpxdXRlUEZleV9XNG1FRVJvLWZ1c2RjdnBqSVhyb1VoU210VDBZNDVGVjFQMXlJWVhmRWRJTE9PZkFxVVlEd3dPenljYnpmaDdybEdYUG5POGxKSkNhaUF2Rk95elV1VW5CSlYwVkRGbm5rZGs4ekItRlEyMTdoaGotS1d6RThuN1RrU0hwdTdZMVhheTFLRWtTdWRjbHNHN19yWkpEMW9fQmtB0gH_AUFVX3lxTE0wYkk5NkhnSVdvWGc5NzdNLXlBWUZUVkk4V0tsaWhvS0FpYk5uQjl1blYwU0pqcl9sQUR5WDdxTWVUV3F3R0l2dVlTVFVoR1lNMENBYTBvTVRDdWpLbU5GaVNoUzV1SGJkVGJXYmdSWGRteUxPNG9HN0o3c2VmY3BkY0VlMzQxcVo2SUhsSWRGbTNrRTh1WmFfX1BmMGtMTE0yZXA0YzdJcEFyc2hSSDdxLVdkU3RGbUM4dlN0YmI5VUhYM3dYajZDZUNWOS15Wk1URFJ4WE02djBfVzg2Qi01Ql90QUFlUEo2MjcyVjZxVklNV0wxbU9vT000Zm16VQ?oc=5",
-        "date": "Mon, 14 Dec 2026 01:29:48 GMT"
-      },
-      {
-        "title": "How an ordinary Goan apartment became a sun-drenched family home in Majorda",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXFIcFczbjRGNjdtaTBCNVNiOFNkNGZpQ1c1cW5zWVhRVmR5QjY1SDhwVG5wRFo2WXRtYVdmTlZGaE54Z0d1d3VVV2l2cENEOWNZUHd2U0dRX0FzYllTZWFNdXdBNXE0ZVd5RFJmeTVwZVRWNGNVRElsM2R4U09BTGZnbDIyN2VXWlkzazhMeTIxamoySTV6MGRRSFFpSVp5OG9xMkFHZlQya1VraUxoWXRRS3dCQUgwY2JEeU4zRFZkN0RCQnVBeA?oc=5",
-        "date": "Tue, 15 Dec 2026 04:30:00 GMT"
-      },
-      {
-        "title": "Pune-Goa road trip (Dec 2026): Amba Ghat vs Amboli & NH48 diversions - Team-BHP",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ViQXZMQUdNVlQ2Y25FM0VNSzdwWXNhYWFBeWxpbUI5M3ExcnhscE9ob1o2ZjRfZF85N2pRRDJvOEZTOGJZcl9lMXZuVFJ1QmUxWHRxMjdWU2ZUeGwtaFM5bzlIdlRzeWR0VU1TenB0dlRFdUdJWUgwQU84NDVjUTVCdndUb0trT21UdEVyQkdIWWRPUHkwbdIBngFBVV95cUxQZ1d3eTVxZ1plSTA2NXRpanRFOUl5SXVkQ3pVeF9hMGR0dVRxM1pzeGxJRjA1XzNCUGh0bHE2TGwyY0NZQU1sc2NHY05rSXZFWTNsNk9CemJ2OHlOSmVFWGtING9QVnhKOXJUbTBNM3pMYVFjQUNCUWlhVnlOR084UnhDT1hHaVY4bjdsQWE2MURXYTRaVmRXUU0xekpHdw?oc=5",
-        "date": "Tue, 15 Dec 2026 10:30:00 GMT"
-      },
-      {
-        "title": "IPL 2027 Player Auction LIVE: DC Splurge ₹24 Crore on Sonny Baker After Pathirana Hits ₹28 Cr Record; Siddharth Joon Gets ₹19.75 Cr",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ1VsN0N1RVBWT1lqSDVQZTFtRGZtWXlLSXgzT1o4V3piUVRHOVhYMU0tM3Q5YkZweDVsYVR4NlJ1bXZuUHU4eWhpVUlSREtEU0g5SUlsUThOMGFyeF81Nl9oNVZOZnpYOWd1WjkxaWkyUFRuT2cyWkRGNU12OG9MSk5xQ3hJRGYzQms4V0piUW1WWGNVd3lfRTYyQjVYRzFEU2E3RTU4aFZaUU9hdVR3U3ZyV2t5SkJvQnJHb1pHaFJlTVc5eXRLek1KRGlBbGVqbFJfMkpBOVdVYzRxSy1xRVloRGcwOFp4cmV5Sk1jUV9IYUprWnfSAfwBQVVfeXFMTmtCc2gyV0Y1Sm12b0JTeklZYUkwcjFHdHJ6RnczUWhOeXBCR01GVkMxekVUS0xqOW1UR3JyQ2U5Qm1JU2NsX0U3dE95elA3MlpRY3Y3SHE1Rzh3MFdJMVp5QmdYaWc3MW1rSjk2QU96bG82bXdFRVJzZTk1WDQ0cS1xYWVkR1AtZFpJOFlVRmU2ZEVZVlg1SnpvNkdBb2VwZlBCM2ozRXg1LUc3aE1VVTk4ZjZqT3ZoS2xjUzRNaWVHWUpFU2lvOGV2LXF6WXhfT1R4OE5DZXJJbUl5OHdzNEF2NW9VckVJaXF1SkNWa1JLZzR3UmhkWlNvX2ps?oc=5",
-        "date": "Wed, 16 Dec 2026 11:46:58 GMT"
-      },
-      {
-        "title": "Goa SSC Group C Recruitment 2026, 676 Vacancies, Apply Online for MTS, Driver & Other Posts",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wb3lvSFVfSXBMX05oU3NxQk1wVENPSXNKZUEwcEFicXVhR0NxcVRhRE1WRGRqRXdtejRKa29Rd2hMRm1zY09jVjhNUGZGZE5kMl90UlRBaUFOMDd1b3RwQXpCTkFFTW1yS01nTXRGLVpkVEdSZmc?oc=5",
-        "date": "Tue, 15 Dec 2026 05:59:13 GMT"
-      },
-      {
-        "title": "Goa Losing its Place as Tourism Hotspot? Viral Videos of Half-Empty Beaches Spark Debate | Vantage",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQmtLNWxhMHNlQWQ4cE5ZU1BNVXZBbzJMZFQ1ekNUOUZXaFZ1Q0xaVUxkajllNFBmRk83SWFtdEV6X24tdC1kMEtwdm1JdEhGenZHd1dvTGVjNlFucjFoMTczR3NFdzY4MkdjWGhiSEFNdktGbDZGN2ZsZTFnakg4RkFvcE5BSDdEZUhudHNtWWJpUDM1RU5JbUgtWVFGTEQ3LW9aMkRXUC13M0Y0SW1BTC1CcWxyOU04NTlTZmNrajluOERsdFU2T01oMTFXY2YtdHZabVY3UmtsRTI0emVlaNIB5gFBVV95cUxPYnhMdlBDSXhhXzRpWFJ3bUhYdU11alNtRGJDLWRYaVZNVzQ2RDhjY2Jfb3lOZGdUQm9nUXdoWXdQMlYwSXRQYWFNUVljbFV6c01FTXg1aWg0dDZPdkZveUJSb19IVGlXLUlnQUcySGwtTE9oU1ZHNWZFVGFtNlhoQXhmWl9Gc1I1cE5JekUzNk1HVHF2eFM0WDdES2FtS1F3dFRqX2dhaTdvVWxBdzZ5UGNPbVhKRnBuVURQMHdnSXNyM2hzMWp5TXJJVUlYM3pKVDdCS3FqZjVVMDFTSXlja2w1a1FxUQ?oc=5",
-        "date": "Tue, 15 Dec 2026 17:51:38 GMT"
+        "title": "Man who executed Balaji shootout also wanted for Goa casino firing | Mumbai news",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaDhGUHZSaEtEWEhFM1BOeUtoQUdNYmdEQ1FrSEdRQm1PNGVaOU5DcXlEMWtoeEI3emxPQS1YS1FzbHFSY2trdGlKcWdmbzNEck4ycDdQMXJtZTJrb0xoWXBjcVpJMEpHa05PZkZsbk9oNzBBbWxPT3lkNVpFazFoSU9mR25FTEQxS0Z2eWRCTm9YdWIxYmNlN3JFb0Q5TzZhcWZGN0tuaWFXRnVJaUhGdjJ5d0ItaUw1Qjk1R0xocm5pS1NyREszbDB2elFaa2xMTGUw0gHYAUFVX3lxTFAwd1JFaGw3WUpnYzUxUnoxRUk4dXo5SnhhaEtKcWVEak5ZVG9uaFRQRERfdDVJVVhLenRUNEh1Yi1WUmY3ZTBldUJxcTUtQXFLS1NTcjhsRFNtSjNkNlZVcHdud1o4V0FpRWZCX29HNFZZVkEwSnp4NHpfd3llZzlDOGpMMFlqbGprYzdYOTNWRkRqaVZQcXk4TmhNd2w5MWhoM0VXanhidEdXekxrWGhUejQyWFBLWTBrNGZzUE53Vkl5MVRvM2RGUmRsQzNDOTk3Uk9Yd1hyeQ?oc=5",
+        "date": "Thu, 17 Dec 2026 02:17:20 GMT"
       }
     ]
   },
@@ -206,23 +206,23 @@
     },
     {
       "title": "Countdown: Goa Liberation Day",
-      "why_now": "Goa Liberation Day is in 3 days.",
+      "why_now": "Goa Liberation Day is in 2 days.",
       "format": "countdown + 2 stories",
       "sticker": "Countdown",
-      "request": "Two calm stories counting down to Goa Liberation Day (in 3 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "request": "Two calm stories counting down to Goa Liberation Day (in 2 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
       "post_time": "7:00 pm"
     },
     {
       "title": "Countdown: Christmas season",
-      "why_now": "Christmas season is in 4 days.",
+      "why_now": "Christmas season is in 3 days.",
       "format": "countdown + 2 stories",
       "sticker": "Countdown",
-      "request": "Two calm stories counting down to Christmas season (in 4 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "request": "Two calm stories counting down to Christmas season (in 3 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
       "post_time": "7:00 pm"
     },
     {
       "title": "Today's light",
-      "why_now": "overcast, 35°C, sunset 18:06.",
+      "why_now": "overcast, 33°C, sunset 18:06.",
       "format": "single story",
       "sticker": "",
       "post_time": "5:30 pm",
@@ -238,10 +238,10 @@
     },
     {
       "title": "Slow Goa, everyday",
-      "why_now": "It's Wednesday.",
+      "why_now": "It's Thursday.",
       "format": "single story",
       "sticker": "Question box",
-      "request": "A Wednesday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "request": "A Thursday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
       "post_time": "10:00 am"
     }
   ]
