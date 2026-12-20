@@ -1,22 +1,24 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "templates",
   "signals": {
-    "date": "2026-12-19",
-    "weekday": "Saturday",
+    "date": "2026-12-20",
+    "weekday": "Sunday",
     "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
     "events": [
       {
-        "name": "Goa Liberation Day",
+        "name": "Christmas season",
         "approx": false,
-        "start": "2026-12-19",
-        "end": "2026-12-19",
+        "start": "2026-12-20",
+        "end": "2026-12-31",
         "days_away": 0,
         "when": "today",
         "tags": [
-          "goa",
-          "pride",
-          "history"
+          "christmas",
+          "stars",
+          "cribs",
+          "sweets",
+          "kuswar"
         ]
       },
       {
@@ -33,27 +35,12 @@
         ]
       },
       {
-        "name": "Christmas season",
-        "approx": false,
-        "start": "2026-12-20",
-        "end": "2026-12-31",
-        "days_away": 1,
-        "when": "tomorrow",
-        "tags": [
-          "christmas",
-          "stars",
-          "cribs",
-          "sweets",
-          "kuswar"
-        ]
-      },
-      {
         "name": "Christmas Day",
         "approx": false,
         "start": "2026-12-25",
         "end": "2026-12-25",
-        "days_away": 6,
-        "when": "in 6 days",
+        "days_away": 5,
+        "when": "in 5 days",
         "tags": [
           "christmas",
           "family",
@@ -65,8 +52,8 @@
         "approx": true,
         "start": "2026-12-26",
         "end": "2026-12-30",
-        "days_away": 7,
-        "when": "in 7 days",
+        "days_away": 6,
+        "when": "in 6 days",
         "tags": [
           "music",
           "party",
@@ -78,8 +65,8 @@
         "approx": false,
         "start": "2026-12-31",
         "end": "2026-12-31",
-        "days_away": 12,
-        "when": "in 12 days",
+        "days_away": 11,
+        "when": "in 11 days",
         "tags": [
           "party",
           "beach",
@@ -91,8 +78,8 @@
         "approx": false,
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "days_away": 13,
-        "when": "in 13 days",
+        "days_away": 12,
+        "when": "in 12 days",
         "tags": [
           "party",
           "beach",
@@ -104,18 +91,9 @@
       "place": "Assagao",
       "days": [
         {
-          "date": "2026-12-19",
-          "sky": "overcast",
-          "max_c": 34,
-          "min_c": 22,
-          "rain_chance": 0,
-          "sunrise": "06:55",
-          "sunset": "18:07"
-        },
-        {
           "date": "2026-12-20",
           "sky": "overcast",
-          "max_c": 33,
+          "max_c": 34,
           "min_c": 23,
           "rain_chance": 0,
           "sunrise": "06:55",
@@ -129,79 +107,88 @@
           "rain_chance": 0,
           "sunrise": "06:56",
           "sunset": "18:08"
+        },
+        {
+          "date": "2026-12-22",
+          "sky": "overcast",
+          "max_c": 33,
+          "min_c": 21,
+          "rain_chance": 0,
+          "sunrise": "06:57",
+          "sunset": "18:09"
         }
       ]
     },
     "news": [
-      {
-        "title": "PM Modi extends greetings on Goa Liberation Day",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMXp0RlllRktmai1zS0pNdHRPMHp3VURuY1BzV3lSVTB5clQxWFpJQzRLRU1TUVd3TVB0ZGtNZklWYkY3YWhRU1RLYmlZbmpqOFp1aWVPb1Rycl93LVZwQnNzRjN6RERYTEgwalBGckg1ekk3R2psUUpVTy1CZw?oc=5",
-        "date": "Sat, 19 Dec 2026 03:41:15 GMT"
-      },
       {
         "title": "PM Modi greets people on Goa Liberation Day",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDdoQXhtVDkxSG5zSDlVQ1NtdEt6aXF0UERhWmVKZGp1S2dwVXZYR2NNVERubzJaa3dGNE8yQVUzbk93NWEwdWJrdW4xYjd0LVA2ZGQ2ZDQwSHBVejJSbENvRHZnalFyUzFPZDVDY09oOTE4bndKdGlpNGJHUVAxcEZSMjNUUGhKMHNBQldhSmd1N2tPcGhJYmRnV3k0eUwwbzdxMkNnMU83cFR6eGRiSW8xOFFaeHZn0gG-AUFVX3lxTE9ZYjV4dzE1OGoxZHEtbjJsOGRlTTBSR05Hci12dGc3RHM2dndNazdEX18zd0hJZHllQlM0LUM4Ui1fWnoxWFZNaUpScmlTR3htUk1YX3Rsa25GcXJaYmVFVEZrOGdodjVJekFaUXdUel9mM3F6eGc1XzRiRDN3ODI3Si1lLTZKc2I2ZGFaT3hxVGhsU01NVHVkV21EYk1Cb1lCdU03UC1hS3g0Z1hZWWQ0RmpVN3V3Q0luZGhfSEE?oc=5",
         "date": "Sat, 19 Dec 2026 06:14:50 GMT"
       },
       {
-        "title": "When Goa’s liberation divided the UN Security Council",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHNNQ2x0U0pPN1U2azNOREczaW9QSTBfdEtDb0lGdFROeWl4WTBDaFlXQkhUczFjRlN5anhpdHlLWGpHbzVtOGtianB1Mnh2Zk5Ub1Nrb18zS1I5RlhkSlRaeGV1X3M5OFF0RFYtZTFxekRzT3dodTgwaHhfOWNRc3JBUms1QU12UjYwb2ZiUzVNejdJMHBvYUd5TTNzSnZfZjdoN3JnaXHSAa8BQVVfeXFMUDBuMm1Sem9QSTEyRzlLbFNGMU9ydlUxNGpJbW1hWHlOOGxaSFJ0ejBsN3NaUVM0WFV3dG5paDFCRXpvTmVTcDJBQ3R1UXNlX010R084cmZyaVRrajBEdXlRMVplUVZETV84bWZ3LVQzNkRnMFRZRm1pdk51N1VfdmlDcDdmLTA3MHZfTzE0NWQybUN3Nkl5R1ZaYnprbTBEOWFMZDB5RVN1dWFCRi1hVQ?oc=5",
-        "date": "Sat, 19 Dec 2026 04:37:29 GMT"
+        "title": "PM extends greetings on Goa Liberation Day",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOby1hTUNhZFhFQ3dKb19FZ3Mwb1I5dm9aYmoyZ2Q2YVdDblFBVUxhcTRRaUxTOVNqX1d3dEQzSW1UMWdvd3Y1LVFhNVFybFBOMVRuSWhuVTN2Rzg0RHo3ZUh1bjJJRWprWVpkMkJqMC1PTHBvTTNfQkZnNEtSSW5QNUhvTlhzTDVNdURQS09GTmVWRWNTeGN2UVNURlFHQTlsd3I3SA?oc=5",
+        "date": "Sat, 19 Dec 2026 03:52:58 GMT"
       },
       {
-        "title": "“More you talking, me listening”: Rahul Gandhi, ahead of Goa ‘Chhatron Ki Goonj’ event",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUU9OVTJ6MXZhTFBCc082RU02RjJzNlNkNEZFS2haTlhhYzlGSVJuQXg4ZEw1SnRQcmNwcXNEZ1BDbU9BY200Tzh2aFp4T3E1WWJOS1FsdE1lZC1KUUd1NUlheE5iWEVYQmRkSEphV3FlVlpvRTFQZlpzYmNZT2hEenhuRklFMExkVzJ6VkI0RjFNTGdsWGhxaC05V0Z5cnRPeUdLWmFoN0U2R3ZPV1BMY0VDSWlBemlfQjNkZ3ZaampoQVZxNVpIWHZFRlAtY2ZKMWQtMdIB2wFBVV95cUxQQ182cmRtT2hVVFdMTVp4bTNaQlI2YkRPNVhYanFxSWd2QXdwQjMxYV9ubl9RVHBIVjFvc3lwaEdsQW9SM04xRGNQYjdjZHdXODNFbjhuaTRISDZUVVg1VWFXYnQ4TlZha093ZXQtT1VBUHh4bGdwVkRvTG9OOEtKOXhrQlloeG1oWnRxWU9QTEY2VUsyMmo0T1Vrclp5YTNOOTZ3bUg1c2cyX2NjQ1pvb1NjZERHbE5SdS01TVFrMFBDVFJEamp6SEctY1hkYlZfVklCTko3VEpFU0U?oc=5",
-        "date": "Fri, 18 Dec 2026 03:17:19 GMT"
+        "title": "Make stand clear on Karnataka giving Goa Mhadei water share: Kejriwal to Rahul, Shivakumar",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjloN2R0V1B3bXNMbDFRdjJoX3dJdFpPRGFMaU10TDlqdzY3TUtJZXVmYjJmRkJObk5rbDBDMGk3TDdmVWRoclI0VXJjX0pCQVJpbjkyNUV6Z3NzR1ZCc0x2ZmZ2TXVud0tjdDFweWNtLTlQX1lTd2RuNDdyeDJqbnMwRVVfZkd5aWhxRmt1R0tJTk55VkQ2bVI3clZoblNqQXBsNEJUazhpTlV0QmJUUDJlU0Q5Z0ktRXZFNmUzVHh6ZEI0c2pIMF9iZHg4M2120gHWAUFVX3lxTE1qbUVvcWtIcndWMFdJcHQtV095bmxieGFySUVvTTFxNFdvNXBXbk0zWGhkQV9MeUtxc040bkI4MlVaS2l4WFRubFF5dWRKNnpTaFpkSldWUEtPZVljcGhqX3dkU0ZYUDhiVVlQSVl2OW95OXNhNloxLVFqa1Vmb0hQZEdkZUowU2tsVHIxUTBzaC1kU1FhbHNFaVpnSXhPdllDSnJ1b2NmYTBDMWZ6dl9KbzNqN3BKb2JWWUVMMzd5RE9GMER1OXRWWGc3NVVmMzdRWHYwMXc?oc=5",
+        "date": "Sat, 19 Dec 2026 16:17:08 GMT"
       },
       {
-        "title": "Goa CM Pramod Sawant challenges Rahul Gandhi for open debate ahead of his 'Chhatron Ki Goonj' event",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZl9wallmT0lYX2ZnLW9SNzRyQ25qUTA0RTFBWDBRTmE5RUxZT1VqbTl5TmQ3b042RUdITWZWY0QzQ3RFTnhpWEFfOWJrYlQzcGd6a1NhYnVfNzg2SVpudFlDaW4xSXBRbWVhelFwUE40THZWVHhFcEt3dC1Pb1pCUUJtbndNUFlodmlKR2NCT3RsVFdlOHh5ZlZzaEh1cWdpLVk3QUdhSVhkcmJsa3FNd3BQbVdDcHBwem1RY3FWdl9vZ0E0aWI5R1FIdzBiajRuazJlZ0pJdENNMExnNnZlaGVLMFlseTNRalBpY2lIaw?oc=5",
-        "date": "Sat, 19 Dec 2026 02:58:00 GMT"
+        "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbEtqQTJCbmlEYWtPMGNoaU9GcF9wbjZoOFVKbmxGMm51Wlc2VXNiYWRrS08tZHRkX0tCc0xDTjBtcFBnQnNpMTNVeHpOM1JqbzRWYWpSNHV2bE1ILWgxQWhYQ3hyMzRzUWFTb2xaamx4UUJJMHBDa3p3NUtqM0VSbmJFRy0wNW9Hemh3YndyQmxqQThlTXZJR1BrU3Rwdm9na1pJSTl5a1BORktaOGkxTl96Wl9tYnljMWZFS09LWGJDUHprSmc?oc=5",
+        "date": "Thu, 17 Dec 2026 08:30:00 GMT"
       },
       {
-        "title": "13 youth rescued from Karnataka-Goa border forest",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2hTWjJ6bElDd1g3SzViYUtmMXRNX05QTjBTMUdyTndMRVRESGY1MGZQT3VScGRERVIwMEdXWUxoalpQS1dMUlp6OS1qY0ZnS2R6bDhfRDVwSVpDNnlaNUQxUkVZcUdoeHU3bkhoeXRSc3VFdDFKYUZhNHJHU2xjN0gtaGdSNll5T3FrQXNTWWtwV0lSM2d2TEpDLUl0amtNaHVwSWJheUxvMjBobFRTMdIBvgFBVV95cUxNbVlkeTRIclZpOXpZb3FkSnRuQy1WUjJxbVBxbVBsUlZ3d1RXN1pFNzgyNXBBWlZxSk1DeDlrbTFtRjktaHRHUkoxci1ySzdGVms4QWhObnhmM0lYa1lDVVJsaUw4b0N5QzlySUNDZUpjWnpYd3M1Q2psRDFERWtIMkNYZUY4OGdkbk8xUVJhSnBxTlR6TU9maGg3dmNZNXkxU1VvNExMWkJFU3pnSHBabXRITTJDRDVTNXZhdW5n?oc=5",
-        "date": "Sat, 19 Dec 2026 02:12:08 GMT"
+        "title": "Goa’s hidden history: 7 places that take you beyond its beaches and colonial heritage",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeW4wbUFzaU1vbGJ0S0pWU1ZtMlVMeC1qUGhtMnRUQkM3WFpGRHIzNWtGV2YyUTgtTklQbnpKRTJzM0E2UHJDTEVlYXAtTHY0SzZKdFFxSjVYZElMcFg2OE03eGF1U0hUcG9Ta0tEbjN0UWpBQldKb29KQjIyNmxJdkp0bW9MclFFdEJ1akpSSVR3TG51ZFNteklWMV9aYzRGb3NPNTFOdl9waDBGSVNfS1dwWVdzaWlBNUF1SzdzNk9aRFZtSWtYY3dfbjRlM0RNc05CQtIB2wFBVV95cUxNQzZ3cF9uVUVQc2p5MTdUUllxT295djdyOFVKZ1ZBNzUxMENDQ25YaENFbWpjQXRlbkxFYnpaNFJ5VUJ6eWNrZ0Qyamc2enhTZV9paklfY0JFdEpzZ01EcmZIMjE0cURzOEZ0TmljRC1IV3dpb3RJN2VwQmhqZFNFdG5UY2ppMm0xT0ZPdW5hWnVfRVRFN0dnQzhGV1VkaVpzOENqYU1yRzVqczhuX1dhM2czUXphVmpqOU5aVWFKRDlEMkVuUFFGTnhxMVk4WWR3U1ltN19aRWQ3Z0U?oc=5",
+        "date": "Fri, 18 Dec 2026 17:30:00 GMT"
+      },
+      {
+        "title": "Naga wrestlers win 23 medals at UWW World Wrestling Championship in Goa",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMEgyelkza0d1ZGRObjkwanR4dzFaSzZZZ2FoZ2RaVDFWUXlacVdsWDBndklYQjREZlZ0emdHYW00NlpXaXBPc09reXJFcERxcVZ2RDZPTkhYZ0piVUVvdXhPMmc2c2czbmh2dFpDcVY5dDRURFE4Z25EOV9Mc0IxckdvZ0h1VFRNNm1NdHpycTZicERGSGVPZ1ZhbUk0MG5RYlHSAaoBQVVfeXFMT08xRHNJZG1KYlhVR3BWOWZRUm5zdk14MndyMDdjVjg4c3NjZ0JfRVpJUGhRdWtTcmxIaDRZVUNtREQ4UXM5Y0ZjYVpCSW9yTW94Z3NOQnhfWXI4QjFkVzZFX1dLX2FvQ2REcUo5cnc2cDE5WVkxMVFnNmZrb2dJUE5kVGxfRW4yTUI0S2hKcHQyU01WU0pRNUpMcjFDbGtjdWpISjRtRVlLdlE?oc=5",
+        "date": "Sat, 19 Dec 2026 15:09:01 GMT"
+      },
+      {
+        "title": "13 youth rescued from forest on Karnataka-Goa border",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHhlZHo1d2FCejZBNnREOW5tY0JRWDgwWm5hR3VKY3FmQmw0cFZudTd3SlNLOHBhMXBPQlM0RHZZbjlJOGttcktwSV96RWwzU08wQVdYdGdMb0xLczhQQVZseWZraUtJY3BfWFBjZVFMazdrTTNKdGh5eURacGVzeDFiOUNyZ2JCSFFSR25BS3pIN3pPVjFnZjFnUjhTRGJXRlN2T3lBaDU?oc=5",
+        "date": "Fri, 18 Dec 2026 00:02:52 GMT"
+      },
+      {
+        "title": "Rahul Gandhi to interact with Goa students under ‘Chhatron Ki Goonj’ on Liberation Day",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWxBWnNVU2JuSHJjdTc0dFZHNElha3FmU29JVlU1SkNtQ2tHdFp3MklkREVFODdrTDI2SnI0d094VUNXZndwc3h1Qmp1TlhhaC1uTzl2QkJPNVJwVFM3QUdfcVktNWxUZVBaaFBjdl9OeEtTN3llTnlXNHdnVW5CNlpuU2hsN3lBQzQwc0lNZlhqTTZtT2Q3ak01UmtMN3FWdHRnOGtxWkZ6cHpZczcweHF1U1pkWjNKZVlDenNiYllCMVU?oc=5",
+        "date": "Sat, 19 Dec 2026 08:41:47 GMT"
+      },
+      {
+        "title": "‘Ramayana’ Star Sai Pallavi, Ravi Kishan’s ‘Spider-Man’ Anecdote, Grammy Winner Ricky Kej Light Up International Film Festival of India Opening in Goa",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3BTSHAwQUF0RHU5VC1CdDFHelFINV9vWU1BVEJpVEtaaUt4NzRJbjg4NGhTU0dEaGJrV0tsQkJQUTlEYVIxUVV1Zm9qMVdmaVd4dnh4N1BiMzZrT2JCaHJqZWstTmEyVDBkR3VadFJldVU4NlQ0R2FBYnNVcFVudWZmeHBSUkhpUnVBOVBRdUZIdm1iVEZLOGg5YVY5aXJaWEtyYw?oc=5",
+        "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "FSSAI clarifies Bisleri action limited to one packaged water batch from Goa",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2FCSzBLYnRMeWxSYVN0MjZuY0w3ekdRcDZ2S3hzVjlray1DWTlMMnRIdU5LS3hHNEVqUHZrbXpxQzgtYktRcTJiWi03NE9Yakl2QVc3RUxUS25wUzBBRXd3dEpnTkU4Q3NDOUpxRFpnMG9fZ0tuSVVWc1VzMkwxTTdKb1dYUk5ienBCOElVZlZuYmx4U3Frb1lRLXR4d0JXRl9rSkRQQlJ0NTEwck55Sl9WSHVxYks2T0dCeWVrYzY3Wk5CcHY3S9IBzgFBVV95cUxPQ0RXb01ocmZxLXNMS0xUNk9vRDBXSHh3SWFPTHItaEhGVEwwVHNsYU5BQnVhMFoyeEJ0WGxNV0U2Tll3dUdZa0xyWEZiOHJoNnc5VHR5cm43X2xCX1lMeF9waUpDbFIwMWxRbHRVMHpHYVJleGxLLTJ6MnZqTEhaQ0xwdkhuQzNPM3lvR0gzLVZTcnBHellUZ0ZxWDcxblhwbFBWOWdZRGNfbS1UMWU1VGRvdk1zSWs2ejl2TllTLUVGYTdtQmdLOG1TODFtUQ?oc=5",
+        "date": "Mon, 23 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "KKG vs RAJY, 89th Match, Super 16 (A1 V A3), Indian Softball Cricket League 2026 - Commentary",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmJVYlNCNXNJSGN1SGNxUHJVcmxJRWpVdVVabDloQW0yRU5WZmt5aWFLcEszS0g0Mlg5bVdQOEZsdmtlQUlCeVNLOU1Bb3gzME16bHR5aVpTc0tHTVdJV05sQVhBLWVLaWlaVEtiUllJV2xJdXFmVjdCOWVGV0toY01rUHl5N1NfUjM4LU5iUllKQUtOQlJmX1RyeDczbldTbmdzam9hcFZKUDBvSHlUWGgybUtZZmdWM2tfMV9qYkFWdmpoZlE?oc=5",
+        "date": "Thu, 17 Dec 2026 15:15:31 GMT"
       },
       {
         "title": "Lost in Goa: 13 youths stuck in forest, rescued near Karnataka border",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRjR0dzBOeklHaXFST1FPRGEweTZMN2x0eGRlV3dmM0l3LU0xZUNYYWZQazcyTmQySThrcDNxaU9Sd0RaR0J5UnhaeFhDQ3N3RmFCVWVZRVJyWnV2bldVeV9oT0RUbEZMZkhKQ1dFYVZYUmVfT2EyZ0lEVEhHbkhGZkx0R1BSZWpaVEN4dW03S1dNb2NQZzdSN3dGMk1taHV6Rkh1bi1oYzBXSUQ3MWdMUHpiLUUyNFpOX1NsTm5lZjBWTmg5M2Nwb3VYaDBSQXVvU0JrNFFB0gHcAUFVX3lxTFBjdTBMUDVvbE1aZ2lFQ2Q3d0htYTZMLWtSUDA0WllOVFFCeFRPR1JYbF9DWE80LUZYTXhpR1RueFJUUFMwUGRkR2NnM2d1N0tZYl9wQXRoeGc2NXBRZnVxQlEwTFN4aXREMWtCVGZ1aF85V0xycWZ0S1VLMlRrdTBDLWE1MXFHSXZLalpYVVdGcmZuN0NCR3ZBUHJsdllOZFhPU3ZHRjBEcnF1emczWlNnWS1aQ3BJU1dvU2lveHI0aTdnSEJ6TEtPUy1ETDN2Q3VpSlJKT2tKLXNXNFA?oc=5",
         "date": "Fri, 18 Dec 2026 06:36:13 GMT"
-      },
-      {
-        "title": "13 Belagavi youths rescued from Goa wildlife sanctuary | Tap to know more | Inshorts",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZsWmtmNUlYUllVcGpSUGNqRzhmdkZnOU9DWXRQYUlJeHFOS3JSMnhOX3VxM2xfNkE4czVhbll4NmJsXzdQVTZpOU9aYWcxUzhhZmNFek5jTHNWeVNJNGtwRS1wckE1M2prMWNGeVBhbnBydXhlWFZHdmNPVWM1THJyaklEbnhJSmNDeFJEd1ZjcksxNGZDV3VIUW5KQdIBowFBVV95cUxNcUJ2cHlsNGlYZ2tESjg2WjJqeXAzZ1hTeXFpc09RQjdjeFRBaUxSSFIyTWlZTEJtS2ZCMXYzZ0RMTFR5VkVza0thbzdwSUY1Z0tSQ2pNUy1WRkNyQklCbjlvd2J5eEtFQTlYdG1LMFp3bHl5MVE2amlPbGp3R1lySzhMY1dGcHptTVpmemJkay1xaDlpcWdrRG5VUkZnQ2ZacF8w?oc=5",
-        "date": "Fri, 18 Dec 2026 06:15:06 GMT"
-      },
-      {
-        "title": "PVL: Mumbai Meteors score thrilling win against Goa Guardians",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGtyT1hVOGJQcTlxTU91Ymd0U1RSWElHdDRmbV9ibGR1WjdFUXd6bkswblZxSXVYbXFmVmJhUThydk5yTElPT3hnUTc5RFRsamQ4RUoxOWdjT2ZveHI3a25ib2JsZlIyendheFpUSFRLQnhBS2tZcHlOazFiTFdyRVNYT1Z5NFljRFlRNGVwZjZOcTBnSkduWVJDRdIBoAFBVV95cUxNQ3Y3SVB2c0FYRlFKZWVLNzZod0VvYmhuZ2FReVdmaEQ5akJWSTdDWnY1cHVQNzNaRFI4VTVaMGVPbmFOdmNtYVRTeGZMWXlBOVo0elVLNFVTSEtSR0Roa3FEek4yS2FFMmpRUGVXVDFjOE9oRXRycm82cnljMjVvMUhDZUVHbDVFUmsxS1MyUTRTTFR3OXFUMkZFd0Zld05W?oc=5",
-        "date": "Fri, 18 Dec 2026 15:45:49 GMT"
-      },
-      {
-        "title": "PVL 2026: Amit Gulia stars as Mumbai Meteors beats Goa Guardians to secure semifinal berth",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUlJblZwZ2xRbFRudGtvRWlLNkp0bzhISHpWb3JHZzc5aC00Zno0eWZLMWRTRUw2RkkzTWFVdHc2RUlSc2dUcHU2ejJ1WDl4a0dJd19oRTlGY2FKMUh1X05MVTdMQkdzMlN5cFNpbE1qcFRpcnZEblJRZGVPaFhrYmRzQkZvNm0wakMtTDNKRkZJcS1wWWZhWXpJdGNCT3gtNTk1R3c2d05lOTZpN2k3ZlhDaHNnVG5lV1BCaUJiZU1KVEd0Y0ZIc0cyMXg5QjFUbTR5ckdWajZiMk5BT0HSAeQBQVVfeXFMUEp0TWdCWFRLdXVzeGFlS21ETGJzOUNRM0FCSmFiS3F1QzhNY1k5R1Vxdm0ybnBlVHpzTG1rbnlkdVJ3NzhraWFsT2xFWjBkdlZiNm1Nd1M4cGdLSjZkNWdMVlNVRVdXX1dscDBoSEpRVUJGYXp6N2w4c2NNSURZS2VkUkFtYnNvYWFpNm9hdjlSQVNiLXc4Tkt6c1JBXzVUemxsYm9DUWFXWnhaVFAyVFJRN2JjZlNTcENzTzVqM0VZUk9NYy03V1NUVEVJdzd1MTQ1enZ1QXFPWkJaS3VIVWk5VzB1?oc=5",
-        "date": "Fri, 18 Dec 2026 16:39:33 GMT"
-      },
-      {
-        "title": "Mumbai Meteors Edge Goa Guardians To Advance To Prime Volleyball League Semis",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZS15b0JLdDJINWwyU0VTaGtlWFdQUElPaE9fbERBU0djaTk1ekc5Q0EtdU9ROFg5dU5FOWswU1NmdU9ybnhkaTI1bnFDOUxrUFVJUG1YUm42TkJmUVVQcTlOcG55UXFYb25qUVJ5WC01ZUdSemU0ZEFyZ3VUQ1BGd2RGSzhaeDJSb09NalJZQUJoXzhwVmRKaWpaaWhzbV9Hc1A1VHM1bmxNbWPSAa4BQVVfeXFMT3gyeFhUYmRMZzlRWVZzSW51cVk2QmJtZ2RmQnI4X3lMMGdZN3lxVzJIVWFCYnhWVUZRalpxN0pDeUMyMXR5N25iY1VZNnkwSUNwaXB1RzRWVGl4T19WeE1Tc0ZScUc5M0ExUlo4RkhaTzZPVXNLdXVtOVNkYUUxVlV5aUsyRWtUeGY1QkZaUy1vSlItcjBsWDJEa0FzUlJVcFpDc0J2QkU3THV2cmpn?oc=5",
-        "date": "Fri, 18 Dec 2026 16:07:01 GMT"
-      },
-      {
-        "title": "Goa at 65: Small state ranks high in economic growth, human development",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT014eFFwSEphNS1mTmx1YXR2UkpXeUZnaTBhbWJlU0R0UU1idTAwZVZDeFJZZmtFUWstODg3SlR4Z05mYmhmNWw0R1lmNGlIS0FiMHJteFVaZjk5QURPYlM1THVSQ1lkdnp4OGdMdlBOUjZEVm5WREdWRmZkWDFnZHZKRVZ5SnVsaWVfYXdUWlh3SzZaZ0NHT0VvYUUzWl9CNTB4eXNNRGRvM0doQmF1QkV2SHdxc2pCd3JuVDZjYktrM2ZaUjhKUGZxdHZOS0dEbUHSAdcBQVVfeXFMUFhWMWxYMG44SXl1TjJUSzRVOUhXUE44RjdRaDNLNU96TkItbXBSTFR4SFp5d0NaMmcwOVppcHZtTnZ6MGRmeVdFblozR1M2ZTk3dXRMSU5xRWlfQkxZUUhJV1FmdVVIRlZvNlNDcnNtTlVXeERudC0ydVhNdFpaRTk2ZERXMW1HZURWZGtiOEVnMEFlajZWdXNUeFdwcXYtdms1c2xtRHhITGRoZ3JjME5xdWdEbms1LUFxS1ZrSHZlUnJyZjVjVTNmM3FIb0ZTaW5RclZHX3c?oc=5",
-        "date": "Fri, 18 Dec 2026 06:41:45 GMT"
       }
     ]
   },
   "ideas": [
     {
-      "title": "Goa Liberation Day",
-      "why_now": "Goa Liberation Day is today.",
+      "title": "Christmas season",
+      "why_now": "Christmas season is today.",
       "format": "3-story set",
       "sticker": "",
-      "request": "Three stories for Goa Liberation Day: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "request": "Three stories for Christmas season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
       "post_time": "9:00 am"
     },
     {
@@ -213,20 +200,20 @@
       "post_time": "9:00 am"
     },
     {
-      "title": "Christmas season",
-      "why_now": "Christmas season is tomorrow.",
-      "format": "3-story set",
-      "sticker": "",
-      "request": "Three stories for Christmas season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
-      "post_time": "9:00 am"
+      "title": "Countdown: Christmas Day",
+      "why_now": "Christmas Day is in 5 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to Christmas Day (in 5 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
     },
     {
       "title": "Today's light",
-      "why_now": "overcast, 34°C, sunset 18:07.",
+      "why_now": "overcast, 34°C, sunset 18:08.",
       "format": "single story",
       "sticker": "",
       "post_time": "5:30 pm",
-      "request": "One story about today's weather in Goa (overcast, sunset at 18:07): golden-hour by the pool, use a full-bleed photo."
+      "request": "One story about today's weather in Goa (overcast, sunset at 18:08): golden-hour by the pool, use a full-bleed photo."
     },
     {
       "title": "This or that",
@@ -238,10 +225,10 @@
     },
     {
       "title": "Slow Goa, everyday",
-      "why_now": "It's Saturday.",
+      "why_now": "It's Sunday.",
       "format": "single story",
       "sticker": "Question box",
-      "request": "A Saturday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "request": "A Sunday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
       "post_time": "10:00 am"
     }
   ]

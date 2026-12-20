@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-20",
+  "source": "templates",
+  "signals": {
+    "date": "2026-12-20",
+    "weekday": "Sunday",
+    "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+    "events": [
+      {
+        "name": "Christmas season",
+        "approx": false,
+        "start": "2026-12-20",
+        "end": "2026-12-31",
+        "days_away": 0,
+        "when": "today",
+        "tags": [
+          "christmas",
+          "stars",
+          "cribs",
+          "sweets",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Serendipity Arts Festival, Panaji",
+        "approx": true,
+        "start": "2026-12-12",
+        "end": "2026-12-21",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "art",
+          "music",
+          "panaji"
+        ]
+      },
+      {
+        "name": "Christmas Day",
+        "approx": false,
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "days_away": 5,
+        "when": "in 5 days",
+        "tags": [
+          "christmas",
+          "family",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Peak beach & music festival season",
+        "approx": true,
+        "start": "2026-12-26",
+        "end": "2026-12-30",
+        "days_away": 6,
+        "when": "in 6 days",
+        "tags": [
+          "music",
+          "party",
+          "beach"
+        ]
+      },
+      {
+        "name": "New Year's Eve",
+        "approx": false,
+        "start": "2026-12-31",
+        "end": "2026-12-31",
+        "days_away": 11,
+        "when": "in 11 days",
+        "tags": [
+          "party",
+          "beach",
+          "fireworks"
+        ]
+      },
+      {
+        "name": "New Year's Day",
+        "approx": false,
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "days_away": 12,
+        "when": "in 12 days",
+        "tags": [
+          "party",
+          "beach",
+          "celebration"
+        ]
+      }
+    ],
+    "weather": {
+      "place": "Assagao",
+      "days": [
+        {
+          "date": "2026-12-20",
+          "sky": "overcast",
+          "max_c": 34,
+          "min_c": 23,
+          "rain_chance": 0,
+          "sunrise": "06:55",
+          "sunset": "18:08"
+        },
+        {
+          "date": "2026-12-21",
+          "sky": "overcast",
+          "max_c": 34,
+          "min_c": 22,
+          "rain_chance": 0,
+          "sunrise": "06:56",
+          "sunset": "18:08"
+        },
+        {
+          "date": "2026-12-22",
+          "sky": "overcast",
+          "max_c": 33,
+          "min_c": 21,
+          "rain_chance": 0,
+          "sunrise": "06:57",
+          "sunset": "18:09"
+        }
+      ]
+    },
+    "news": [
+      {
+        "title": "PM Modi greets people on Goa Liberation Day",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDdoQXhtVDkxSG5zSDlVQ1NtdEt6aXF0UERhWmVKZGp1S2dwVXZYR2NNVERubzJaa3dGNE8yQVUzbk93NWEwdWJrdW4xYjd0LVA2ZGQ2ZDQwSHBVejJSbENvRHZnalFyUzFPZDVDY09oOTE4bndKdGlpNGJHUVAxcEZSMjNUUGhKMHNBQldhSmd1N2tPcGhJYmRnV3k0eUwwbzdxMkNnMU83cFR6eGRiSW8xOFFaeHZn0gG-AUFVX3lxTE9ZYjV4dzE1OGoxZHEtbjJsOGRlTTBSR05Hci12dGc3RHM2dndNazdEX18zd0hJZHllQlM0LUM4Ui1fWnoxWFZNaUpScmlTR3htUk1YX3Rsa25GcXJaYmVFVEZrOGdodjVJekFaUXdUel9mM3F6eGc1XzRiRDN3ODI3Si1lLTZKc2I2ZGFaT3hxVGhsU01NVHVkV21EYk1Cb1lCdU03UC1hS3g0Z1hZWWQ0RmpVN3V3Q0luZGhfSEE?oc=5",
+        "date": "Sat, 19 Dec 2026 06:14:50 GMT"
+      },
+      {
+        "title": "PM extends greetings on Goa Liberation Day",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOby1hTUNhZFhFQ3dKb19FZ3Mwb1I5dm9aYmoyZ2Q2YVdDblFBVUxhcTRRaUxTOVNqX1d3dEQzSW1UMWdvd3Y1LVFhNVFybFBOMVRuSWhuVTN2Rzg0RHo3ZUh1bjJJRWprWVpkMkJqMC1PTHBvTTNfQkZnNEtSSW5QNUhvTlhzTDVNdURQS09GTmVWRWNTeGN2UVNURlFHQTlsd3I3SA?oc=5",
+        "date": "Sat, 19 Dec 2026 03:52:58 GMT"
+      },
+      {
+        "title": "Make stand clear on Karnataka giving Goa Mhadei water share: Kejriwal to Rahul, Shivakumar",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjloN2R0V1B3bXNMbDFRdjJoX3dJdFpPRGFMaU10TDlqdzY3TUtJZXVmYjJmRkJObk5rbDBDMGk3TDdmVWRoclI0VXJjX0pCQVJpbjkyNUV6Z3NzR1ZCc0x2ZmZ2TXVud0tjdDFweWNtLTlQX1lTd2RuNDdyeDJqbnMwRVVfZkd5aWhxRmt1R0tJTk55VkQ2bVI3clZoblNqQXBsNEJUazhpTlV0QmJUUDJlU0Q5Z0ktRXZFNmUzVHh6ZEI0c2pIMF9iZHg4M2120gHWAUFVX3lxTE1qbUVvcWtIcndWMFdJcHQtV095bmxieGFySUVvTTFxNFdvNXBXbk0zWGhkQV9MeUtxc040bkI4MlVaS2l4WFRubFF5dWRKNnpTaFpkSldWUEtPZVljcGhqX3dkU0ZYUDhiVVlQSVl2OW95OXNhNloxLVFqa1Vmb0hQZEdkZUowU2tsVHIxUTBzaC1kU1FhbHNFaVpnSXhPdllDSnJ1b2NmYTBDMWZ6dl9KbzNqN3BKb2JWWUVMMzd5RE9GMER1OXRWWGc3NVVmMzdRWHYwMXc?oc=5",
+        "date": "Sat, 19 Dec 2026 16:17:08 GMT"
+      },
+      {
+        "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbEtqQTJCbmlEYWtPMGNoaU9GcF9wbjZoOFVKbmxGMm51Wlc2VXNiYWRrS08tZHRkX0tCc0xDTjBtcFBnQnNpMTNVeHpOM1JqbzRWYWpSNHV2bE1ILWgxQWhYQ3hyMzRzUWFTb2xaamx4UUJJMHBDa3p3NUtqM0VSbmJFRy0wNW9Hemh3YndyQmxqQThlTXZJR1BrU3Rwdm9na1pJSTl5a1BORktaOGkxTl96Wl9tYnljMWZFS09LWGJDUHprSmc?oc=5",
+        "date": "Thu, 17 Dec 2026 08:30:00 GMT"
+      },
+      {
+        "title": "Goa’s hidden history: 7 places that take you beyond its beaches and colonial heritage",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeW4wbUFzaU1vbGJ0S0pWU1ZtMlVMeC1qUGhtMnRUQkM3WFpGRHIzNWtGV2YyUTgtTklQbnpKRTJzM0E2UHJDTEVlYXAtTHY0SzZKdFFxSjVYZElMcFg2OE03eGF1U0hUcG9Ta0tEbjN0UWpBQldKb29KQjIyNmxJdkp0bW9MclFFdEJ1akpSSVR3TG51ZFNteklWMV9aYzRGb3NPNTFOdl9waDBGSVNfS1dwWVdzaWlBNUF1SzdzNk9aRFZtSWtYY3dfbjRlM0RNc05CQtIB2wFBVV95cUxNQzZ3cF9uVUVQc2p5MTdUUllxT295djdyOFVKZ1ZBNzUxMENDQ25YaENFbWpjQXRlbkxFYnpaNFJ5VUJ6eWNrZ0Qyamc2enhTZV9paklfY0JFdEpzZ01EcmZIMjE0cURzOEZ0TmljRC1IV3dpb3RJN2VwQmhqZFNFdG5UY2ppMm0xT0ZPdW5hWnVfRVRFN0dnQzhGV1VkaVpzOENqYU1yRzVqczhuX1dhM2czUXphVmpqOU5aVWFKRDlEMkVuUFFGTnhxMVk4WWR3U1ltN19aRWQ3Z0U?oc=5",
+        "date": "Fri, 18 Dec 2026 17:30:00 GMT"
+      },
+      {
+        "title": "Naga wrestlers win 23 medals at UWW World Wrestling Championship in Goa",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMEgyelkza0d1ZGRObjkwanR4dzFaSzZZZ2FoZ2RaVDFWUXlacVdsWDBndklYQjREZlZ0emdHYW00NlpXaXBPc09reXJFcERxcVZ2RDZPTkhYZ0piVUVvdXhPMmc2c2czbmh2dFpDcVY5dDRURFE4Z25EOV9Mc0IxckdvZ0h1VFRNNm1NdHpycTZicERGSGVPZ1ZhbUk0MG5RYlHSAaoBQVVfeXFMT08xRHNJZG1KYlhVR3BWOWZRUm5zdk14MndyMDdjVjg4c3NjZ0JfRVpJUGhRdWtTcmxIaDRZVUNtREQ4UXM5Y0ZjYVpCSW9yTW94Z3NOQnhfWXI4QjFkVzZFX1dLX2FvQ2REcUo5cnc2cDE5WVkxMVFnNmZrb2dJUE5kVGxfRW4yTUI0S2hKcHQyU01WU0pRNUpMcjFDbGtjdWpISjRtRVlLdlE?oc=5",
+        "date": "Sat, 19 Dec 2026 15:09:01 GMT"
+      },
+      {
+        "title": "13 youth rescued from forest on Karnataka-Goa border",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHhlZHo1d2FCejZBNnREOW5tY0JRWDgwWm5hR3VKY3FmQmw0cFZudTd3SlNLOHBhMXBPQlM0RHZZbjlJOGttcktwSV96RWwzU08wQVdYdGdMb0xLczhQQVZseWZraUtJY3BfWFBjZVFMazdrTTNKdGh5eURacGVzeDFiOUNyZ2JCSFFSR25BS3pIN3pPVjFnZjFnUjhTRGJXRlN2T3lBaDU?oc=5",
+        "date": "Fri, 18 Dec 2026 00:02:52 GMT"
+      },
+      {
+        "title": "Rahul Gandhi to interact with Goa students under ‘Chhatron Ki Goonj’ on Liberation Day",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWxBWnNVU2JuSHJjdTc0dFZHNElha3FmU29JVlU1SkNtQ2tHdFp3MklkREVFODdrTDI2SnI0d094VUNXZndwc3h1Qmp1TlhhaC1uTzl2QkJPNVJwVFM3QUdfcVktNWxUZVBaaFBjdl9OeEtTN3llTnlXNHdnVW5CNlpuU2hsN3lBQzQwc0lNZlhqTTZtT2Q3ak01UmtMN3FWdHRnOGtxWkZ6cHpZczcweHF1U1pkWjNKZVlDenNiYllCMVU?oc=5",
+        "date": "Sat, 19 Dec 2026 08:41:47 GMT"
+      },
+      {
+        "title": "‘Ramayana’ Star Sai Pallavi, Ravi Kishan’s ‘Spider-Man’ Anecdote, Grammy Winner Ricky Kej Light Up International Film Festival of India Opening in Goa",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3BTSHAwQUF0RHU5VC1CdDFHelFINV9vWU1BVEJpVEtaaUt4NzRJbjg4NGhTU0dEaGJrV0tsQkJQUTlEYVIxUVV1Zm9qMVdmaVd4dnh4N1BiMzZrT2JCaHJqZWstTmEyVDBkR3VadFJldVU4NlQ0R2FBYnNVcFVudWZmeHBSUkhpUnVBOVBRdUZIdm1iVEZLOGg5YVY5aXJaWEtyYw?oc=5",
+        "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "FSSAI clarifies Bisleri action limited to one packaged water batch from Goa",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2FCSzBLYnRMeWxSYVN0MjZuY0w3ekdRcDZ2S3hzVjlray1DWTlMMnRIdU5LS3hHNEVqUHZrbXpxQzgtYktRcTJiWi03NE9Yakl2QVc3RUxUS25wUzBBRXd3dEpnTkU4Q3NDOUpxRFpnMG9fZ0tuSVVWc1VzMkwxTTdKb1dYUk5ienBCOElVZlZuYmx4U3Frb1lRLXR4d0JXRl9rSkRQQlJ0NTEwck55Sl9WSHVxYks2T0dCeWVrYzY3Wk5CcHY3S9IBzgFBVV95cUxPQ0RXb01ocmZxLXNMS0xUNk9vRDBXSHh3SWFPTHItaEhGVEwwVHNsYU5BQnVhMFoyeEJ0WGxNV0U2Tll3dUdZa0xyWEZiOHJoNnc5VHR5cm43X2xCX1lMeF9waUpDbFIwMWxRbHRVMHpHYVJleGxLLTJ6MnZqTEhaQ0xwdkhuQzNPM3lvR0gzLVZTcnBHellUZ0ZxWDcxblhwbFBWOWdZRGNfbS1UMWU1VGRvdk1zSWs2ejl2TllTLUVGYTdtQmdLOG1TODFtUQ?oc=5",
+        "date": "Mon, 23 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "KKG vs RAJY, 89th Match, Super 16 (A1 V A3), Indian Softball Cricket League 2026 - Commentary",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmJVYlNCNXNJSGN1SGNxUHJVcmxJRWpVdVVabDloQW0yRU5WZmt5aWFLcEszS0g0Mlg5bVdQOEZsdmtlQUlCeVNLOU1Bb3gzME16bHR5aVpTc0tHTVdJV05sQVhBLWVLaWlaVEtiUllJV2xJdXFmVjdCOWVGV0toY01rUHl5N1NfUjM4LU5iUllKQUtOQlJmX1RyeDczbldTbmdzam9hcFZKUDBvSHlUWGgybUtZZmdWM2tfMV9qYkFWdmpoZlE?oc=5",
+        "date": "Thu, 17 Dec 2026 15:15:31 GMT"
+      },
+      {
+        "title": "Lost in Goa: 13 youths stuck in forest, rescued near Karnataka border",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRjR0dzBOeklHaXFST1FPRGEweTZMN2x0eGRlV3dmM0l3LU0xZUNYYWZQazcyTmQySThrcDNxaU9Sd0RaR0J5UnhaeFhDQ3N3RmFCVWVZRVJyWnV2bldVeV9oT0RUbEZMZkhKQ1dFYVZYUmVfT2EyZ0lEVEhHbkhGZkx0R1BSZWpaVEN4dW03S1dNb2NQZzdSN3dGMk1taHV6Rkh1bi1oYzBXSUQ3MWdMUHpiLUUyNFpOX1NsTm5lZjBWTmg5M2Nwb3VYaDBSQXVvU0JrNFFB0gHcAUFVX3lxTFBjdTBMUDVvbE1aZ2lFQ2Q3d0htYTZMLWtSUDA0WllOVFFCeFRPR1JYbF9DWE80LUZYTXhpR1RueFJUUFMwUGRkR2NnM2d1N0tZYl9wQXRoeGc2NXBRZnVxQlEwTFN4aXREMWtCVGZ1aF85V0xycWZ0S1VLMlRrdTBDLWE1MXFHSXZLalpYVVdGcmZuN0NCR3ZBUHJsdllOZFhPU3ZHRjBEcnF1emczWlNnWS1aQ3BJU1dvU2lveHI0aTdnSEJ6TEtPUy1ETDN2Q3VpSlJKT2tKLXNXNFA?oc=5",
+        "date": "Fri, 18 Dec 2026 06:36:13 GMT"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Christmas season",
+      "why_now": "Christmas season is today.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Christmas season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Serendipity Arts Festival, Panaji",
+      "why_now": "Serendipity Arts Festival, Panaji is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Serendipity Arts Festival, Panaji: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Countdown: Christmas Day",
+      "why_now": "Christmas Day is in 5 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to Christmas Day (in 5 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Today's light",
+      "why_now": "overcast, 34°C, sunset 18:08.",
+      "format": "single story",
+      "sticker": "",
+      "post_time": "5:30 pm",
+      "request": "One story about today's weather in Goa (overcast, sunset at 18:08): golden-hour by the pool, use a full-bleed photo."
+    },
+    {
+      "title": "This or that",
+      "why_now": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+      "format": "poll",
+      "sticker": "Poll",
+      "request": "Two stories asking followers to choose: pool morning or beach morning? Keep it playful.",
+      "post_time": "1:00 pm"
+    },
+    {
+      "title": "Slow Goa, everyday",
+      "why_now": "It's Sunday.",
+      "format": "single story",
+      "sticker": "Question box",
+      "request": "A Sunday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "post_time": "10:00 am"
+    }
+  ]
+}
