@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "templates",
   "signals": {
-    "date": "2026-12-24",
-    "weekday": "Thursday",
+    "date": "2026-12-25",
+    "weekday": "Friday",
     "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
     "events": [
       {
@@ -26,8 +26,8 @@
         "approx": false,
         "start": "2026-12-25",
         "end": "2026-12-25",
-        "days_away": 1,
-        "when": "tomorrow",
+        "days_away": 0,
+        "when": "today",
         "tags": [
           "christmas",
           "family",
@@ -39,8 +39,8 @@
         "approx": true,
         "start": "2026-12-26",
         "end": "2026-12-30",
-        "days_away": 2,
-        "when": "in 2 days",
+        "days_away": 1,
+        "when": "tomorrow",
         "tags": [
           "music",
           "party",
@@ -52,8 +52,8 @@
         "approx": false,
         "start": "2026-12-31",
         "end": "2026-12-31",
-        "days_away": 7,
-        "when": "in 7 days",
+        "days_away": 6,
+        "when": "in 6 days",
         "tags": [
           "party",
           "beach",
@@ -65,8 +65,8 @@
         "approx": false,
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "days_away": 8,
-        "when": "in 8 days",
+        "days_away": 7,
+        "when": "in 7 days",
         "tags": [
           "party",
           "beach",
@@ -78,19 +78,10 @@
       "place": "Assagao",
       "days": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "sky": "overcast",
           "max_c": 33,
           "min_c": 22,
-          "rain_chance": 0,
-          "sunrise": "06:58",
-          "sunset": "18:10"
-        },
-        {
-          "date": "2026-12-25",
-          "sky": "overcast",
-          "max_c": 32,
-          "min_c": 21,
           "rain_chance": 0,
           "sunrise": "06:58",
           "sunset": "18:10"
@@ -103,69 +94,78 @@
           "rain_chance": 0,
           "sunrise": "06:58",
           "sunset": "18:11"
+        },
+        {
+          "date": "2026-12-27",
+          "sky": "overcast",
+          "max_c": 33,
+          "min_c": 22,
+          "rain_chance": 0,
+          "sunrise": "06:59",
+          "sunset": "18:11"
         }
       ]
     },
     "news": [
       {
-        "title": "Festive rush brings cheer to Goa hotels amid slowdown talk",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEQzTXF5VWd1X1dVeGo5azJiLWtUcUZWM1czS0Q2VmhYQm04S3kybm12M1VMSE9wWW9mOGFjdWl0VlVyRVduM1pCcDNheVVjbndmemxMenRCT0JmTVNSaFpWZTN5NHNMX0NJTFNuSzQxcFNiOU9fNmtSZTNvRHZ6cEpqSGtYSlJ5VlhLWlhUQkRXQzhIbnF2aUJsdENOVERpYzVNaHhURnA5Y2I4WlFUYjllX2VVT2dYa1FnWXpGTFNROE1aQUNRLU4taEN0bU43ekHSAdcBQVVfeXFMTW5vUkRlYm5aVHE2OGFXRjJzdGZMemRDUGpIUEJySGtTdnRBODdpbUNtWGNHNGNCX2lqZTBlRkxoS01DVUZOeEJWYlNDSndydmpoVFpiVzU0OEpuOVFQYXM0TlNEcllQVTZONk9GRUNGUzZMekJoYS1wclNtQTU3VzlfdnNtSVBUd25CaTBnQVdqRTgzWGxmNjBaTlB3QWtJclZmTWRiTEFBVHZtS1QtNS1sbVRRQU5ZZFZoVGhVa25DT2F1VzRzcnlLenF5XzA2WTRMOG1ITFE?oc=5",
-        "date": "Wed, 23 Dec 2026 15:15:43 GMT"
+        "title": "People in Goa celebrate Christmas 2026 with enthusiasm",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVd1WFktNmI0R09ka1RUWXJ3SkRHOU95eXJjbHdVb1ZuUVQ1WXpOZUJfeGhJNTh4Nk9kVWxRVXNwWC1teGtBUWpKSVBCcGJaZ29tS3ZySVNRVWJZTkNXQjZOTkwxeW40ZWc1bmVKODBmM001VEF5dTVTV0UwRk1MNFhma2hpSTQ?oc=5",
+        "date": "Fri, 25 Dec 2026 01:28:00 GMT"
       },
       {
-        "title": "Goa not chasing numbers, for volume go to Vietnam, Thailand, says Khaunte",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNl9Wdjg5dXpxb0FQRExLV2tBSnFQZkQ2QjFkWWRfQkhvdC04M3I5LXZNSXUwLVpkNWlrOUxSTHVtU09uVGoxODFzN01ZWWpaUVBOQ2VUX0c1WEM1Yjk1TEVBQ1BvbEE1bVNicEFwV1hDNmF0alpDSGdaVXByaUdaMHZlNzhINGtsUmxFaHhlNFY0ZmFDUW5LbHRoa0ZORGtWaUdKWUR6Rk9QbVdTMVJrS2daa1JfTGs1YUp2aUhSZXBiSWN2TndwOVYyMWxNRVd4bEw3WWpUSUfSAd4BQVVfeXFMTkNjd29VYmozLXJEQ1JISENwXzF2bmJwQWYxLUM0OG1zd2F4NzZjaDBOOHZfRDBUUU9mek5sYnp1M1NjeUlTMjR3X2FSSFVxcVJZRi1rS2RLZC1fMGVfc1BQOTBTcmRoaWZzYXBtdE1HZkhsTmFoYnFjQlMxUHlEZVI5UHRGM1dMZ2diOGRjbzNnZlhoS0dYV1AxUXRhZ3psZmk2VG84amVvRnFTZkRfWnhiZDhydXhLNFg1bzJWOEdDalRrRWs3a2dDV1JSbFhJVDVEUE56TUtkT2ZZSVRB?oc=5",
-        "date": "Thu, 24 Dec 2026 05:40:15 GMT"
+        "title": "A taste of Goa at Christmas: Story behind the festive Kuswar platter",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWh4YzVyNGRPdkd0VUlmM0FPVHQ5X1RETXJ2aHkyR1k1U3JNTTE2bjU2UE14MjIzVGs0TlBVd0czMlMzd3ZLejY3WlJzeVdXNWE2LVZvR2ZJMkNiZGlSU2ktT2JtMUtsa19jX0syNW5zVG92NmJlNGphMF96LXFiYlJ3Mm1EcWFNZERCVW5wVnVmWENLbVFFZXc0SDdQczlBbGFneWhBTlNQallNTURPME4yUDJ1bFhROVRtdmlhMFg0WW5VOGpJVmRqd9IB0gFBVV95cUxQdEZ6a2c3eWpEN2x0RUZreXNEZVlHTERkb1EzT0d6NUlBRmRDUWRhbGR3MXUtT1ZUMVhwNklocEdMVGV4bXRhdkNYSDZLb2lsUTVNZjNQeFJYZVdhOTAtMUVsQVlLcEM5SmxtcjJReHFzZTRfM2xqYmxQamZ1VXZ2dmlxcXFsYVhYSGdzeDFQMjFPbXJYQmh5U1plYXN1WlBBNEozbXpSdGhmUGFDTjRfTWEyWFZCRGk3bFBDa3BUa3JHY1B4MFBROU1RRnQ4eC1OWUE?oc=5",
+        "date": "Fri, 25 Dec 2026 05:30:33 GMT"
       },
       {
-        "title": "FC Goa Beat Mohun Bagan 2-1 To Tighten MG ISL Title Race",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHlMTWRaVGpXeVF6Rmc5VmxLY3JxZzNuOGNTa0ZKUWdDdy1SZGJmcTdFZnE0dEVXNlI0MEYzSU0tY0I3Vm9qaFBSelNrUGh5Q2tZZjRpa1lJRjllcnUxVzBrallWRkV3TDliZGgwYlB6ZGNyUVgxUlEtcFAtNVY5LURaUnZ3QWo5TWUzdFYyTUFWNnJod244RGRDTQ?oc=5",
-        "date": "Wed, 23 Dec 2026 10:46:46 GMT"
+        "title": "Goa Governor, CM extend Christmas Eve greetings",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZm91LVJpVlBEUFAzMERIV3BlQ0tPbXhCbVNLQ181bk1yX1NfU0h3SWNQMlRKaTJMMW13aTRycS04UVVuMHJEYXpZWUdKVklXVkQzaDBRVVRRTTE0RTg2dmlQVmJhNEhFZzVRYVN5bWxsUFotbTJoMEVtb25DaWpLZlBXRV9ZeWph0gGOAUFVX3lxTFBXTFZMMnpCS1ZJQ2Q1cHlOY0Fia3FSLUNoVHpYT1FQQlpxdU5LcGdSc19oRUJlXzR2cnFZVEU3b25TN0JHdGZZVTNVYUF6cER4TGpQSUV5WkJwSG50SjZzaUp4SnlZY1BqSDZvOHZCWVkxaXhfRGJXWkl1UnM2a2NoOEkyVGVqbE03OEVicGc?oc=5",
+        "date": "Thu, 24 Dec 2026 10:49:21 GMT"
       },
       {
-        "title": "GOA vs. Mohun Bagan (22 Dec, 2026) Live Score",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51UHI0ZEpQSlNYUWhBcHh3dl9PRzFpS3RIU3d6U2gzcS04a3dkYWI5US0xbXBRTWJ4aEQwOGtrREVZYUJ1ZTYyS2pyalJpdVdGcWJ2Mm9tcGtseXJMZGIxMnI2Yw?oc=5",
-        "date": "Tue, 22 Dec 2026 14:18:47 GMT"
+        "title": "Centre notifies Goa's ST population at 1.33 lakh for assembly seat readjustment",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSzViUThjY3otVDVxVGxhdFN5X2ljQy1CeE1nZGhFb3NYbVdGZjNCLTlhNW9MMV9sMkVZR1BiU3BaeWNoVEphejl5V3RFQkhrMzBQTTJaeTVJR0FGMkUzR1BLOHJoWk01WkdVOU4wQ01hUWVScE1nSnN0SEZqdVRYWFM3YTFtVUVzSGRjTjd1dERvdG52d21SMElicWRGdVdxVy04T1B5azgzTnZUX2d2VlhocjFJaTVmWG5uc01PcHc4NzRNX2Rj0gHUAUFVX3lxTFBUdmhwM0phd3FaRndDdy1Ubkp6NWtkWUFucE9YcllFM0Z4c1B6b0lJYkp0MTYxUTk1MGg2VjhYRU9CWlRLakFDRDhGMXRaUlVMNkxEWFMzS1BSakJadGg5MnQtdy1GMk1qVnR1UVhrVkxoeW1iYnhDcWNYY1RTLU84STdna1J0SkFEM2lTMDdqU0ZRRmVPZnBmWFdiRzFSdGYxLXAtWTRaZU50T05fNkJtOW1qSTAycUl3TW1qWlFDblhiQkZlOUU2YUY2NlFlSU8ycldJ?oc=5",
+        "date": "Fri, 25 Dec 2026 03:09:44 GMT"
       },
       {
-        "title": "ISL: Early Christmas cheer for FC Goa",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQajZvbWdJYXVSX2NoaVR0Z080U1RpOFZiSmQ5RGFEZU5rYldiRkc5OXQ1X2ZPYjhpMnRwa3BxYVI3TVFiXzh4cDNoaTJvRDJCVFkyM1dFNXZRcThTbUdwUU9Zc0FfNlJPbk5CbUxmVGFIWXRiV1hlOUhTSG1PUm9tYW0tRExZUQ?oc=5",
-        "date": "Tue, 22 Dec 2026 19:26:56 GMT"
+        "title": "Goa’s Scheduled Tribes population pegged at 1.33 lakh as Centre notifies 2001 Census figures",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTjJLZ2pvamVBN2c3cGpWVzFROFJlNWJCVkhaNldpRWh1RWpsc0JQbl9aakpxT2dzclFJQ241VmYxRXRNY1lIMDl2SUxPQ1dBV2hsRlRYT2l3QTctWElUZGlkQ0hzQXRuc0pXUk5fN29jZ2xHN29EeXlvWVYxbVNqR0djeFV3a3hWSlFWbFBfWFNIQ09leXdJYnpDS2FBNHNhVm9rdVEwNVJkZDMwNUJ2dzh5SWFOd09zYzlWd2R2Q25XWTNMQzliekxrM1ZWSDMybFNEZzZlRng5cF9UMGl4QUNHLTRyUdIB7AFBVV95cUxNMTNsdEFHc19WSjladzVQREVaMHR3UVpXUnlEZDhwUExsYVh6UTFvaE1qbTJqdFhkX1BLeHpiYTJqZTFUT2RuV1pMazRwLVVIRTRjTy14bXhqZ0lwTzRManZTRDdzYmU0N2p2dEw2cXR1U1UxeGp3T0FCcUZnZ1B5dGNXTy1mSzJYblptaWxhN0F6Y2J4ZHM0WTdxX0NOeEVMTlVWLTFHQ0g4VE1JTklBeFQtRVEyS2l4ZVcyeVl4cXV1SGFkQXFiVHFwRDY0ZUJ2cXlZZFJBTXBxbktWankwcUl3ODExMG1tN0lCQg?oc=5",
+        "date": "Fri, 25 Dec 2026 02:02:31 GMT"
       },
       {
-        "title": "Inside Goa’s vaddos: How food and Christmas keep communities together",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1k0RTA1bHFFRXUxRGYyaE9oT09oQzZ3UU9XUll0bl9nMy0tUWFTTGZnc3VwR2xXSEtjVmgta2l5NXdzQkNGNkt2bHRfZHRxaG5yMXdaMWEyeDFub3FXNVhETlFEVFBzTnRWSzJDMHZfQUNEemxJSncxLW1OdUc5a3pQNlFUNnFJVC0yS2Y5SlJyN3lOYThrWTRJMXNtZVF2TkdFNjJBcFNxTktUS1hrcnNaQ2g2aHc4M0NleWl0aEIwcUlaNkHSAcwBQVVfeXFMTkRJSkRXMHRsa2RULXVVV1F2ZEloZERScUV2bjZrZ2RwMy1OSjV4YVZ2M1RYN1p3TC1VZzNYTGhDdTFPOF9IaGIxUHhhWXpndG5mamxvZmtDVlZxTmJ2ampVWVFJY3RrakVnR1JyWVdJSm9Odlk3QS02VXBVLURoV2ZOMUdTSjJUOHB1LUxCcjYxekVoMWo5eW5RT3hLaEdpVGhacEhlWWZVRWxEeS1PaXhNVVlBQ0dnWU5hTFZWa2c0NmdUSEVuaXdpWjhK?oc=5",
-        "date": "Tue, 22 Dec 2026 05:26:08 GMT"
+        "title": "Centre notifies Goa’s ST population at 9.9%, paving way for reservation of four Assembly seats",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wNC12LUFfQ1gwbEtGZ19lYm8xSWRlOXA3LWlOV2VkWEVGbkc4YmhGOFR2QVVlQXZuTVZIX0RpQllFelAyT3FRZUYzQ18?oc=5",
+        "date": "Fri, 25 Dec 2026 07:18:45 GMT"
       },
       {
-        "title": "From Midnight Mass to morning chai: Goa has a table waiting",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2JFa280N3l0dkVZOFY0ZVFIYlJPVGluV3BwZ1k0SkRIZHVJLXlBMG43VGpxM2FYNDdlUEYzNGlVbHBiVFh4ZGtSTy1VTG9PUjNrSjBYSXM3dzZLbFNFbWJncXBKdWVRX2M2NHBfcmlvWXlVbHhIMUZVWjZUR3FTX0J6QTdzSGZJaHloY0lJbkFORmNuV1FvNkgtM1NmSVVuNEFIZ3pBRVZlQQ?oc=5",
-        "date": "Wed, 23 Dec 2026 14:31:14 GMT"
+        "title": "Sawant warns of strict action against influencers ‘defaming’ Goa tourism",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ05BRnh1aVJwcmhZT3NveXVrSTZPZWdWS2tXU0RTOHJ4c29ZQS1Rc3lxb1VoZk1LOVRtTXJvYnVLYWNFYW5fcHF5eC12NTItUzdqcHNqUEJFSHpRZWF2b0pjbXlsQlB2SEdfbXQwZndXSS1QLTN3WTN3ZDlqSnl0QVRvQkMwZUg0dkszV01TVExqaDF5ZmYzLWhjX0U3ZWFFb0R4ZXNONVlfOWVjYjRmejl1S1BoQl9GZG1aMWR0azVBaEdiWENKcjJXVUFHb3RpUVM4T3BlZ2TSAd4BQVVfeXFMTi1GUUo2ZUxWNk1BblVHWGJ4NmxuRWxPUFBuZ3NHWEFUWjdfUTRESFIxamFxNVJPRGxhM2hVMmFRQzhhTTVZWTVzRlg3dWE0eW1xcTc1QjRnd2NxU0tpZnVaY3hsT3FFY3NvaDFlUXpWdlM1Sk5FZGVVeHh2WUUwamVGSG8zZEtvYWQtVzJEUy1mSVI5MHVEVXhKd2VCS1dVT2JDUDQ0U0dGQ2VvU1ptZHZjX1pxYlVTYmthWUhwRUplSFk1dFFtVUZjcll0Q3hqWEwxcmFZNHhNVzNSVThB?oc=5",
+        "date": "Fri, 25 Dec 2026 00:17:00 GMT"
       },
       {
-        "title": "Christmas 2026 In Goa: Best Events, Brunches And Parties To Attend",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3V0U3V4Y0g0LXRfblJXS3RMc284N0FwcW9RaWxBRVFnemFQb2xuMkZTYUx6c3RtaGNzRGcwbkV3blJLSkViV2JHTW5pcXZPdWswQm8wV2RxUjhnUmg2UDUxVXBaZlBtbXFuQUN4SXZyVVVhNTJXU1NldnRpYjJwM0o2N1gyTHZGZGdhOHJLOEtMUk44YXh1XzQwMVo1SWVvVF9fblNTVnRZTDg2aDNTYm52SFRzLXFkaTVYUWFybmjSAccBQVVfeXFMTXZ1bWd4dFpNek5idlA4QUdVNzZJSzZ6cVZ5RkpidjJYd2xpdE9jVFZTYzRjZ0VHMnZqdjMzdkJaeTd0aXo4am9fakRibFY4VlJaLWJNSF9QVnFyU1pBX0U0X0g1di1URVRDcHdTODA1eFk1VnctZU5zOVpMcnp4QjVLR3VHaEpTMDBpZGlQaGJGWm9KR2ZxTFVibVFCMVdUQ2xFR0ppNFlreDJmMS1Kd05VLXVIMzJiazMtOThiY1lZN3AwcVktYw?oc=5",
-        "date": "Wed, 23 Dec 2026 12:39:22 GMT"
+        "title": "Goa's tourism pitch runs into a last-mile problem over fares, infra gaps",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZDFmV2MyLVppeFA5T0o0cVpMc3pTeFl4enRCU21JTFdNdmtHVVVWM2xiN1pYbEdTY3lja1ByY05JVEdwdzdDbXByX0ptVE5ldTdYRVV1cGd6dzRJMk8xZDQ1SFpPcG9wM25xSDljRGJHS2E0d2VGekxGLXJYVnFwUExtRHdWWjItZlhaa0VYSG9ldGV6MTdkTWVBcUVDRTdLcHBreFRVY0ZZVkpzNm11d21URC0zOHZtQWpoaUxYcld2T3hCVE9BbkQxa2o0WmhUc0NiZdIB2gFBVV95cUxNYmdobmE0eXgyekFtellIVDFHWnYxMXdFWlNEUTYxMVZiTnMtNkkzYVY1QWlac18zZC1PNkpZckIzZkl1OEZnZmoyeXBhcmlISGZ0QU0xdG5jM2d6aXJLYW1vQmUtdkxad1JxWmw0cUk1YlE5aUFHdlFxV0ZKbUQwenpjTTQ3aUY2M1REUFgtTUxUazlLUFdzUnc0LW4zZEUxaTM2Q1BtWFkyRTJVM3dKdVd0b0FMREtweEM1VUc5YnZQa2NwUFItVXA4RmpuZWF0QWZCaUVCa1lVUQ?oc=5",
+        "date": "Thu, 24 Dec 2026 16:32:16 GMT"
       },
       {
-        "title": "Goa takes step towards digitisation of archival records from Portugal",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjhNQWxHMUJMWGdGNkhGakRDYXozQlJybEs1ajRWS3FjTjRsZ2NrcW5lWUkyRDhmVmQ4Z1lKcm90QmwtcmU0NDlFeGw1R0R2VDVOMWxuVEdCRUZndENGaUhSRDVkaTZEV0R1YmpCSkRra2dEVE9uMnBRU2lOdGhaRy1ObUNXNTdoZ3FkQXVDWEpsamd2aUFHWERfZ1N6TUN2cHRZTmpnTWNGUnlNTXdBSHBwN0o?oc=5",
-        "date": "Wed, 23 Dec 2026 05:45:21 GMT"
+        "title": "Kasautii Zindagi Kay actor Shriya Sharma ties the knot in Goa. Watch",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVU0R0pGRDBRcGlYWHpCY1owQUtBZnNFX1BUbGlFcEtXLU9vWDVwSE05SFlva3JwemxtdWRBS1FzNkRxWmIyVEJwaGVmMGxTUVdDN196N1hyZW1URTVubm9zZ1M4RmxreGpNSWItak0yTXVwMHdZLUtJMUZ4djRNZmpNcmJJX01nWFljVEszekRRV0VNNENTTXNCa3h2TV80SnpsNG13ZkxlekxLb0p4M21VblA4MnljbndrTG5sY1Njbkt6cnl5RnFVZHBpdUlIcVHSAdgBQVVfeXFMUENab1BuMnlHNUtpRkF6cFlsXzRwWjRyalMwN2c3Zjh3OEFWVHcwcFpMVF9zTktEZDlnSGhacnp1T29tQjhBUTgwNzBORzFXMlUyNFV4TEZOR0J5ZmNZLVZnM0FLdGpCdHNxUnBqYnFFMVZQbUlPdFJsUkpmRm5HVXpGdVZtOEs2WEw4Y292RWVkVHdnU2ZiTkNDTmVfeHF2MWRuRVpfU2ZaUHpwWFBNbzg1Y2xrUGw3SEQ3M1N3QXRjNDhmYXZCd0o2b2NXMWhYVG0wTmVkRFdi?oc=5",
+        "date": "Thu, 24 Dec 2026 13:14:40 GMT"
       },
       {
-        "title": "Goa, Portugal launch digital exchange of centuries-old archival records",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORmM2OTBCU0dzX1JBc015c1FsMkExUDFkRUhtanJMRjJ4OVN6SHdYQVZBUWU3UUppR3IxdllzVlAydXRIT1dXelBlTG5ueWhjS2J3dTBnYnBKOWpJbXhEbXBzZXFhWG9Xd05DV0JtOWFxM2tPNlpIMm1DSnZ3a1BiS3lLR2lnSFhlT0laS0NQT3R2aldVU010andHSjQ1S2JWXzZ4NUMyNWIxWW5KbEdCeFNBeV9ZYlBFd19QQWlUdzc4UkpfZWZtbkdIV09MeFJLZmRBOWM3YV_SAd4BQVVfeXFMTklIUTBfMVROUnJNZGQyQmRuTW9wZFZORWUwRVpydUZDZ3h5NVFBY1VtM0JvdVVTLW9IOXMxVjRoSFY4eTFKOElmN2c0U1VlY3IxSFFwYWZ0TGh6RUlibGROWFA5TS1zZ3hxM3I3M0VmME1lb3BsV1VvNU9hNFRLRWdtTE9VZVpKMDQ3RWJGSDdJUHIwbU1DUDRWY0lLdFI2dXpnb2JxT0Z2TFlvX0o2Znh5eVZySEVKUW12blM4VzlySURMR2lWSjI3dUExTHctbjhlaERrd2ZxWHBPYXJR?oc=5",
-        "date": "Thu, 24 Dec 2026 00:23:00 GMT"
+        "title": "Kasautii Zindagi Kay Actor Shriya Sharma Gets Married In Goa, Shares First Pictures With Husband",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmxQOEMwa3dpLUxfMzNXNEJMa2cyU1VmV0dnenAwaGVhcTdZNGVlSTNyQmlERUplT2NqVUJ6dUFySUpXbTRSWkxOZVozR25nQU9vTmFUSlhPUzVQVHNkM21uLVVqWlhsNTd5YzV0ZzRRVEdkQnFSMXUydUs1YW5SVkR3ZWNVT19ZRmRPR1NPV08tUko2QlRZYmF5dlpJc2RGYlA1ODdsTWNFM1RYcG1uSTFSWk12OGliY1Nxc0ZkX1YxZy0zaDQ3Sy15aXBCd2UzcW5nOVRn0gHeAUFVX3lxTE5oUFhvLW44NlNYNVdVSUJjdWlkWDNCaHV3WkpyZDdvbUpua2kzRV9sc2lXcTVCdVFPRmthdU5CR3lzdEF2aERDbngzR2dya283UWNPdWlFcU5CVnQ2azZURWNjaTFJMzlKVzQxRGpfWWc1d3lSTXNGVEtsdktMQllMaFhZSTl5d0JvX010S18ybTJEcUdIM19qeUZQQjg3dS04OEpsQkdKaFBCeTA2QS1zNUxTM3pyNURDQ1p5MkRCS1ZGbWUzdXE5TTR3SE9tOVB1TU5saE5UdWtoYnROQQ?oc=5",
+        "date": "Thu, 24 Dec 2026 13:22:18 GMT"
       },
       {
-        "title": "Goa and Portugal to Facilitate Digital Exchange of Historical Records and Manuscripts",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWVBTUU1ZUxtS1hxekJDa2NwUWlsQTlWcGNNZW9iQS1LanpTZFlVNmRLOUlBVVp6UnVtUHo2Wjk4MkdQWnZWbWhfR1hpblV5LVpPTXliT0pFdy1OVkZfT1BZb003QkZpd1NPVjZmcFJoMVBzWEJkdjZjZnRHa0RiaS1OaTZwTWZhTFJmd0p1Wl81NE01VGd2VE9DOW1yU2t1TjhPMzFMWjQzN1VZRmxFSG0tcUdUOW94U3FodDRVUQ?oc=5",
-        "date": "Wed, 23 Dec 2026 06:48:46 GMT"
+        "title": "'Kasautii Zindagii Kay' actor Shriya Sharma ties knot in Goa | Tap to know more | Inshorts",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjlaV1hsV2ZVeUo2S0dGY0ZqVEZUSnh2aWtSMDA4UmJ0Z21RenBCeDd2RUxZVERsR29xenhpLXpKUFJDN3hsTUVHRk5pVEdkM0lSUGRoSDZMZEZQa0Z0MUp5WkRyYmhNQ0lPNnlGb3dYUEVCeWI3TG5ramJJY01TWVZ6SnljTS05QXUxRFpGN28yYkM4alduWEQyeFBudENNYXfSAacBQVVfeXFMTWJBblUxZVRKbURBcGJkQl9JaTJrRnpMc0owU2RNd1Q3b0wzdzlUcUZ0V3lEMmdGQ29PLVpoaTZWYUJHMjZ3TnlFN25femVaVHBIN0Fhcjl1VWpUdU5iM01kSG5kTGRNNnUxVU9ncnVzUkFMQnNwWDFOaDE0bVc5SVBraldRdTRGd1Fvem1pYU1QLVZlU2t3UHEwLWFzbk9vQ0xaM0FGTmc?oc=5",
+        "date": "Thu, 24 Dec 2026 12:39:06 GMT"
       },
       {
-        "title": "Numbers don’t lie - Goa is losing passengers",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcThwX1JFTnZoRmItNFk2NHFmNkRnelA3NXNrNWdGbDJLNDNnSFJ4SnRxUVFoVnFScXluZWlPS25ZeEg2dklfeV9VZ1VHOTR6R2lLemRrSGt4Y09ESEstMDlWSXVkY3BGQWw2NW1NRDd6RGNqTkh0THhRSE11c29DR1ZadXAtemVoMHFGaS04ZERyUDBHWkhLVnphQXlnTVNvT3FPeW5WT1hzZzDSAbABQVVfeXFMTzZwa290b0NvakNuLVRkdVZGX2tub0pMcWxtdnNsRFdXakV3d2ZhN0FobVpjZHhzek5Cd0NZWXZ2MDd2VEY2bG5XMi1iY2lsQTA2eWVrVnk2d01zdWg5aVFpRmxTaXhqSlY1MGZ1UTI5MXFZaFpscGFmWEo1c0xxVGE2aWZra09RbXdhQTg0MlJYeDhXc0FxMDVmV2NzVmhfREV5NGd2cTFPVDdfTUFFNEI?oc=5",
-        "date": "Wed, 23 Dec 2026 08:27:02 GMT"
+        "title": "Cong-GFP alliance hangs in balance over seat-sharing",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDJFTWtWVC1OQWhrd3I0bXdXY291UGhMN3l2Q0VhTFlnbDVXTVpiR1VHNkJSQjg5Z0h5ZFM4bVloN3BqS0lucXJqTE9CU19fSXphUjlvX1hPQ3VadE1YVEVuaGotY1VyRmJrUUtvRU1CcmFjM2Y4RmxlU0tiR0dOeEZQMEJxX3BaVzlONHVselZsU1NnWDRKYi1pYw?oc=5",
+        "date": "Wed, 23 Dec 2026 19:32:24 GMT"
       }
     ]
   },
@@ -180,19 +180,19 @@
     },
     {
       "title": "Christmas Day",
-      "why_now": "Christmas Day is tomorrow.",
+      "why_now": "Christmas Day is today.",
       "format": "3-story set",
       "sticker": "",
       "request": "Three stories for Christmas Day: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
       "post_time": "9:00 am"
     },
     {
-      "title": "Countdown: Peak beach & music festival season",
-      "why_now": "Peak beach & music festival season is in 2 days.",
-      "format": "countdown + 2 stories",
-      "sticker": "Countdown",
-      "request": "Two calm stories counting down to Peak beach & music festival season (in 2 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
-      "post_time": "7:00 pm"
+      "title": "Peak beach & music festival season",
+      "why_now": "Peak beach & music festival season is tomorrow.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Peak beach & music festival season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
     },
     {
       "title": "Today's light",
@@ -212,10 +212,10 @@
     },
     {
       "title": "Slow Goa, everyday",
-      "why_now": "It's Thursday.",
+      "why_now": "It's Friday.",
       "format": "single story",
       "sticker": "Question box",
-      "request": "A Thursday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "request": "A Friday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
       "post_time": "10:00 am"
     }
   ]
