@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-28",
+  "source": "templates",
+  "signals": {
+    "date": "2026-12-28",
+    "weekday": "Monday",
+    "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+    "events": [
+      {
+        "name": "Christmas season",
+        "approx": false,
+        "start": "2026-12-20",
+        "end": "2026-12-31",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "christmas",
+          "stars",
+          "cribs",
+          "sweets",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Peak beach & music festival season",
+        "approx": true,
+        "start": "2026-12-26",
+        "end": "2026-12-30",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "music",
+          "party",
+          "beach"
+        ]
+      },
+      {
+        "name": "New Year's Eve",
+        "approx": false,
+        "start": "2026-12-31",
+        "end": "2026-12-31",
+        "days_away": 3,
+        "when": "in 3 days",
+        "tags": [
+          "party",
+          "beach",
+          "fireworks"
+        ]
+      },
+      {
+        "name": "New Year's Day",
+        "approx": false,
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "days_away": 4,
+        "when": "in 4 days",
+        "tags": [
+          "party",
+          "beach",
+          "celebration"
+        ]
+      }
+    ],
+    "weather": {
+      "place": "Assagao",
+      "days": [
+        {
+          "date": "2026-12-28",
+          "sky": "clear sky",
+          "max_c": 34,
+          "min_c": 22,
+          "rain_chance": 0,
+          "sunrise": "06:59",
+          "sunset": "18:12"
+        },
+        {
+          "date": "2026-12-29",
+          "sky": "clear sky",
+          "max_c": 33,
+          "min_c": 22,
+          "rain_chance": 6,
+          "sunrise": "07:00",
+          "sunset": "18:12"
+        },
+        {
+          "date": "2026-12-30",
+          "sky": "clear sky",
+          "max_c": 34,
+          "min_c": 22,
+          "rain_chance": 18,
+          "sunrise": "07:00",
+          "sunset": "18:13"
+        }
+      ]
+    },
+    "news": [
+      {
+        "title": "Goa CM warns influencers of strict action over posts criticising tourism, six X accounts flagged",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNkU4cUJTYlBDWVdpendGcEZka3NZZWJLbkFXcm1DdGZud01FcjZxdzQ4SXlUazFlTHoxUzFHM3MwNnJYblRMUTN2aUpKel9pUkc3NW9WQjhHN1VObUMwRW1WMEozWWw0U1NzNmQyamsyZWNTbzhIUWhHSzRpVENzNWNpM3I0TnA0ZHhTaEIzRDJvTUtLQURWaGNncFBoaGt3WHlmbFZoTmZzWThuSHVhbGVYVXRBS3EyYXhmN0hiNmhBQ0NR0gHSAUFVX3lxTE50Y2lla19hYmZsTDlabFhseGt4Ym1uNTBpVjZJdGxIT2ZtTS1mQjJlV2VlU1BmVFlidTlIWVgzOXV3Mko4OVJCbkZ6Rm9PTEFUU29la19MdkRUQjRha19tVGVTYms4RGpRUy0yNGJwSXgxN1J6RVlTTVdQWWNXU2d1djVCVk9JUGl3ZVpRejJxeTRUQU4wWS04TXgxSGZKMGlrYkxEX01sZlZ1S1RzVmlwa2Z0dTNWNk4zdXBFLWlTa0MyNFlGTmpaVHE5RTNLeGFhQQ?oc=5",
+        "date": "Fri, 25 Dec 2026 12:49:04 GMT"
+      },
+      {
+        "title": "Goa CM warns of action against those defaming tourism | Tap to know more | Inshorts",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTBZWmVlZTZhaGdEVlM5MWN6RFNHSUhRMEo2QU9HU1RkRjhvUHhDVGZsRVhsRnBBbGEtMGo0SGFnTTVNUU80aHpNM1dYZkY0djdaLXZObXFyX09TdUJVcmprTDFLVnJMNVU1QlNwQ0pTVXNtSEVMS05ST1V0akcyOFNpRUJhMmRLWWdCUGdpdEZXZmttRkJoZmduSlXSAaIBQVVfeXFMTVJWQ05CbnktZXlBSXkwRmE2dm9TSVZ1MXpqeEZwSzduMmVfZ3Y1OGlIcDdTVWplX3lrSTFBOG52WUkyVlc1Smt4TTQtQi1LRmJWeFQ0V0NmVVhpVzNEY2NKcnZQMFVpYmZEM0taZ2h4Sm9rdHBaYW1wUDYtUUFYMjhiTmJONnpqY1pLd25INW11ZFl4UDcyaG1lOTZkeGpqQXl3?oc=5",
+        "date": "Sun, 27 Dec 2026 04:11:59 GMT"
+      },
+      {
+        "title": "'Strict action would be taken': Goa CM Pramod Sawant warns those defaming state tourism",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZWVDY3FnTHY4VDhaRTNGNXp0STdEMjZidTc4cnJ2X1lsX0FnMGMtVF9DdUxOLUdKQ3FYakhibXFRWGdIUGVVX1RJTmpON3lxbktyVVc5bDNUN1Y5cnFUbDA5R3l4NlRxbjhMUjVYN0FGbFMwMEhVV2lpbGkzbkdKX2VlUGt6U0JteUg0UktkQV9aeG1rNlcyYXpwenh4c2NzZHFnbkRXMjNPSURKeWMtRlRmYXhwWXRvMTJkZk9meGF5SmY0eUd0NFdCYXVtS1pZbGluYkJsRjJ1bXPSAeABQVVfeXFMTU9aTnB6YjVKUVkyaWo4ejF5MUVQR3N1aFVKU2JrTUkzVkM5d2plZndmMmpfbEdrbXlNSzhkWVZOclpGVzlUTHFHcmYzVkJVdllrTHZPbnY0YkFPcE1tWDkxbG9yN0F2SkV0anlnTUpKcFA1WXdudGdubnNteDlvZ0d2dzJnLWlLYmU2dXFMX3ZIcks2czVTUGxKY3lHVE5DS1g1N29TMlU0cm5PUWJpcDV2eXlfUW96TlBHcUFyanBIMER1VUJCVGZDUmdpUUE2U0xoUFMxbktXTF9qS0p3aS0?oc=5",
+        "date": "Sat, 26 Dec 2026 16:00:09 GMT"
+      },
+      {
+        "title": "Goa hotels report over 90% occupancy as Christmas, New Year demand lifts festive economy",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHBHdmRrYWtUZll4c25tUllIZDRuN3B3NWtJR0h5eFdfQ2RkamxDVi1RQUJqNUluTDN6Y1FwQl9OaHZXdERycVUwSWlNUFA2d1RVa3F2YVBUWTNYVjIxZVprQ2NsOWxORnVCS3FONFVpMzVQbGRVZWRNenk4RG8tLThuMmhlNFlwTGYyMTRpOVdkUEprR3ZhUnEzYmJ5UlMycHFud2tCRS1PYzFuOVIyWUtxRm9qLVJZdmZOVTlSMUJZd2t4NDFrUk9oT3RFanExUFduRjF4bVN5OFpqWW1nblBCRVZaN2Z6WEhGdlRraFJwMGxwRmhn0gH8AUFVX3lxTFB2eUpYX2dZLTBDdzh3enVOWlhheXoxMVBjVk1JUEFEZ2xWcEVaTndCd0UzcDRMdm1RT1BZNUZaWE5LN2V2Z3U1ZGZfNlF4SWkzY1ZGaV9fTVlTVzlhcG8zRjJUNS0zbkNzX0dkeWZHWW9qa21jVzVOOVQwUm5yZXRIRHVMWEdOT3FkS1lLYlNRa2tubEl1a3ZLSEdaYWhUTkJ3UUxJNUk1OEdyZDU3RktkY2lVdlljX1ZJWUozc2hZNVJuV0oxQ0FyamhnNkpMU1V1UmZESGV3bi1wMnNPWkpnQkFVNG5YTVJ5UUd6Z0JVUzNfeWszQTQ0MUxDZQ?oc=5",
+        "date": "Sun, 27 Dec 2026 09:52:23 GMT"
+      },
+      {
+        "title": "How the ‘taxi mafia’ in Goa is driving tourists away | Explained",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFF2U0NvWl9FYmh0Q0xUVHB5SWs4Y0tRSVJxTHMzYWJaRDZDZ2IwYVFjT3JzWi15U3IweG9YSGlDMnYwYVQwLXFMUE5FTDBTMjhqaVVGV2laZ0tZNWZFSE1qYjMzZFZ0dzItZXR0UEVMQnltZmZkbWRVUUtidlV4SjN2TzdDX0VWMnI2MUdsdU90UkFyNWY1VGlzUHB3TENmaDBibWU2Z1FtdDRoSEtVTnhYbndNOHg3b3lPYkpHeGTSAccBQVVfeXFMTTRCeG5MTVNCbUlGanJVcjlVRTgyanBFVk51NnlNRjczR3NiaGNkV0hWdU9LZWRuLWhGbHdqdWIwZGZNaFJ6MUpoM3VWVkZra2ZGM2R4NzhBdjBBVmZlbFB1bkJtWmdsQXBVaVNmR05UQ1pOSmhlNmVXY3pqdkVrcnFMVmtCa1NHOXI5T19RMGg0OHJ5cmNlWGtObGlldVJjVDlHRVdORUl2NmczMnJybVl5YUg5SkVHelNlQkUxZjBVWXpkUVZTOA?oc=5",
+        "date": "Fri, 25 Dec 2026 08:15:49 GMT"
+      },
+      {
+        "title": "'Not going back to Goa': Startup CEO says taxi driver charged Rs 700 extra for second drop on same beach",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSEN5MXBrWFJXVXN1bTlEdHNTcUNSY3Z6X2h1bm82SFJiNG5KM3c5R0xuYzlsQ0NIMV9tdm8ydGRTN0E0ZFlHYTJhN1lwR3BWZkRDcldvbnk3dGZ4Ry1XQTdmTnRTSG9GbnRzV1FaM2NKM21aZF9FM1VxN3RXSXA0UjVwb0xkMDhhdDFvRi02ZUlLTTNCV2NYQnlYWTcyZVR4eFM4RDQxNGQwM2gxSXN2UTZrS1VuUHphUVk5YXlSM1NTeFZfdzFXSFRjcFVMa1cyRkpEeXlxTHB0dENvXzktMjExZk5BNHlUZk1KZXpvQXBRd9IB9wFBVV95cUxQNnNrM1JDX19EZUZtNUlGbnJ4TmNuSU5BcnNfTW5Nbi15OUZISGFlZEFObGJWTW5SUGZRaWNEOGpVNjdWMm9UX3ozZXNmQ29XV3duTVVLNDY3RDVpQnBHT2pCYmZDN1plbEFXcDNSUEFieS1RY0xRcUdCakdTMHF4U0dhSVFjTnc4SFdBWGplRmswUWVYZVJYcFBGTWFyckNlTjlzS0YxSVZCMnQzWXhkX1NJZlZMYlg2QS1Dczg5LWktaTRHMC1lOWh5ZHd1WGdqNzFhcUMxZmNSZms1U2tXQXlWYVNnU3hsTFFhWTlUbE0wbk5jUWJ3?oc=5",
+        "date": "Fri, 25 Dec 2026 03:07:26 GMT"
+      },
+      {
+        "title": "Centre notifies Goa's ST population at 1.33 lakh for assembly seat readjustment",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSzViUThjY3otVDVxVGxhdFN5X2ljQy1CeE1nZGhFb3NYbVdGZjNCLTlhNW9MMV9sMkVZR1BiU3BaeWNoVEphejl5V3RFQkhrMzBQTTJaeTVJR0FGMkUzR1BLOHJoWk01WkdVOU4wQ01hUWVScE1nSnN0SEZqdVRYWFM3YTFtVUVzSGRjTjd1dERvdG52d21SMElicWRGdVdxVy04T1B5azgzTnZUX2d2VlhocjFJaTVmWG5uc01PcHc4NzRNX2Rj0gHUAUFVX3lxTFBUdmhwM0phd3FaRndDdy1Ubkp6NWtkWUFucE9YcllFM0Z4c1B6b0lJYkp0MTYxUTk1MGg2VjhYRU9CWlRLakFDRDhGMXRaUlVMNkxEWFMzS1BSakJadGg5MnQtdy1GMk1qVnR1UVhrVkxoeW1iYnhDcWNYY1RTLU84STdna1J0SkFEM2lTMDdqU0ZRRmVPZnBmWFdiRzFSdGYxLXAtWTRaZU50T05fNkJtOW1qSTAycUl3TW1qWlFDblhiQkZlOUU2YUY2NlFlSU8ycldJ?oc=5",
+        "date": "Fri, 25 Dec 2026 03:09:44 GMT"
+      },
+      {
+        "title": "Centre notifies Goa’s ST population at 9.9%, paving way for reservation of four Assembly seats",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wNC12LUFfQ1gwbEtGZ19lYm8xSWRlOXA3LWlOV2VkWEVGbkc4YmhGOFR2QVVlQXZuTVZIX0RpQllFelAyT3FRZUYzQ18?oc=5",
+        "date": "Fri, 25 Dec 2026 07:25:44 GMT"
+      },
+      {
+        "title": "Tour Bigg Boss 20 Fame Uditi Singh's 2 BHK Goa Home With Jungle Wallpaper And Fairy Lights",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1pRVnJ0RDJJRmxLWXNvTG9XNlV0Zm5SRklTalNoYThEbHEtUzkzTWFwUGdqWUs5NEs3RUFObE5SY213cGZpTzFIczk1QkNXV3B3UGNFbWZKX3dLZ2ZzOVZUalRSbDdKbGVnakUxVEUxX1lVWlp6VEFqX04xUU9qcWhMbzRaZWprX3Z0R0VPN1czN2dRUFpwTGR0WURTdUZJS01JNm5NTHd6UnVTS0VWODU0Q2ZTcXVzMjh2b1lTR05Vb09ucmpnX9IB0AFBVV95cUxOUVpYQ1VTc3lCQ1NYNEdiVWh1bW5GMGJjbHNKTDFQaU1WTS1vNTczRUFBUW1BdE5UX0FQMG9HZVRhOHdFOVZIX29HUGhDVWRXcERHdV9nVFlaMXdjVkRiNDJjN2xKck5SQm9NUWtzTmZwcVNhQldQVGpaT1VOM3cwUUVILXlwcWFXR3VtSG5Gb29ZenYtR1pYSm54RTBMVVYwTlI2RnBVOGZSVGVRRkFFdWlhNHNxeE5ZLWl5djAyZjR4RHhZQkNaUFYwTlN6d1VC?oc=5",
+        "date": "Sat, 26 Dec 2026 05:39:35 GMT"
+      },
+      {
+        "title": "Goa Public Holidays 2027: Official List and Dry Days",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZWtpS2YtSDFOVVhBaWxwUkFWMFljWUF2cFl4ODFYWUs3QlFsdTllbUo2UHM5LWtYOU5tUXI4V0h0VE9jMmNEbkIzX1R0U2VyOTRYSkRoSEdndw?oc=5",
+        "date": "Sat, 26 Dec 2026 02:52:18 GMT"
+      },
+      {
+        "title": "New restaurants in Goa in 2026",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sck9lRGhaeVc1VlZCaWZsRFlGNUVrRl9jdXBZN1dfOTNlTm1zQWt2RHYtZjFFZEhxQjJ4M3Nld3dyUmlqVDhYU1JlUUNWUEZJWHo2TWZQZFVVSG1fcVdXVkNPUENxSVNua2hxMUJsT0MydmFhVE1F?oc=5",
+        "date": "Sat, 26 Dec 2026 08:30:00 GMT"
+      },
+      {
+        "title": "New Year 2027 In Goa Under ₹1,000: 7 Events To Attend Beyond Clubbing",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaW5uSGZiT25jSXpOZDJZZnFHZEVCNU5zUk8tRGVPaTZsWjFTZlJUX0ZKTDhlaTlVb0s0N0xrcm95eFlpZnFGOVBoTDVvTWdpMW9nem1ScmVOLTFDLW55WDhPcklRRHVxZDNJSkM4MDdQMHBhTC1Da3dRNTFIZkh5dDRvZHRJWTQtNnNDdlRvWkFiYU96T0pwWnItbXVVcjhlbmtGNDZ6LXZPVFRPZ0pVN1VrN3BvSkFNRGJLTkNoRDl2NHJ5QVFB0gHOAUFVX3lxTFBrbnlYTkVub2MxTWNoSHFlM244TnViVDViLUg3eEs0emZzYk1yUU1xdEtiRVRBUkJCa3NIQ2xsb001V2dJTXZlbTFfa3ZINV95RE1tcVMwTnA0MGV6REYtQVZFTEhlalV5OTdCdUpvTzk5U19PSnotTTdXV3llVkp5RDdHelhXX1BmY0NOQk9ZNWtEQnozNGN2R0ZkUVNrTjltSzkyc09NU28ydWQwU3h0RXB1YkN2VWY3VDRzUm43SHMyVktKd09qWUxMbzJn?oc=5",
+        "date": "Sun, 27 Dec 2026 14:37:30 GMT"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Christmas season",
+      "why_now": "Christmas season is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Christmas season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Peak beach & music festival season",
+      "why_now": "Peak beach & music festival season is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Peak beach & music festival season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Countdown: New Year's Eve",
+      "why_now": "New Year's Eve is in 3 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to New Year's Eve (in 3 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Today's light",
+      "why_now": "clear sky, 34°C, sunset 18:12.",
+      "format": "single story",
+      "sticker": "",
+      "post_time": "5:30 pm",
+      "request": "One story about today's weather in Goa (clear sky, sunset at 18:12): golden-hour by the pool, use a full-bleed photo."
+    },
+    {
+      "title": "This or that",
+      "why_now": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+      "format": "poll",
+      "sticker": "Poll",
+      "request": "Two stories asking followers to choose: pool morning or beach morning? Keep it playful.",
+      "post_time": "1:00 pm"
+    },
+    {
+      "title": "Slow Goa, everyday",
+      "why_now": "It's Monday.",
+      "format": "single story",
+      "sticker": "Question box",
+      "request": "A Monday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "post_time": "10:00 am"
+    }
+  ]
+}
