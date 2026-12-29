@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-29",
+  "source": "templates",
+  "signals": {
+    "date": "2026-12-29",
+    "weekday": "Tuesday",
+    "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+    "events": [
+      {
+        "name": "Christmas season",
+        "approx": false,
+        "start": "2026-12-20",
+        "end": "2026-12-31",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "christmas",
+          "stars",
+          "cribs",
+          "sweets",
+          "kuswar"
+        ]
+      },
+      {
+        "name": "Peak beach & music festival season",
+        "approx": true,
+        "start": "2026-12-26",
+        "end": "2026-12-30",
+        "days_away": 0,
+        "when": "on now",
+        "tags": [
+          "music",
+          "party",
+          "beach"
+        ]
+      },
+      {
+        "name": "New Year's Eve",
+        "approx": false,
+        "start": "2026-12-31",
+        "end": "2026-12-31",
+        "days_away": 2,
+        "when": "in 2 days",
+        "tags": [
+          "party",
+          "beach",
+          "fireworks"
+        ]
+      },
+      {
+        "name": "New Year's Day",
+        "approx": false,
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "days_away": 3,
+        "when": "in 3 days",
+        "tags": [
+          "party",
+          "beach",
+          "celebration"
+        ]
+      }
+    ],
+    "weather": {
+      "place": "Assagao",
+      "days": [
+        {
+          "date": "2026-12-29",
+          "sky": "clear sky",
+          "max_c": 33,
+          "min_c": 22,
+          "rain_chance": 0,
+          "sunrise": "07:00",
+          "sunset": "18:12"
+        },
+        {
+          "date": "2026-12-30",
+          "sky": "mostly clear",
+          "max_c": 34,
+          "min_c": 23,
+          "rain_chance": 0,
+          "sunrise": "07:00",
+          "sunset": "18:13"
+        },
+        {
+          "date": "2026-12-31",
+          "sky": "clear sky",
+          "max_c": 35,
+          "min_c": 23,
+          "rain_chance": 0,
+          "sunrise": "07:00",
+          "sunset": "18:14"
+        }
+      ]
+    },
+    "news": [
+      {
+        "title": "Goa isn’t dying. Tourism is changing, and the government should grow a thicker skin",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUx5Z3plM2tBSnBydS16dDF0OVhReXNQYXlEdzRneEpsTzN0bElZbm9adS1KRUVERlpnNkNZTFRFSlhtOExCaDlXMjVDTHdJQ21JSlVMQ2M5MmU4NHU1YmY3NVBkNXMwMzFVbjM0Q01QLS1GVjE0cWhUZUM0ZVBZRUlDRdIBiAFBVV95cUxQYmFaMkZnWVQ1NHBzUHdIcE5NUkFnNE54aFVYd1I0OGxwcjhNdktidjJ6dmZiNUM1MmJqYnl4ZEtRb0NNMV96TFU5X1VIVFBLM04yeFRTN1dBOU90cURLNVBQaHdlc2JZLVduYzF1WW90ejdMTWYtTHhGUDBvdU9yTndRWktZWS04?oc=5",
+        "date": "Tue, 29 Dec 2026 01:48:30 GMT"
+      },
+      {
+        "title": "Goa taxi crisis: Why are Ola and Uber still not allowed in India’s tourism hotspot?",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQTNJQmNVb2EzNjZqcFduX29XRGxkbEpkNEZrSDVnNktLanpHakNUWTM3OTlMaU0tcDV2a0Rsb1RiWENsQXlTa0VOaEE4SE5SVkU3dmJFazlXMnJZVW5VX3NKOTJSRlo2dm5MZnZRQnh1WTFOOVBpQjZCMWRZWnJXTi13MWJxOFJmcEZiYmdUa1BJdS1MajY3Qnd2UDJBa0luMkMwX2xTSDhzZXZoNFdDanNmVFFycm5kU3pRanY2ZXVHS3ZZbldmRXIwcWhvaGNDWjlicXRtbHI3UQ?oc=5",
+        "date": "Mon, 28 Dec 2026 15:06:00 GMT"
+      },
+      {
+        "title": "Goa hotels report over 90% occupancy as Christmas, New Year demand lifts festive economy",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHBHdmRrYWtUZll4c25tUllIZDRuN3B3NWtJR0h5eFdfQ2RkamxDVi1RQUJqNUluTDN6Y1FwQl9OaHZXdERycVUwSWlNUFA2d1RVa3F2YVBUWTNYVjIxZVprQ2NsOWxORnVCS3FONFVpMzVQbGRVZWRNenk4RG8tLThuMmhlNFlwTGYyMTRpOVdkUEprR3ZhUnEzYmJ5UlMycHFud2tCRS1PYzFuOVIyWUtxRm9qLVJZdmZOVTlSMUJZd2t4NDFrUk9oT3RFanExUFduRjF4bVN5OFpqWW1nblBCRVZaN2Z6WEhGdlRraFJwMGxwRmhn0gH8AUFVX3lxTFB2eUpYX2dZLTBDdzh3enVOWlhheXoxMVBjVk1JUEFEZ2xWcEVaTndCd0UzcDRMdm1RT1BZNUZaWE5LN2V2Z3U1ZGZfNlF4SWkzY1ZGaV9fTVlTVzlhcG8zRjJUNS0zbkNzX0dkeWZHWW9qa21jVzVOOVQwUm5yZXRIRHVMWEdOT3FkS1lLYlNRa2tubEl1a3ZLSEdaYWhUTkJ3UUxJNUk1OEdyZDU3RktkY2lVdlljX1ZJWUozc2hZNVJuV0oxQ0FyamhnNkpMU1V1UmZESGV3bi1wMnNPWkpnQkFVNG5YTVJ5UUd6Z0JVUzNfeWszQTQ0MUxDZQ?oc=5",
+        "date": "Sun, 27 Dec 2026 09:52:23 GMT"
+      },
+      {
+        "title": "'Phuket has turned chaotic': Zerodha's Nithin Kamath says he may not visit again, Goa losing tourists may not be bad",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc1gzRmdDSktQNExkTGdiZjJicndKaXpXc0JVQmxxeEVUcVdmaGl5Z3hLbmNKR01ib29OR2ZsNGlHdGdrZ0ltTnVXWjFqY3lXaXljVUMwZEhZWHpsUjB5Sm1nOEhpUEdnbmN4cVZ5STJZcWhEVXlscnk0MUJiaGoyRjJ1cXB1NXVNT01kcHh5S29ScXQ0VFROTllnNU11YTBhc21CQTBDQTFtZ0VFNjh3SDFsaThQVVYySFhLNG5HRnpfZno3S3hWOTFqSk9jeWNCSk03ZWRqLVlNSTBXb081Uml0NmdpcUdEX3l6V0trQUFNS1HSAfgBQVVfeXFMTUtsUW5Qb1NDdUR1VHVFc3d0ZHB4MTBJd3V6dDlEUW1VdUFMZlRjeGpIU3NZalVsc3FMYVE5cUF2T25ZSVJvSDhIYzdvYXR4SU43X0dRdVd3aWZJOU9FZkpqTWxXQzFPZjBrRnRtMmNYakxTSHVsNklub2JSNlFxUEQxSmxId3JaZGtBUGRYVDVDWHJfc0dTeHM0TmxkOEw3ZnhLd0hkeTY5Y2ZsMHJ0Ti13TEY4R1E0UGNTTEFmQ25HanhPOTREM1V5Y3lKY1BrVXQzbEdBcVRJUU14R0tGWm9MRTZuR1NHU0drYmVhOE5JemtXdmtlSWs?oc=5",
+        "date": "Mon, 28 Dec 2026 14:18:05 GMT"
+      },
+      {
+        "title": "What Phuket's 7-year transformation taught Zerodha's Nithin Kamath about Goa tourism",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPODlsbERzM0lKOWxiVk9za3ZhWmhyaHBHblEzb21STDZRSUpZVjZYN2ZEODhhQjhTUjBWT2prMFZ0YUpzclVoVUFMUFUtQ3ZkbjVtOERNVnk4dVdBbjJmTzc5enNWY0ZYdlhjZXE2LWpJVVQ1NmdvTk56Y0E0SVFYbS00UjR6UEhNdVR6aXFVTFU3YWliM2hEWjY4ZzM4UWtxRjZ3c3Z4dTVLaWF3R2drQk5pUHBzSXZOUmtBbXdKd3VRem1aWHpyLU94bHY1NW1lZFpSWnB1VXVFaFBJOGszX9IB5gFBVV95cUxQcWQ1RWVGSkJKMXU2X3Z4bHptWUZlN0hDdVhudG1pZE11TGNKUWlBQVdYUjFRRlNXQWJ1U2RGdThZeDc3TExKdUpFd2RJUkVtSjNBakVOMHByTkpUUEo4QV9wVnlCOVd2alp6Z0JvLXRVSDFrcE5GSmx4VXJZX0x1RWJMOUtaNVpvblJzX3ZfSFRwbzVKdk1oQzZYSWtEaHNUdUJfdXVTT2V2SE81TFlNci1FUUE1azdvMEU2UHhRdG02Y2hBRENJLXotaThfNjItMDdkWmlWTkEtM2lNS3pQSTd6RXhodw?oc=5",
+        "date": "Tue, 29 Dec 2026 06:57:04 GMT"
+      },
+      {
+        "title": "‘Phuket has changed dramatically, and not for the better’: Zerodha's Nithin Kamath says amid Goa vs Phuket debate",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeTBlenNiWnQ0NUxvWjRLWFQ0ZE9pMXJ1S1BKTDBNRkZ4OW1rUzhTUGx5MnhNREhwbllKTERzU1dGSnlXTjd0OWo0M2xIZFpVZGtOOFNTRDJNZXZRNHpsYTRSUEFfSHpaQzFId2ZjTWhBRXg1d2hQaDYzR0o4NEJETWEzRXVHbDN6RGdobDNsTF9kYzctczZIMzlvWjNSRnhZd2VjaHlCN1pQUFd6YW5RTkVyRE15dUNmLUVwajVURHpJd1N4MFZ1QmZPS19rVUpmbDY1T0gySVN1Nkdid0RMWnhHN2Nxb2dkUE5mTE5xanZncEt6YkZyRktxdGhWQXfSAYQCQVVfeXFMT1BLV1FhX0VGdU9Ub05rRWpQcHowSl9jOGVFZ3R5aTBDM3NfQ1Q3dDNsM1FzQTRQRTdGRlVsSTA4cEU2RmctaE9CT2l5Q1A2LWVhaHhVeHo1dXlacklGYTFLcUxXeWlEUXM1RjhOc0ktUUZxU0ZVVHNHbUFESHc5blY5Y093RFdOVkh5T3dlRHFzV21DVGc2X295ZThObHRKWExjZkR1R3dqT2YySzB0Wmw1LXNEUEJNdTR1OE1YaEtVakl5Mm1jX1VYZXRlR1ZxVlNJb2gzUW1Da3ZvaXdfTUlLcFRXd2dUYncxaHRtMGgwQWhvNDhfaTA1c3hkMkN5LVQ0UnE?oc=5",
+        "date": "Tue, 29 Dec 2026 06:08:02 GMT"
+      },
+      {
+        "title": "Good Shepherd Organisation felicitates Goa sports achievers",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVY2Rmd5WWJaakh1bjViOHUtUXpXWXZPOTNSeXVjREFuLXU0V2VUYWF0UWY3UU45TzhXbGJvR010Ty1mVEFPS0dUcG45SkhlQTZSamRlYU05WU9YeHlmU1h5RjV5VTdUaE9VNU0tRVRUY1VWVmFZck81ZGR6NFlwM01tM1FlVVJGRHU0dkxzYW8wSEFYUFo1TDdQdjhqU0c1VC1nNA?oc=5",
+        "date": "Mon, 28 Dec 2026 18:53:51 GMT"
+      },
+      {
+        "title": "Inside Bigg Boss Season 20 contestant Uditi Singh's Goa home: White brick walls, a cosy bedroom with...",
+        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNWJtY05iSnZzWHdRMTRXck9sS05fT3hXOU5pT1FBRl9yVzdoSmJzOE90VlkzWVZtV2EybnR3bl9taVJDd29OaEU5WUY4ekNJUW4wZEZYdjNQZVR3Z3hwSnY0U1FCR08zcVdNWjRNdThYNWQwV2UtdHhTQUl5QjloT3A0Z1dRWU05NGEtSG5uM3NMY1NDWDJ5VDh2ZHJPQTFtdWxaRW9nU1JSZzQxSkRxMVRhVFpBQUg2dk03TE92cEh3OEZwamdTb2N0UGhJdGhKenNOYUtod1hGQ2poUExRZU15Z09ORTVBNW1iUzRFc1gwZEk1X2xXa3E2bDVjQzFtclRMV3hfWEd3Z3owM0JiNEJiSTlWY0x3cExoeWdn0gGjAkFVX3lxTE9aT3kzY3g2VmVqdWJjQTdQdnc3dFE5d2I5Ri13Nm84NFJJNXNHeDZoZ1BhR21wcEdzbVBUVlhHRFBVQ2x1UzFraEhYc01nZjFjeHBmd0R2ZGttbjFZazlVc3o5YmZjRkFMQUstZlplRkxpMF9ZZDQ0eWZVWmFZQXpzOHlGZmZxWVRPcXFWZ0VxN1Z0bDktUlJQMjRWSFc0SWdldVd6eDlMWVVTZ08xa0J3WXIwdTNNTVd2c0drM1JtNkEyY042djVSU2U3YWdCeWFZSGNBeF8zZW1KVlBKX2ZnSTJQVG1mY3FRMld2VDFCRHJKbGpranEycTA0NUZ6NGRuZHJyMDViS0QxUnlmRmV2YTF3RVlONzNTWUFPek1xdVJFYw?oc=5",
+        "date": "Tue, 29 Dec 2026 08:03:46 GMT"
+      },
+      {
+        "title": "Goa’s taxi mafia is giving state a bad name - Mid-Day",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHJGcHA2eWUzanNMVVZIWVZ3ZVlpQVQxVlgyekItM0pEdEhHdU16VDk4R1NoVWMwZ0E1T2Z5YlY0M3FnNFA4U0hLLUpRTi14cEVieENoQUk0VE9VVDZOZy1XTkxsYXFOenlla2Q5UnJjLU04UHBKclFvM1VrYTQzNnpWYUQzUG1Tem1sQ2Q1T3pYRUl0aWxTMWpUZEM?oc=5",
+        "date": "Tue, 29 Dec 2026 03:16:00 GMT"
+      },
+      {
+        "title": "53.75 Litres of Goa Liquor Seized from DTDC Courier Container in Anmod",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzBjVnIzbTNSYWdZX3BPeGhhYVJkcGdkeXdyYWJVdHlWVnpUSHRzOHp0OEphLUZLX05BX0gwd0pqRlRreVR3dnQxNGhKckVGMi0yX2x5eGJDZm5kb2M2VTAzaEszQUZhNGQySEFqb2xZTU01U19ERFVnS0xkR3FORERydDFPTTFGQ3N0Q0wtQkFOVFNwSFRUSEg3WGsxMlVVS0NSbDROVEhaaGc?oc=5",
+        "date": "Tue, 29 Dec 2026 06:07:50 GMT"
+      },
+      {
+        "title": "Visiting Goa For New Year? Spot Arijit Singh, Karan Aujla Live At Home Festival 2026; Heres How To Book",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa3J5SXRyTndZVTVYb2EwOG90VUdmYVBqMnJqdXhUQTZkSjExckNsSUJ5RVlXVnMxYVg0TUlwT2lTZFlnSWNrd1V3NzhBam9jQ3VOQWVTdkQ3dGNmdFpRM2VkUGFrM0t4SVR5NEdxekV4QWltbTllRFQ2NEMtLTlraFRvOVBBM1phX1NINTlYb2ZGMWFZYjF2dElIcFA1Q21GNVE1U2hDU3BNM1FST3Zyc280MXJEaDZwdUJRbkt0b3FiZG1RWnlfTi1aa3R2NDNLV2stUkoxOTJReU1wUllBa09lX1PSAeoBQVVfeXFMT2x3dGJkMDhJZU1Lc1B5V0VjeWU1M2tlVkI1UlB6SG1VM0JQbVdIVEZCU1lXQUZ6QktzaWlNaWxaNVZZbF9YckF6V2h2YUJMcWgzbkJpNUFVQW5TRXhhdU9jcXZBZTE2ajR5OF9zZGxiaVBNNmJWdUZpSVVmX2RfazVPc0hYbm1PdGlXQjZfdU12dVB6RDJOT3Y4SGlyenkzZkdJdVpjN2Y3QThkSld5OEVFM0tUT1BfYUxXODYtLXRRTzhFNHBEQlA5NUdxWlVscmVjYjAtaDdyZmI5WEJ0aEtYRGdXMW53OWRB?oc=5",
+        "date": "Tue, 29 Dec 2026 08:05:58 GMT"
+      },
+      {
+        "title": "Goa Tourism: Perception Crisis or Ground Reality?",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVZpTGNvRDN3NTlDUE5MMU1DRkJCMkNQdDAxVUZ1V0YwdmdRSWM5Sk1KOHVqSHFOSzcwMnBpM3loLXhJZnJEdjZKeVFGejhpdlNxYkpyOThEeW1DYUhrbmtGZnh4alNacWFjQnBVLWNMLTd2a0FiVVR4Tzh0YUZjWkhOY3kweWtES29fSURZZkVWck5pbzlCbEhzSS1UZERFRktiQjgwdEVNMEXSAbABQVVfeXFMTTNxTFRiZWM2SDhBLXg4Znk3RjhMWHRxRVlEX0lOMGQ5S0J4ZGZPQmp3aVEyQnRSQ0tuQWxXUVFiYVJiQmNCb0pkZVRoNDV2ZHU1enp0bi1UaVJnMjd1NGVvdG16bUZ2QllfdkdyUGNSY2luNWY3Ykt2Rm5TQUxXNWJZR2pjeEI4dFpWaDEyYy1ZUUM0Tl94bDZ5VlNLdFVZNnh0TkljRnlJektiN1ZoZDI?oc=5",
+        "date": "Tue, 29 Dec 2026 00:07:58 GMT"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Christmas season",
+      "why_now": "Christmas season is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Christmas season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Peak beach & music festival season",
+      "why_now": "Peak beach & music festival season is on now.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for Peak beach & music festival season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
+      "title": "Countdown: New Year's Eve",
+      "why_now": "New Year's Eve is in 2 days.",
+      "format": "countdown + 2 stories",
+      "sticker": "Countdown",
+      "request": "Two calm stories counting down to New Year's Eve (in 2 days): what the days before feel like from the villa, and a gentle nudge to plan the stay.",
+      "post_time": "7:00 pm"
+    },
+    {
+      "title": "Today's light",
+      "why_now": "clear sky, 33°C, sunset 18:12.",
+      "format": "single story",
+      "sticker": "",
+      "post_time": "5:30 pm",
+      "request": "One story about today's weather in Goa (clear sky, sunset at 18:12): golden-hour by the pool, use a full-bleed photo."
+    },
+    {
+      "title": "This or that",
+      "why_now": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
+      "format": "poll",
+      "sticker": "Poll",
+      "request": "Two stories asking followers to choose: pool morning or beach morning? Keep it playful.",
+      "post_time": "1:00 pm"
+    },
+    {
+      "title": "Slow Goa, everyday",
+      "why_now": "It's Tuesday.",
+      "format": "single story",
+      "sticker": "Question box",
+      "request": "A Tuesday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "post_time": "10:00 am"
+    }
+  ]
+}
