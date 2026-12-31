@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "templates",
   "signals": {
-    "date": "2026-12-30",
-    "weekday": "Wednesday",
+    "date": "2026-12-31",
+    "weekday": "Thursday",
     "season": "Festive peak: Christmas stars, kuswar sweets, New Year parties, crowds.",
     "events": [
       {
@@ -22,25 +22,12 @@
         ]
       },
       {
-        "name": "Peak beach & music festival season",
-        "approx": true,
-        "start": "2026-12-26",
-        "end": "2026-12-30",
-        "days_away": 0,
-        "when": "on now",
-        "tags": [
-          "music",
-          "party",
-          "beach"
-        ]
-      },
-      {
         "name": "New Year's Eve",
         "approx": false,
         "start": "2026-12-31",
         "end": "2026-12-31",
-        "days_away": 1,
-        "when": "tomorrow",
+        "days_away": 0,
+        "when": "today",
         "tags": [
           "party",
           "beach",
@@ -52,8 +39,8 @@
         "approx": false,
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "days_away": 2,
-        "when": "in 2 days",
+        "days_away": 1,
+        "when": "tomorrow",
         "tags": [
           "party",
           "beach",
@@ -64,15 +51,6 @@
     "weather": {
       "place": "Assagao",
       "days": [
-        {
-          "date": "2026-12-30",
-          "sky": "mostly clear",
-          "max_c": 35,
-          "min_c": 23,
-          "rain_chance": 0,
-          "sunrise": "07:00",
-          "sunset": "18:13"
-        },
         {
           "date": "2026-12-31",
           "sky": "clear sky",
@@ -90,39 +68,23 @@
           "rain_chance": 0,
           "sunrise": "07:01",
           "sunset": "18:14"
+        },
+        {
+          "date": "2027-01-02",
+          "sky": "clear sky",
+          "max_c": 35,
+          "min_c": 23,
+          "rain_chance": 0,
+          "sunrise": "07:01",
+          "sunset": "18:15"
         }
       ]
     },
     "news": [
       {
-        "title": "Arijit gig draws crowds, triggers traffic chaos in North Goa",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ01VdG9zbEgtQ082NWdEMEVSREh1VU9xdmZmWm9hUXp2bFJnWWtxcnhJa3lkaDhtcVJnYTRkb1NIaHRqcmgtVmF1elIwcFI5NmRhVjcyZEdRRm9ud01ETXdzU0pwcTk2TDN0dzc1c09zRFIxSlgzZmRhYW1mMGs1X2t5c3lLelpCd2hpaDVjSktpVDhzMkRnc1NOY1RQbWY4eFlzTUZoVQ?oc=5",
-        "date": "Tue, 29 Dec 2026 19:55:31 GMT"
-      },
-      {
-        "title": "'Can't blame anybody': Arijit Singh hops on scooty to beat Goa traffic en route to concert",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazM5SzBRSWM5NVhPRlQ2SlV1OGttVVhUZFVFYWMybEc0eVdHWEhKc2s4dm1Hdzc0NTdFSWpPS0x3Ri0xdERKbUZzVGI3MVdYWVhQVC1WVjlTT05NNkxaSUhjSFVaTlluWVBVWFlISVZERHJZRmdLekhLV1lzTkNkWkRnR2FUVXQwNW5mY09mR2pLejVBSXlydnlWVGs4X2FrZXNNbUpYcjJod1FtdDdGNW0zRlBRYXZTSjhjcWR2YVFYYnpRRDlPN0dVVC1qa3B2blpz?oc=5",
-        "date": "Wed, 30 Dec 2026 04:56:25 GMT"
-      },
-      {
-        "title": "No VIP convoy: To reach Goa concert on time, Arijit Singh takes a scooter after getting stuck in traffic",
-        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPeS0wZm90R3FmTGVQVUtseGN4ZDNlSlRYU2U2M3I0VXJLVE16Y2xFRVhOM19MTkppcVhpUXJzSFJTSHZiN2Vzd3VnanJiNGRZMzVLd1gzYjRCSHhYNnFTVTJtZS16dGktTVlfNmJrdXFrVEN0UGR2WjBlZXpRNkdwa1R2VndVOVkxV2g3Smc5amk0dllnaWN1WUhkOXBjMWtIcXQzQzliUXQzeWZjVXNnLUZXRjJMU2NxWFZQY1Z5VTVmQWRFcnhRQ0FJX1FYVy1LTHJROUY2QVRaSkhIbU1Edm5CRE9jeVFXcDg4N3B3amxGdVllVG1DaHZxWElGZmwta1hfWVVEaDZqVVNkQUM2LVg2UDRyeldfZ1ZRRFhJQkRSb21IQjlieDB2d3FBSHhIWXd6TjhqMUp5OGpNRmFZaHVFZHg4SC1uOVJtOC1ZODlVSHlvYVVxTTNjMzNkQWdUeVlCSHRVYUZ5a0pNSGJaV01fLUlXZ9IBkgJBVV95cUxQTG1GWXctZGFXV1lvanp1d3lSc3RLZWdjSVRYMmhPVk9oZDJDSmE4RUx0OHB5d0ppZF8xMzRLQTB5QlpHbnQzRDByM2t0cHJUNGhfbkdQLUIyenJjdWRsVndhZDktLWNpdEVfQW5MZk1vQUIzN2FVWWgzSXRCSGJrc2t2c2ZKZXRVX2IzYmpfdHlyYmVYUjZWZ2ZCX0tSb2NIMTR5UUJ1WTJUOGo3eUxuek44bHdDcll0OVNDODB4S1lVbVc4OGJUOEpMZ2hsSjU2TS1EUG1majJUTUFtLU1Pc1U1bTExMFNTRjdlQ0ZyNTEySWpBSlBzX2tSS2pITGotZkRSbEIwZmRkQ2twcUVFdXFB?oc=5",
-        "date": "Wed, 30 Dec 2026 07:47:56 GMT"
-      },
-      {
-        "title": "Priest shot outside Goa rehab centre, out of danger",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkc3djV2RmhPLUUwQWUyMUpFTFp1MDhKOV91LTRxd2Vqb1VOMWdpOGcyRE5qMUJhZjNMcjVUZldobk5kUkJYcXZwajd0b2Y4a2pNSXdfZlpUaUhqMXZTRnQxUmhSeDVPczN3SHplQ1ZOV0VpdVNoci1mdWRvMVlBMUdUbnhGVHI2UGZCMjV2eXRYeFNVbXZUZFJOMERSb042R2s1enVRN1FhNVhYTXV5dHZpSEZWaFZUZ0dV0gHCAUFVX3lxTE1SR1o1OWkyWHpkQ1JEZXVzU1BSdWxkX2pjRzFBM0N3ck5FQ3lBdlRJUldGX1BRdzR0NjNuQ1hJc3lMRUFJUU83dzJnTzhSSlVNd2s0V0NBOS1FQXJEYVdKbW5rWFNReVhzakhxbThGYkMzSEJGeXlJOWpWaDhsX0doNkxQclpRVW9NSG01MlloWWQyMVJnd254ckxNTFBzUkJmeDNUT3Z4c2hrbGZvS2ZEeUVGWWp3dGV3UUVnRVpzR3dB?oc=5",
-        "date": "Wed, 30 Dec 2026 02:50:20 GMT"
-      },
-      {
-        "title": "97 pc of Goa's sitting MLAs crorepatis; average assets per legislator Rs 19.56 crore: Report",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQelI4VmZ3YlBGc0Iyd3VKUDF1QjF0dnFPTmVhaEQ0ZXlWV1lqTXhaamFCZlkyamhtTXJQdVh4YWl5OFloQXQtdEVnSjJacDN0MWtZSnBYMU0wSVdwcHZiR19UeTBlM200MWZZM3BWSnAxT0k0bXc3X2FwUTJrN0gtdGJGZUYweGdEUzZBR0RTYVliVkxocldpWTFGUkhGRGs3YlR1RnVQbzlCVEhMdWZWRnpqb05kakFLVndVOXEtb2M1SE5JSnJpcUhVcUVCSE56Q2Rj?oc=5",
-        "date": "Wed, 30 Dec 2026 06:40:42 GMT"
-      },
-      {
-        "title": "Goa’s Rs 743 crore Assembly: 97% of sitting MLAs are crorepatis",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVhyVmNrcnpZWlBzdW5XUFdRTzFPeE1hcW1KSU1XZUxGUjY0b3F6UGRCUk14OGVfNUwxQU55Z0FSQzVPTnJ0TDFlOUF0WkUyTm9wbFI0MHZkZTV6MnFrdFlGSElUeS1DN01aUGNOTGJ2RVFrVHRWQ212Y1RFV3BJVmxraEdBbGtJVExqRkE0YVJlVlhZd1l6OFNJbXhSM0lRRzZGZGRuT3VxME5XOG43YUFZRExZQ0JmR2N2OVJ30gHLAUFVX3lxTE92Q2swQjlyd0FmaFBwaC1haWZXMUY5dXptQUZZU1J3VVhpbHlQNFJFeTczYWtJcURMbWtfSVBkVUpyc1Q3amtvUVRWcjY0VUFUd0dubUR5eUNKZ1lFNm9CS2M1c3BJNzUxcXlqRUhlVkQwUU5rTkxDWE9ubzlhTDdyQ0RRcV9WbVA0emRlVVVGLXN4OWhlZHVfMjNXWl9rakh1MURWeE9Bd25vbHk0aFJTaTFwOHlZNmVTWkIxb3NOczVMOW9wRGhSUmJn?oc=5",
-        "date": "Tue, 29 Dec 2026 14:22:32 GMT"
+        "title": "Goa Priest Shot Outside Rehabilitation Centre; Out of Danger",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUFpY1NNV1A3X0RsMGpndGNXeTJ3TEZfdnpFS0JnZmdKN1BXLVY5TEhmN19qcEUyeU5lOHd3TkdiWlBKSERyUFlXZWVGVlFTR1RCTjdILUtBRkUydXZXSGU2RkdfbTNwcWJvcXZNdnpUV09PYWVHTnRpRTBpTXZWMTNZbUltZ2xGdkxqMnpHMU1zdXNURUE?oc=5",
+        "date": "Wed, 30 Dec 2026 13:02:38 GMT"
       },
       {
         "title": "Goa isn’t dying. Tourism is changing, and the government should grow a thicker skin",
@@ -130,29 +92,54 @@
         "date": "Tue, 29 Dec 2026 01:48:30 GMT"
       },
       {
-        "title": "Taj Cidade de Goa Sets the Stage for Spectacular New Year Celebrations by the Arabian Sea",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUDJ0TWMtU3hwazRCY2x5MzVYVlBodVFtZV81NHVkWktZbGw3VGk1aFJWdC1XR2c2ak5weFRxbURBam9lcHgwMXQ2Qk82SXFybUNKZ09xR1VFMS1pMERrSkxPUjJSRWJTWXZILWZUbHU5dGJJRVBfT3F2YlJfZmNSN1Z5Q2hZNUdBOUVGMDNIeDlMWnVyYWJaTHhkU1B6N0dVQkh0N3AzbTdIZmx2aUgtWng1U2Uzazh6bFQ5Y2g2S1hDX3UwQzlOMnp6ZTBuRlFBQmc1eUxYLXc5cHRkbjl3RHp2c2FzUjRycjV6UUhVY3VBUl9RSTBkWjRMZ0hma1XSAYQCQVVfeXFMT1dvaDlzVm5CZ2lSUWM4TVVCMS1fWGJyV3FtMm5RY2UwLU1leWJjWUFYWmh6MVUzZDZIcnFnR01BS3lzc1BRSzJweU5yTTFuNFlRblZvLXg0WTlFRVlsR1hQQmtXUXVkckY0ZGkzMERrYU5YVGFKb1FfbUNEV0NLdXE4R2xTQUpGTm5qaUNVVy1vTEJneEJmelAzNldSNEtjeDJZSWNJOVhQMV9XLXNHVDROLUNWMW14WTI4QnBuN3RBdnotTVdyMTFrdWlRRjBRRFlvcmYyQlk5RjJNR2tCYmlCc3lOek02VjFvdDJxQjVSQ2dXYzhWdDhqcnlLQWh2eEYxS0k?oc=5",
-        "date": "Tue, 29 Dec 2026 13:00:21 GMT"
+        "title": "One For The Road",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFF6ZndjaTQ0eUhBZ25WdnpBTG5YVFlOcDhkYWl4VnlxV2h5aVk0ZVpKeUlCM1lhenpZc2h3cnl0RDhNVGc5QXVXd2pYaDdadmVDQ3A2ajhSYWRtQjlRd1pMYjhkZC12RnlYLVlBc0RHakRMWGtRR1p0LTRVclZ4cXV4T1c2VlExT21tZDNCWGpYcnh0V1N3cDlwRWhrU2wtSFBNYmFR0gGrAUFVX3lxTE9veXdtUGlLMmJtLWlUOWRDVHR4bU05SlpEQXdKLXBQWHBFR0IzdVlVOW5FcVdyRjFvT0luMEtLVnpTME5SSll3UEtfcG1IR1lCTzRFVzNRWXFIV2JYc3ItcWoyY2FrY01TaVBDbFRlYnRRT1BqZVNKRUJYYlc4cEF0eFpCZTlrdzgzV09qb2R5MkJyMlMyQ1NySjlkN3hMem96U2FrLWw4cDVrSQ?oc=5",
+        "date": "Thu, 31 Dec 2026 02:43:00 GMT"
       },
       {
-        "title": "Arijit Singh ditches car, hops on scooty to beat massive traffic jam en route to Goa concert",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDNzbFhTZXluNk1VbTN4cFdPcmhSX0ZfX2xzeFcxNHo1dTlJN2M5alM0NVNHb0hNWXdFdGFSa056YllNcnlwN1pmZjJvTXNmV2JCMExmMW4wV056bUhEenFXLWl5UlJZZzVyeWNLdFJDM2xELW1SMnFTMnhhM04wYnVKakNENDFmM2FNNFdJZlc5d1ctYjd3WUhiY19xRlo2UFZaZFJzajAzNE1fSHRTSnFuNG5BYWwwYUdrZFdJY3JuRGdYRnNWaEpRSzJfU242TDZzODhGR2gzZjJhTEpDMWhR0gHnAUFVX3lxTE1BSjl6LWoxekhkTUY5RDJuYW5xRDlvbzc0YjVwa1JCRWZLbnE2VmFSZDBkblc4a3ljc0tmSDB6Sm5QU1VvS1hUTXVTLUhZWmtQVUwwZW5OaVBVaFlpUm5rSmwwUjVudmdMNUFmOW9JR3RyQ0Z3dGhvUno4Ymp6cFJMcmp3cllwaHpmTmFMRjFUaERQMXI0cVhOcmNGaUNhN21qLUxnajVwVVVUUlVuUERGR1dOdTNXZmdFOUFLYzM5QXl4T21JRVZiTEpraXZRMWZiLXBQUm5zTG9QVi1ZbHhSWGlCQnFYdw?oc=5",
-        "date": "Wed, 30 Dec 2026 03:43:28 GMT"
+        "title": "Allu Arjun Parties with Tamannaah and Rakul Preet Singh in Goa",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU0t4VkozeW5aNzdFU3pZY0dKNmE0bE9LbHRLeXExSTRIVnF2WjFfeXpIQ0ZBajNaTkQ5dVFSV1lIT0NOVjVIY3NLLWZrSlEtLWxJNm5JNVhqckdoemJWdjlEalkyZ1c3cjZTZW5UeHdiSkhfRWc5WTNGa1JGWjZLMFhYazl1dmgtel9CY2ZOZWMzck1DME5USkEtLVVRZ054TEg3aHhRVjVZc1BSRHBHeEtnN2tGdUxqOVBQSWJLeDdxSXNZ0gHKAUFVX3lxTE4wVUZaSDlQSXVaTzJHekk2dGh1MXVkRF9GQlBZanJNY2dGUjhLeGtYVF9PZnRGSDg3X0RsX1hlWkF3NW1KTzhXakJVdWlsWFRLM3VFRWcxZzRYNHU1aG91SnlhVERRSXdUYTEzSXg0VWx6bXNwRHNTaDl1MTh5VmRHWlZ4RVZzZFdDVkZ3M2xxY2ZyWjV4RzFOUUpXQnNEZHA3bHBMWGtjWFhIdEFYako4dU9rNGNUMllvUlJvTHlfM0pWREpiZzgtSFE?oc=5",
+        "date": "Thu, 31 Dec 2026 07:31:24 GMT"
       },
       {
-        "title": "IMA Goa launches campaign to combat lifestyle diseases",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXRhM01oUnJ4d1JHMy1NazBZUUx3clgwcGY1Yk85N2c1OEhtNmlEczZ2ejF5Xzk2azFQX3pVSkZYNlNKNEVNM3g3YkkybWxHeHRFa3p6a2tVQWxXVnpCYU5HcTBHcThqdTl5Z3BjejJzZzJyZ1BmQ1g0Nk8weTUtdlYzYzRGaFZ5SDFzazh3Yk8tQ1hXYmQ2Z0VJRTc3bVFxUnc?oc=5",
-        "date": "Tue, 29 Dec 2026 18:46:55 GMT"
+        "title": "Inside Allu Arjun's Goa Party With Tamannaah Bhatia, Rakul Preet Singh And Jackky Bhagnani",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXgxRGNVektMY2x5aGZPUGVwZ2FIbl9aNGRHdmxkekEtRjltNzg2NEUyc2EwS3NYdi04cnRSb3Vpb3BKaE9XOGhoZ0d3Rmp3V0pJMzJDUUxod3BNeW5GVFczdWlQRFlaQV9FUTNDQjJrcWlCWnZHbnQwVGM2VnlDTi1BdnVhV3B3VWF5SzgxMTVuNkNva01ZWmFoM0FzMDVYRHFta2FBSDJwTjFfdmdjN3JZZWVCeXJobjgtTWsycVNaZk1RSFN1RjczTVrSAdQBQVVfeXFMT3RJZWxXZFRvSF83ME1mMlFVbW0tUGdpVGVnWDJHSjRHZExQWW9wN1cxNUtTNEZHNjlIbkh3NHNlMVhKb3dSa0VldGNLTi1VbXhOM1dybVJFWjM0cl9xSjBOb2JBMmQxaXd4S2FWSmpKdF9kVGNIZkpfcndlN1pxUlRvS0NMa05DMHNyc1A5OV93c0RIa0doSTJ0a1FoMjZYT01KcU5hSG5fdW1sblQxOW9HQlNtWkVYcHFJbTFiTTYzbWdxa20yQ05zbl9oamFKOURJTHI?oc=5",
+        "date": "Wed, 30 Dec 2026 14:44:16 GMT"
       },
       {
-        "title": "Woman confronts old man at Goa beach over alleged phone filming | Tap to know more | Inshorts",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1NNZzhDZlpRNThXR3ZwN2RUVG15ZVpnNFBJaUl6WkxwUl9Nbm1jX0dXd280Vm83bkNoMXdnODJTVEYzaHNKNmF0bnktdkZFQ0pVU1VMMTA0Xy1fR3poVUxzcU9sTTNwQWhNNV91a09vQTk4TUdkRlZUaGNfTDdfUnRKY211QXlsWUcxaXdKZ0gwcncwbTl2T2dyV29qandkQ1Z6YWJNR2VKQdIBrwFBVV95cUxPMnE4MHlEajBDeXh2VXR0UVlEUGllcDZOUGZYRjdBUmRScldDQ0RTcURrN0pPY21FMTMzT3U3NzlfZllrVTRKSVNxSC1tTnFHaERDdFhBWlBEYmVXXzZiaTl0dGR3TDlraFduOG5pRy10amhLcDhSS0ZXa0tyc05vSnIwYjlTOVNFcC1HS1JFWHpvOWh1czhKMnd1RTJ4cGhUM282b0FnMzRLeVB5SG5R?oc=5",
-        "date": "Tue, 29 Dec 2026 08:12:45 GMT"
+        "title": "Allu Arjun parties with Tamannaah Bhatia, Rakul Preet Singh in Goa ahead of New Year; heads on a family vacation later | Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbTdxcGNWZVJOaEpPckloZW5kZlJRWDhOeVg0QTRfa203a2Nfb0tOdUQ3X3NfbkNfTUd1U1RXS0tXcWd4amNSQ3A5dHByTktBVVlBVFY1UXZIU0NrNmllTzFoc3lKWmdGU3hDNFI4dmxjQndWT2VLdDF2RDJ6QWxfZVZhTmNMb1hMN2hQZnpKekdxR3lyS0ZoQWlhWTQzX3ZvaDJGblpPVHFZN05PdEhzajNIdmlyR2I2dEdWNFJmLW5jV09jNjl3aEc4UG1ZU1RWNlB6dHRfNTJiS2M0MTYtOXJuSG9LRkhzSUdwblQyb1V4d1BhTGZqWTFCbllobmUweTRzM1E4NzF5U2RURjloQ1VIcXNhSkx2RG1pQXZvWXRlUdIBpwJBVV95cUxOdE84RXJNeEtUVTdoRW0yMzhBU1J6NVNiQ0FkVFdpVWs2NlJSdjBNUUEzNGZpZnFWQUxrTDJLMExpZjFTQ3RLZ0xYMDZjWU0yN1JQcXdSUG1RQTBabzVaRUpyRkcxd1d3cFpKZFViU3ZFUG5vcUYxS01OREh0eDlTcEJQeFE0US1KY2gzNkVza19tM0VqQjU1SzFDb25sdkRMa1ZEaExla1RyTm5PY3IyVlZGWkFORTdZV1lUWnN5MkluNHF5WXB4ek5LZG1URTY0XzdadEZEcEhOaG5XSEtFenBhY3c4d3BkaDBtRzZPQzYtOUlDelA5MkZ5VjU5VW5VTnIwLTl6OE1kWnhtSGJuN2hXMnZEVE1ZdVlZNmhOQXpLRTRWcUVR?oc=5",
+        "date": "Wed, 30 Dec 2026 10:42:46 GMT"
       },
       {
-        "title": "‘Phuket has changed dramatically, and not for the better’: Zerodha's Nithin Kamath says amid Goa vs Phuket debate",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeTBlenNiWnQ0NUxvWjRLWFQ0ZE9pMXJ1S1BKTDBNRkZ4OW1rUzhTUGx5MnhNREhwbllKTERzU1dGSnlXTjd0OWo0M2xIZFpVZGtOOFNTRDJNZXZRNHpsYTRSUEFfSHpaQzFId2ZjTWhBRXg1d2hQaDYzR0o4NEJETWEzRXVHbDN6RGdobDNsTF9kYzctczZIMzlvWjNSRnhZd2VjaHlCN1pQUFd6YW5RTkVyRE15dUNmLUVwajVURHpJd1N4MFZ1QmZPS19rVUpmbDY1T0gySVN1Nkdid0RMWnhHN2Nxb2dkUE5mTE5xanZncEt6YkZyRktxdGhWQXfSAYQCQVVfeXFMT1BLV1FhX0VGdU9Ub05rRWpQcHowSl9jOGVFZ3R5aTBDM3NfQ1Q3dDNsM1FzQTRQRTdGRlVsSTA4cEU2RmctaE9CT2l5Q1A2LWVhaHhVeHo1dXlacklGYTFLcUxXeWlEUXM1RjhOc0ktUUZxU0ZVVHNHbUFESHc5blY5Y093RFdOVkh5T3dlRHFzV21DVGc2X295ZThObHRKWExjZkR1R3dqT2YySzB0Wmw1LXNEUEJNdTR1OE1YaEtVakl5Mm1jX1VYZXRlR1ZxVlNJb2gzUW1Da3ZvaXdfTUlLcFRXd2dUYncxaHRtMGgwQWhvNDhfaTA1c3hkMkN5LVQ0UnE?oc=5",
-        "date": "Tue, 29 Dec 2026 06:08:02 GMT"
+        "title": "Arijit Singh’s solution to Goa traffic? Ditch the car, take a scooty",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFJaMGtlZ01NcGxsdktTTFNEOUNpODNXTFhWVEItaEpnNktZUUVkNThmWUFzREhnZWF3QnhHUS1YNkxZRU0xeGVabVZLNkVvVUNkZEtJVDQ1dFJBSnlPS3ZpQTZrOENxSmNuUU1rSG1zdHQ3dG4td050dWtIRmdnbnk1YTdJbjhpZHJ0cW4yTF9PUdIBlwFBVV95cUxNRlNRd1NqTWF6b0hJVENwa2ZCU1Y3R0pMUWpYRUVRd0dCRERmenlyM3BJWFRlempldEtjQV91dXJyVXNCNGZwYzdrT1U0REdPV0pvNXhaejVBTW1OWDA4czZaUG1PWVNfYmh5dFVWZHV1bkF4aVpTQzF2R0x6R2tOaEFQRjduVmxLRHg1NE1aejM2elhiVzFv?oc=5",
+        "date": "Wed, 30 Dec 2026 05:36:17 GMT"
+      },
+      {
+        "title": "Arijit Singh Ditches Car, Gets On Scooty To Avoid Goa's Traffic Jam; Gets Praises For Humility",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmpjdTZ5QTFCZzBpb3ZMY3R1c2xYM3JTWGFzQkxSZXVzZFF6TU82RmY1aFBjVXNENC1tLUxyWG5qUnU5NUtjX2gxNDgtbzBPR1lCMUlHTW51d2ZwZkJpOHZYYzFVWmM4WXBLXzh5cF8wLTZERWxjVXcwN0Q0UXktVzc0MExPN2V1OERla192QjNpY0lGa1U1Ri00NW9uVG9WTmtZVGk5TVdkaVNrbVlCZ0RmcWZxbGJzQUJxYdIBwgFBVV95cUxNNDZGRzVCajlQZklXYkdwcjJra2VDcHU0MEl5eUtNMktaT3J0alg4ODFhSGpteXZhWTB1dVhTQ0N4amNnRm1xdk9qMURzS2pmQmJCdHdSRFF0NDViTkZkZHpiMFZqUnctRG55TmI3YnVXd1k1MGZOYXBRMjY3anhvdnp4MVJ1NWY3cTZCd1hqcThxX3BkUDRXLUNJME9vd1FSOXI2Nmh3MERLTUd3OVlYbnBhdm40UlVwVzZMSnpHZzJ2Zw?oc=5",
+        "date": "Wed, 30 Dec 2026 06:33:42 GMT"
+      },
+      {
+        "title": "Viral Video: Arijit Singh Gets Stuck In Goa Traffic, Takes Scooter To Reach Concert",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNclZIc0FQV2hrVTFKbjhPMS1POER1X1ZfVE5VM09PWlNZbnRkOXNqN2RRbW9lTHp4cU5KSmxvSVY1ek9SdzUzRks1eXg1TGVOQlUxSWR1LXJKUXRWcVhxTFVqcDVlSjhkQjltTFE1WldhdkdZMEJWak9QMlBvNFhqWVBHZkhvVTNQclFxcV9xb2VSNHllN1I3N2tnUkRjU0swTkhmZ3U5OGNtc3VGZFhmOFlwY1JUUzRwSGFkU2FTd0JaVUXSAcsBQVVfeXFMT0h6T1FGTmFCR2xzQ08wWjZvNFVjdTg3V00tMzRCTDh5Vm1sSEJIckFYT2NQaXZBay03RThodUhYVFV2a2hFdUVyUUtrbXFzTTRueGhrVVF1WlV5YkxraVlJTnlLNDNlZ0ttaXVNWE1fbXRLODNhMU10a1NJX0FQQk4xd2R1bnRwWnNMWkY0ZXRPMXNkZU52VGN4ZXJ0QkNpNHR4Q2IySFVINzVGRm1jSjh0Q3FjZmNHT0JFWVRzdGtOSGZjQWdtUnVDd3c?oc=5",
+        "date": "Wed, 30 Dec 2026 03:28:49 GMT"
+      },
+      {
+        "title": "This design-led hotel in Arpora combines European aesthetics with the coastal charm of Goa",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRWMFlBYlZhalJLWTFuRHNRRVNqQmNQenVlT3hzaGNtSlpTRnlZYjE5aGdOYXFhNHNVd3c3alplYmRHSXg1SnBoYWZVSVhrYUl6THk3aTJlTWJuN25wZzRIaEpDSEQtTjhMNzN0SFdvNnJSRThSemxmRUNsZGxNb3FmdWw1dWdoUWNVU1JzdVhVMWFXUVBmSUQyeFowUU5Yckg0Q292RUlYRUkwM0ZsOEJtWE84ZTZya0FkUy1kNXVRc0pQbWNLY3NkWHJZSEk?oc=5",
+        "date": "Thu, 31 Dec 2026 05:59:49 GMT"
+      },
+      {
+        "title": "97 pc of Goa's sitting MLAs crorepatis; average assets per legislator Rs 19.56 crore: Report",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQelI4VmZ3YlBGc0Iyd3VKUDF1QjF0dnFPTmVhaEQ0ZXlWV1lqTXhaamFCZlkyamhtTXJQdVh4YWl5OFloQXQtdEVnSjJacDN0MWtZSnBYMU0wSVdwcHZiR19UeTBlM200MWZZM3BWSnAxT0k0bXc3X2FwUTJrN0gtdGJGZUYweGdEUzZBR0RTYVliVkxocldpWTFGUkhGRGs3YlR1RnVQbzlCVEhMdWZWRnpqb05kakFLVndVOXEtb2M1SE5JSnJpcUhVcUVCSE56Q2Rj?oc=5",
+        "date": "Wed, 30 Dec 2026 06:40:42 GMT"
+      },
+      {
+        "title": "New Year Events In Goa 2027: 10 Parties, Cruises And Free Celebrations",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkY1eld1bVgxMmlVU0xfd2tiUVBSSExxZW8xWDVxRlZlQ2VVU0lwZEZwbTM1bDd6dGRBQXpIVk9NQ1FFWFVKdFg3aWlLUDRGb19GbndVdXgxZ0tVTkxpSWNJYjI5dnNnRmR3SFJWbFBfdzZ1aEV1SGN5NE1OOGRNVDExOGZUZnI5ZnpEX0ZoaEdPdEQ0djBqeUNteW8wQzZUdEZLQ0ljTFFmazUycXZ2YkZEaDd1c1puWjYwN1RFdDREQdIByAFBVV95cUxOYmwyN2xvT3lOVTVzWmhBTnM1bndFTDUwRUdkTGExTHhRTFdHbnRPSW80Q1F5QXVEc2J2OGlaZVNwLXdwNTFLS3hWdUltWFB6SDE3aU5rOEp0R21oYnhmSUVGRUM1OUttcVFEYXY5dFZsRmNRV3pPUjlzREtFX2tkVnl6eURKRmc4X2JxdHpzMjNaQ0FwT2ZjYVpOdG1DemxudklsOHR4cWFVNHZBVkoyb1R2M0tmSDhZc09BaVF5RjhqU0hNS3ZSZQ?oc=5",
+        "date": "Thu, 31 Dec 2026 06:44:05 GMT"
       }
     ]
   },
@@ -166,28 +153,28 @@
       "post_time": "9:00 am"
     },
     {
-      "title": "Peak beach & music festival season",
-      "why_now": "Peak beach & music festival season is on now.",
-      "format": "3-story set",
-      "sticker": "",
-      "request": "Three stories for Peak beach & music festival season: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
-      "post_time": "9:00 am"
-    },
-    {
       "title": "New Year's Eve",
-      "why_now": "New Year's Eve is tomorrow.",
+      "why_now": "New Year's Eve is today.",
       "format": "3-story set",
       "sticker": "",
       "request": "Three stories for New Year's Eve: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
       "post_time": "9:00 am"
     },
     {
+      "title": "New Year's Day",
+      "why_now": "New Year's Day is tomorrow.",
+      "format": "3-story set",
+      "sticker": "",
+      "request": "Three stories for New Year's Day: how it feels in Goa today, a quiet moment at the villa, and a warm wish to our guests.",
+      "post_time": "9:00 am"
+    },
+    {
       "title": "Today's light",
-      "why_now": "mostly clear, 35°C, sunset 18:13.",
+      "why_now": "clear sky, 36°C, sunset 18:14.",
       "format": "single story",
       "sticker": "",
       "post_time": "5:30 pm",
-      "request": "One story about today's weather in Goa (mostly clear, sunset at 18:13): golden-hour by the pool, use a full-bleed photo."
+      "request": "One story about today's weather in Goa (clear sky, sunset at 18:14): golden-hour by the pool, use a full-bleed photo."
     },
     {
       "title": "This or that",
@@ -199,10 +186,10 @@
     },
     {
       "title": "Slow Goa, everyday",
-      "why_now": "It's Wednesday.",
+      "why_now": "It's Thursday.",
       "format": "single story",
       "sticker": "Question box",
-      "request": "A Wednesday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "request": "A Thursday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
       "post_time": "10:00 am"
     }
   ]
