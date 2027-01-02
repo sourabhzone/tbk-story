@@ -1,0 +1,138 @@
+{
+  "date": "2027-01-02",
+  "source": "templates",
+  "signals": {
+    "date": "2027-01-02",
+    "weekday": "Saturday",
+    "season": "Peak tourist season: sunny, dry, beaches full, cool evenings.",
+    "events": [],
+    "weather": {
+      "place": "Assagao",
+      "days": [
+        {
+          "date": "2027-01-02",
+          "sky": "clear sky",
+          "max_c": 36,
+          "min_c": 23,
+          "rain_chance": 0,
+          "sunrise": "07:01",
+          "sunset": "18:15"
+        },
+        {
+          "date": "2027-01-03",
+          "sky": "partly cloudy",
+          "max_c": 35,
+          "min_c": 22,
+          "rain_chance": 0,
+          "sunrise": "07:01",
+          "sunset": "18:15"
+        },
+        {
+          "date": "2027-01-04",
+          "sky": "clear sky",
+          "max_c": 34,
+          "min_c": 22,
+          "rain_chance": 0,
+          "sunrise": "07:02",
+          "sunset": "18:16"
+        }
+      ]
+    },
+    "news": [
+      {
+        "title": "Goa Tourism Faces Backlash Over...",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTWI4QVBGLVR5MmdmRkRldkV3cU5qZ1FhWUZ4SEI5Wkdtd25qSC03ZXFZLUpqZUN5ZWw4RVBQMEpnN1B6SUZJWmZjOXB2eExuRFlmVWI0X1o4N3g2ODdYaUZsdFpCVGtKdFU1ME0zUEFIb1lQY1U3Z0VlVUVRbXpKTkdSRkF3Z9IBiAFBVV95cUxQUkpSZmR2TUVJLVpkbnRBQ29MRUtweEk5RkhIM0lUbDllUVZNcVVYcElqYlh4MzI0LWFvWDR0dWxxSnlRREZxaGhwUVgtVHJ1VE93RWdCR3VYZk1BSjRnU2dON2ZuRERRMEdVTUxaamZCZmRUM1k5WFB3Q2JKbDFtMWdpamd0TkFI?oc=5",
+        "date": "Fri, 01 Jan 2027 07:23:04 GMT"
+      },
+      {
+        "title": "Goa polls: Defections, shifting alliances set the stage for a close fight",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnpEUGxyZk9KcHpJeEdvZUExYktuNXlXSHJSOVlYNDR0TnZqMlVrSUNvbTFENDIzZUxpREg0ZklabXNkR3pvUmZEbUxrazJReHFVaEZpTjlKSG1kQUlSNVNWaVFLVEd6RF9fczFicVpScllqNEd3NllCRm1UeWVtUS1lUGJlSDY0WmswTlFsTEs2UVJBVlY1b0VhNVNYZm0zajNjS0RyM1NaRkREdWZJLXJWd1BXSHBZQ1Z1SkRmNXlFTlBpNGxMakNrdFh0aTZYS1lRR092M0_SAd4BQVVfeXFMTzQ1VU9iZ19LVmhIV1MxeG9td3FnMXpWVUtPOEpzRzF0b01jQ0xFdDcwLWNXbzBpOTMxNkwwaHZtenQ0cV93b1JhSG1peFlBUVI5MkxMQ0VaRVBvcHVRY3dGWTBMZlhxMkFVWTIwb2RMTmtlNEloR2ZZWnA4U0VuVVNxZ2xBVFNkYUxiR1dXb2hUUXhSbTM2TzBzd05NajZhZDFaamRxWkhrWXE2XzRVc2FuVUZ5dnExWElGMjV2VTBZQXlHOHBqeHMxQldBOHBmcW1xNDc5SHZ4R3BXTTVB?oc=5",
+        "date": "Fri, 01 Jan 2027 16:00:40 GMT"
+      },
+      {
+        "title": "Salcete wary of another political shake-up through delimitation",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbThheVFWZ2p4Z0VxN1VqaklGeDdhbHF6M2JXa2tkNTZ4bHJETDRlSl9nckdrZUZlblRHYzdUNlVONktqZkQyaTNlOVZLcy01ajMxYWNmM0NkT1lrOEJHWExXMXY5eVl3NHFOVE1IbE5PT0hhdXZyMzh6TlBQVHR5ZGpnRkNNdWZmdW0yRXJ5elV4SWptbVBFZDVka25xdUxucTczT2lSSWRJeHc?oc=5",
+        "date": "Fri, 01 Jan 2027 18:14:03 GMT"
+      },
+      {
+        "title": "Goa Priest Shot Outside Rehabilitation Centre; Out of Danger",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUFpY1NNV1A3X0RsMGpndGNXeTJ3TEZfdnpFS0JnZmdKN1BXLVY5TEhmN19qcEUyeU5lOHd3TkdiWlBKSERyUFlXZWVGVlFTR1RCTjdILUtBRkUydXZXSGU2RkdfbTNwcWJvcXZNdnpUV09PYWVHTnRpRTBpTXZWMTNZbUltZ2xGdkxqMnpHMU1zdXNURUE?oc=5",
+        "date": "Wed, 30 Dec 2026 13:02:38 GMT"
+      },
+      {
+        "title": "Archives digitise 1.40 lakh records; rare books go online",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEgtbFJ6M19sUlNXUlM1TlVSRklQbklhNmJjd3JSemZxSjkwblB0a3FVY0RFOVZmSmg3SHMxUk42QWtnR2hfeFZOMHB5a183amFPNGtLTEIyUDhfTHdhNWExcnBCbFdzYVh2VUQxLUx2elVzczlKOWd4ZmhBYi1ubEFsWFVGOWNySkhCTXpVbW1iRTI5QktLaDEwZXVkT1Axc0E?oc=5",
+        "date": "Fri, 01 Jan 2027 18:21:04 GMT"
+      },
+      {
+        "title": "Unlocking Centuries on a Single Page, Goa Archives Steps Into the Digital Age",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY1BidlYxWjV2N0lCLXhIeWNyYnB3TG1UcldkWjhuZFlsMnl1VFlSd0FLbXRpQjlFNmpUU3hZeTdINldSeUYwOUZOUXhfWi1DT25LWXFqVXJ6U1A5aVZ3bGwwVWVvQ0VnQVBBR1NqaEtRNWZlMTExRGlLR2I3aFdYNlA3MTB2Z0FJM1FyVElvNDY4QWZSdG1TRXZPX2FuSkwxRS1QbDZwaUVpak43N3BhM3I5cnlONmtob015Tm5UUUNCdTkyUDJPbGVERWcwTF9ybFJuNk9MMzc5M2JrVXB2ZtIB5gFBVV95cUxQUzc3Q05Xa0Jsa3Nlak9WVnE4eFEzNVlnSTk2WE0wWGJ3ckFiZlJZQzVqZDhuY3dtVHdIRVV5VHQ2S0FPdUF6RC1COWJLZnVaQ2ZsM0t4YVBNdEhKeWlvYm1UWTNmeUhVWEs5LURlM0FtLV9pTVFBNll2YUtvNXdPdlQ5SVZHd2VOcjctNHZoc2hLRnNueFhwVk1heGVQcjZ4YUExeTk1NGpidW9pYl9pR0g2NWdTcTd6Tl9WWTcwclYyVmNNeF82WTJGVW5Cc2Qwb091SWllZXE5WjdhOVktbml5M2pIZw?oc=5",
+        "date": "Sat, 02 Jan 2027 00:20:00 GMT"
+      },
+      {
+        "title": "Govt Launches Online Archives Services Through Goa Online Portal",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDFhWGhfVzBDUExsR0FyNmZScXdXNDF5V21IWng0b0YzemNTZkZ6YVpMc0MzbXFtZjRKUnh4NlB1amRXSGs5TWdMRGMxT0QtenhZSzl5VEZMOGFKUWhaSU5JZnVoOTctR3VSM25SUE0zRUNNUjR0cWh2NjV2eEJJOUt2dlpoaGlMUm9xc0MtNXE1Zi10VFhwTFpjdUdaVjlVVVVj?oc=5",
+        "date": "Fri, 01 Jan 2027 09:40:49 GMT"
+      },
+      {
+        "title": "Shiv Sena to Announce Goa Candidates Within 15 Days Uday Samant",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2E1MFljbnF4dm5BMlpwVVdnV2JQazZuaktLWkgtdTg3clBLQlQwNGhHaGZMbmR4eVhtanpQQnlRYVYtLUR2OVNhcG9pTDYtakNfSURSSHdvTVVXejFNdXIxZ29pNUlPNm9XSkNqQkFfNkhleVF3U05XeEFmbG5xM2FtZnAwVTRtM1lhTkxZbFNDU3BkeVh3UlVMVTNGRUpzUnc?oc=5",
+        "date": "Fri, 01 Jan 2027 15:36:59 GMT"
+      },
+      {
+        "title": "Chunky Panday And Bhavana Pandey Ring In 2027 At A Luxury Goa Resort With Villas Worth Rs 1.38 Lakh Per Night",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaVdGMHdhdkhIRnJ2SnhybmZJOHZrYkZpN3BpWk5rMWhGZVBhYTBqaTJYMHVfT2ZMY0lWcWtjS0FmWmNobjBpbzhFN2xJVFBuaWgtTGJ5ZUJGV3VhaGpQSlZCUGdBMTR6NTdBYnFDbUZ4NEVaRXd5aTFVQXNyWU9RM090UG9mbEVDWEJQZHE5Ynd2UnVDVklMazIwOHpBU19weWpVZUpvbjZxLXJPQm5jeU00c0hQWVh0TDdVbk1YOU1TWE53YVJQT2RyR2x5OVNkb092bWFTd2t0VElpMklYcFE5RdIB6wFBVV95cUxQY2FHdWpLYjFaWXJTcV83R3FUWHVObGwtUkJEU1c1VWRfSWtrSHJ3YkhublNXazkxSDhBeFVNcThDZW9pODBqS01WejVPZ0Z2YnBjQ042NklwWjhiT3EwTGVwVXRUZUthZDJEc19ReExncnhtMkV3eVV0SWN1amZocWRBSzdKNEdmeUFLcVdfWnc5c1pvdm5zaTZScndOLVFZUkNVRVo1eGQyQkpkbzNMNF85VWRITUlkQ2Y5Nk1RMXcxUzBZSGV4Z2NjS012T3ExRTExZF9ubkNPUEdRTXUyWUtNR1dTRGMzOFVZ?oc=5",
+        "date": "Fri, 01 Jan 2027 10:02:47 GMT"
+      },
+      {
+        "title": "Hyderabad Women vs Goa Women at Vadodara, Senior Women's One-Day Trophy Elite, 31 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDhpSXFULURoUWNVcVdpY1lta1BmMzV4eFJBcHJQejMxLXdNUVNKSmt6emtEcHg1NHktQzhrbHVEQ3pkaFF2eVBxRzlITnZ2TzdMb295NXF5MFdvcG5CV1VtSWFIWlVQNkZhdFR2ZDlvSnJUNktIZGUwY3RIS3NrbGVHWUhuTUMzWGJCOHdoM1g5dEpNVURqcmJnUmFOYWFFQzMxLXd1RQ?oc=5",
+        "date": "Wed, 30 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "title": "The Goa that lives within",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wd0JDT20wMTNTRnRUYV9iMnFOcF9HeTF4cEZXNHNtYXIyTXQ5d25DVjUxV3BPeFVaVVpEVm5xaUN3TTBwT0wxUmpYZzNfdWpJQTgxN0t4S0M0VFpvYVNGMHpWRkRhdw?oc=5",
+        "date": "Fri, 01 Jan 2027 19:43:43 GMT"
+      },
+      {
+        "title": "'Is it within Goa or outside?': Pramod Sawant-led govt dismisses Nikhil Kamath's startup city claims",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMnRPMi1MZm9jNDY5VzhOWklCbDN3MG91emtqLTFmWEFkUkljQ3FlYTdKdHJWeW4tMk9ha2tHcTZsVGVDcl81VnREQWtNLTNRODc1c1pnMGJRVlludFh6N0RkaUFMeVI4WVA1dUxHTWR6Qkd3Ym9FR0V4dUZfX0xvOTJ0SXNMNXhkMnNTZmRKNmdBRjZDb3pmbHZDbVk5N3hmT0s0NnJYTGFLMDBOc1pSYjdHR1c0LUZCQjVNMjc3azh2c3U5dTAxM3ZVQ2tpMUZsTVdsSFZnaWlRRGxmQ0pqemFXdlp5dXFRcEHSAe8BQVVfeXFMTTJKWVNfRUl4UFN3ei13QU82TUN6YnNaQVR6dncxTGxHZkpQSkM4bjd2d241SmlDN2tiNlZGZGlvaFNSWXpuMG9TVkxXNjNwdmVXS3A5Z2ZqMkhtVE4xQlNMS3dUWm55WXhoa3pQMTA5MHB2S09yV3JldGtIM0hLNFB1YTVBTDRsTUxSb1p6VlVNUVAwZFlxVEVWZlFmVkxRN0VtLU10Q1FzWWVyaTdaVjd4N0VWbzdSaEczQS1zVVZwaVE5ZUpIbXNqMm1lb0xjc3ptcmhTMlk3V04tak1IVUF1dThkNVY3emxyQ0pBZTA?oc=5",
+        "date": "Fri, 01 Jan 2027 02:25:18 GMT"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Today's light",
+      "why_now": "clear sky, 36°C, sunset 18:15.",
+      "format": "single story",
+      "sticker": "",
+      "post_time": "5:30 pm",
+      "request": "One story about today's weather in Goa (clear sky, sunset at 18:15): golden-hour by the pool, use a full-bleed photo."
+    },
+    {
+      "title": "This or that",
+      "why_now": "Peak tourist season: sunny, dry, beaches full, cool evenings.",
+      "format": "poll",
+      "sticker": "Poll",
+      "request": "Two stories asking followers to choose: pool morning or beach morning? Keep it playful.",
+      "post_time": "1:00 pm"
+    },
+    {
+      "title": "Slow Goa, everyday",
+      "why_now": "It's Saturday.",
+      "format": "single story",
+      "sticker": "Question box",
+      "request": "A Saturday story about the small pleasures of a villa stay: late breakfast, the caretaker's chai, the sound of the garden.",
+      "post_time": "10:00 am"
+    },
+    {
+      "title": "In Goa this week",
+      "why_now": "Goa Tourism Faces Backlash Over...",
+      "format": "single story",
+      "sticker": "Link",
+      "post_time": "6:00 pm",
+      "request": "A short story pointing guests to something happening in Goa this week: \"Goa Tourism Faces Backlash Over...\". Keep it factual and light."
+    }
+  ]
+}
